@@ -6,7 +6,7 @@
     "refreshDate": "2026-11-29"
   },
   "freshness": {
-    "acculynxRun": "2026-11-29T13:04:13.8166667Z",
+    "acculynxRun": "2026-11-29T16:04:29.45Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-11-29T13:21:52.261130+00:00"
+    "builtAt": "2026-11-29T16:06:58.499776+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 491,
+    "demos": 492,
     "sold": 174,
     "soldDollars": 3032672,
     "closeRate": 35.4,
-    "revPerSit": 6177
+    "revPerSit": 6164
   },
   "reps": [
     {
@@ -44,11 +44,11 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 187,
+      "demos": 188,
       "sold": 82,
       "soldDollars": 1309634,
-      "closeRate": 43.9,
-      "revPerSit": 7003
+      "closeRate": 43.6,
+      "revPerSit": 6966
     },
     {
       "name": "Joseph Young",
@@ -85,7 +85,7 @@
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 388,
+      "apptsSet": 389,
       "sold": 101,
       "soldDollars": 1675026,
       "conversion": 26.0
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-11-29T13:04:13.8166667Z"
+    "acculynxRun": "2026-11-29T16:04:29.45Z"
   }
 }
