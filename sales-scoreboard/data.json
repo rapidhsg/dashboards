@@ -6,7 +6,7 @@
     "refreshDate": "2026-11-30"
   },
   "freshness": {
-    "acculynxRun": "2026-11-30T16:04:21.5666667Z",
+    "acculynxRun": "2026-11-30T19:04:29.75Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-11-30T16:21:55.732809+00:00"
+    "builtAt": "2026-11-30T19:06:57.854808+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,42 +23,42 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 485,
+    "demos": 488,
     "sold": 173,
     "soldDollars": 3038298,
-    "closeRate": 35.7,
-    "revPerSit": 6265
+    "closeRate": 35.5,
+    "revPerSit": 6226
   },
   "reps": [
     {
       "name": "Francesco Ambrosio",
       "short": "FRANCESCO",
       "role": "OUTSIDE SALES LEAD",
-      "demos": 74,
+      "demos": 75,
       "sold": 32,
       "soldDollars": 727062,
-      "closeRate": 43.2,
-      "revPerSit": 9825
+      "closeRate": 42.7,
+      "revPerSit": 9694
     },
     {
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 185,
+      "demos": 186,
       "sold": 81,
       "soldDollars": 1289156,
-      "closeRate": 43.8,
-      "revPerSit": 6968
+      "closeRate": 43.5,
+      "revPerSit": 6931
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 156,
+      "demos": 157,
       "sold": 42,
       "soldDollars": 692633,
-      "closeRate": 26.9,
-      "revPerSit": 4440
+      "closeRate": 26.8,
+      "revPerSit": 4412
     },
     {
       "name": "Leo Santana",
@@ -85,23 +85,23 @@
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 383,
+      "apptsSet": 387,
       "sold": 96,
       "soldDollars": 1597645,
-      "conversion": 25.1
+      "conversion": 24.8
     },
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
-      "apptsSet": 289,
+      "apptsSet": 291,
       "sold": 60,
       "soldDollars": 1002094,
-      "conversion": 20.8
+      "conversion": 20.6
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-11-30T16:04:21.5666667Z"
+    "acculynxRun": "2026-11-30T19:04:29.75Z"
   }
 }
