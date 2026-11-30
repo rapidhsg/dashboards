@@ -6,7 +6,7 @@
     "refreshDate": "2026-11-30"
   },
   "freshness": {
-    "acculynxRun": "2026-11-30T10:05:02.0133333Z",
+    "acculynxRun": "2026-11-30T13:04:37.1066667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-11-30T10:21:53.418442+00:00"
+    "builtAt": "2026-11-30T13:07:06.392619+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -25,9 +25,9 @@
   "team": {
     "demos": 485,
     "sold": 173,
-    "soldDollars": 3012194,
+    "soldDollars": 3038298,
     "closeRate": 35.7,
-    "revPerSit": 6211
+    "revPerSit": 6265
   },
   "reps": [
     {
@@ -56,9 +56,9 @@
       "role": "OUTSIDE SALES",
       "demos": 156,
       "sold": 42,
-      "soldDollars": 666529,
+      "soldDollars": 692633,
       "closeRate": 26.9,
-      "revPerSit": 4273
+      "revPerSit": 4440
     },
     {
       "name": "Leo Santana",
@@ -95,13 +95,13 @@
       "role": "APPT SETTER",
       "apptsSet": 287,
       "sold": 60,
-      "soldDollars": 975990,
+      "soldDollars": 1002094,
       "conversion": 20.9
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-11-30T10:05:02.0133333Z"
+    "acculynxRun": "2026-11-30T13:04:37.1066667Z"
   }
 }

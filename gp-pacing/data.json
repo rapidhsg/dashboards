@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:05:02-05:00",
+  "updated": "2026-11-30T08:04:37-05:00",
   "quarter": "Q4 2026",
   "day": 61,
   "days": 92,
@@ -41,11 +41,11 @@
     }
   ],
   "scheduled": {
-    "value": 525030,
-    "jobs": 28
+    "value": 551134,
+    "jobs": 29
   },
-  "projected_gp": 1182623,
-  "projected_bonus": 23652,
+  "projected_gp": 1192279,
+  "projected_bonus": 23846,
   "tiers": [
     {
       "name": "94%",
