@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-01T14:04:26-05:00",
+  "updated": "2026-12-01T17:04:03-05:00",
   "periods": {
     "week": "Nov 30 \u2013 Dec 6",
     "month": "December",
@@ -118,12 +118,12 @@
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.3438,
+      "close_rate": 0.3333,
       "close_counts": {
         "approved": 11,
-        "demos": 32
+        "demos": 33
       },
-      "sits": 32,
+      "sits": 33,
       "sales": {
         "week": {
           "amount": 4068,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.225,
+      "close_rate": 0.2195,
       "close_counts": {
         "approved": 9,
-        "demos": 40
+        "demos": 41
       },
-      "sits": 40,
+      "sits": 41,
       "sales": {
         "week": {
           "amount": 18914,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3274,
+    "close_rate": 0.3254,
     "close_counts": {
       "approved": 110,
-      "demos": 336
+      "demos": 338
     },
-    "sits": 337,
+    "sits": 339,
     "sales": {
       "week": {
         "amount": 95100,
