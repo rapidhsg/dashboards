@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:04:51-05:00",
+  "updated": "2026-12-01T08:04:24-05:00",
   "quarter": "Q4 2026",
   "day": 62,
   "days": 92,
@@ -51,11 +51,11 @@
     }
   ],
   "scheduled": {
-    "value": 657740,
-    "jobs": 33
+    "value": 638665,
+    "jobs": 32
   },
-  "projected_gp": 1148909,
-  "projected_bonus": 17234,
+  "projected_gp": 1142433,
+  "projected_bonus": 17136,
   "tiers": [
     {
       "name": "94%",
@@ -90,7 +90,7 @@
       "gp_needed": 256731,
       "install_needed": 756195,
       "per_week": 176445,
-      "beyond_schedule": 98455,
+      "beyond_schedule": 117530,
       "hit": false
     }
   ],
