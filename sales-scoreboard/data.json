@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-02"
   },
   "freshness": {
-    "acculynxRun": "2026-12-02T19:04:06.0766667Z",
+    "acculynxRun": "2026-12-02T22:04:04.7866667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-02T19:22:11.511671+00:00"
+    "builtAt": "2026-12-02T22:07:11.670945+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,22 +23,22 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 487,
-    "sold": 174,
-    "soldDollars": 3027997,
+    "demos": 490,
+    "sold": 175,
+    "soldDollars": 3063611,
     "closeRate": 35.7,
-    "revPerSit": 6218
+    "revPerSit": 6252
   },
   "reps": [
     {
       "name": "Francesco Ambrosio",
       "short": "FRANCESCO",
       "role": "OUTSIDE SALES LEAD",
-      "demos": 74,
-      "sold": 33,
-      "soldDollars": 746663,
-      "closeRate": 44.6,
-      "revPerSit": 10090
+      "demos": 75,
+      "sold": 34,
+      "soldDollars": 782277,
+      "closeRate": 45.3,
+      "revPerSit": 10430
     },
     {
       "name": "Michael Dietrich",
@@ -54,21 +54,21 @@
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 155,
+      "demos": 156,
       "sold": 40,
       "soldDollars": 638221,
-      "closeRate": 25.8,
-      "revPerSit": 4118
+      "closeRate": 25.6,
+      "revPerSit": 4091
     },
     {
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 41,
+      "demos": 42,
       "sold": 9,
       "soldDollars": 166310,
-      "closeRate": 22.0,
-      "revPerSit": 4056
+      "closeRate": 21.4,
+      "revPerSit": 3960
     },
     {
       "name": "Dan Leverich",
@@ -85,10 +85,10 @@
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 387,
+      "apptsSet": 392,
       "sold": 94,
       "soldDollars": 1576354,
-      "conversion": 24.3
+      "conversion": 24.0
     },
     {
       "name": "JOSHUA",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-02T19:04:06.0766667Z"
+    "acculynxRun": "2026-12-02T22:04:04.7866667Z"
   }
 }
