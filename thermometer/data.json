@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-03"
   },
   "freshness": {
-    "acculynxRun": "2026-12-03T13:04:22.44Z",
+    "acculynxRun": "2026-12-03T16:04:19.42Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-03T13:21:50.953231+00:00"
+    "builtAt": "2026-12-03T16:07:06.317877+00:00"
   },
   "metrics": [
     {
@@ -34,7 +34,7 @@
       "tier": "headline",
       "isCoverage": true,
       "greenThreshold": 98,
-      "actual": 656585,
+      "actual": 592570,
       "goal": 263865
     },
     {
@@ -43,7 +43,7 @@
       "type": "currency",
       "tier": "headline",
       "verb": "INSTALL",
-      "actual": 2814624,
+      "actual": 2878639,
       "goal": 3430245
     },
     {
@@ -63,7 +63,7 @@
       "tier": "funnel",
       "verb": "GET",
       "greenThreshold": 98,
-      "actual": 765,
+      "actual": 766,
       "goal": 1596
     },
     {
@@ -73,7 +73,7 @@
       "tier": "funnel",
       "verb": "BOOK",
       "greenThreshold": 98,
-      "actual": 434,
+      "actual": 435,
       "goal": 718
     },
     {
@@ -83,7 +83,7 @@
       "tier": "funnel",
       "verb": "INSTALL",
       "greenThreshold": 98,
-      "actual": 137,
+      "actual": 141,
       "goal": 196
     }
   ]

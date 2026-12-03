@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:04:22-05:00",
+  "updated": "2026-12-03T11:04:19-05:00",
   "quarter": "Q4 2026",
   "day": 64,
   "days": 92,
@@ -8,15 +8,15 @@
   "revenue_goal": 2905000,
   "gp_goal_pct": 0.37,
   "gp_goal": 1074850,
-  "gp_to_date": 1050337,
+  "gp_to_date": 1074226,
   "actual_gp": 708307,
-  "estimate_gp": 342030,
-  "installed": 2814624,
-  "installed_jobs": 177,
+  "estimate_gp": 365918,
+  "installed": 2878639,
+  "installed_jobs": 181,
   "closed_jobs": 140,
   "closed_value": 1898076,
-  "open_jobs": 37,
-  "open_value": 916548,
+  "open_jobs": 41,
+  "open_value": 980563,
   "pace_target": 747722,
   "months": [
     {
@@ -41,12 +41,12 @@
     },
     {
       "month": "December",
-      "installed": 88285,
+      "installed": 152300,
       "closed_jobs": 0,
       "actual_gp": 0,
-      "open_jobs": 5,
-      "open_value": 88285,
-      "estimate_gp": 32945,
+      "open_jobs": 9,
+      "open_value": 152300,
+      "estimate_gp": 56834,
       "source": "AccuLynx"
     }
   ],
@@ -54,8 +54,8 @@
     "value": 588970,
     "jobs": 30
   },
-  "projected_gp": 1270124,
-  "projected_bonus": 25402,
+  "projected_gp": 1294012,
+  "projected_bonus": 25880,
   "tiers": [
     {
       "name": "94%",
@@ -75,9 +75,9 @@
       "rate": 0.015,
       "gp_target": 1074850,
       "bonus": 16123,
-      "gp_needed": 24513,
-      "install_needed": 65688,
-      "per_week": 16422,
+      "gp_needed": 624,
+      "install_needed": 1673,
+      "per_week": 418,
       "beyond_schedule": 0,
       "hit": false
     },
@@ -87,9 +87,9 @@
       "rate": 0.02,
       "gp_target": 1182335,
       "bonus": 23647,
-      "gp_needed": 131998,
-      "install_needed": 353720,
-      "per_week": 88430,
+      "gp_needed": 108109,
+      "install_needed": 289705,
+      "per_week": 72426,
       "beyond_schedule": 0,
       "hit": false
     }
@@ -101,11 +101,11 @@
       "pass": true
     },
     "close_rate": {
-      "value": 0.3275,
+      "value": 0.3265,
       "min": 0.3,
       "pass": true,
       "sold": 112,
-      "demos": 342,
+      "demos": 343,
       "sales_short": 0
     }
   },

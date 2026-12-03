@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-03T08:04:22-05:00",
+  "updated": "2026-12-03T11:04:19-05:00",
   "periods": {
     "week": "Nov 30 \u2013 Dec 6",
     "month": "December",
@@ -48,12 +48,12 @@
     },
     {
       "name": "Francesco Ambrosio",
-      "close_rate": 0.44,
+      "close_rate": 0.4314,
       "close_counts": {
         "approved": 22,
-        "demos": 50
+        "demos": 51
       },
-      "sits": 51,
+      "sits": 52,
       "sales": {
         "week": {
           "amount": 55216,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3265,
+    "close_rate": 0.3256,
     "close_counts": {
       "approved": 112,
-      "demos": 343
+      "demos": 344
     },
-    "sits": 344,
+    "sits": 345,
     "sales": {
       "week": {
         "amount": 117716,

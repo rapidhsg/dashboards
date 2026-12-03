@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-03"
   },
   "freshness": {
-    "acculynxRun": "2026-12-03T13:04:22.44Z",
+    "acculynxRun": "2026-12-03T16:04:19.42Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-03T13:21:51.743074+00:00"
+    "builtAt": "2026-12-03T16:07:06.905393+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,22 +23,22 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 484,
+    "demos": 485,
     "sold": 173,
     "soldDollars": 3034173,
     "closeRate": 35.7,
-    "revPerSit": 6269
+    "revPerSit": 6256
   },
   "reps": [
     {
       "name": "Francesco Ambrosio",
       "short": "FRANCESCO",
       "role": "OUTSIDE SALES LEAD",
-      "demos": 75,
+      "demos": 76,
       "sold": 34,
       "soldDollars": 782277,
-      "closeRate": 45.3,
-      "revPerSit": 10430
+      "closeRate": 44.7,
+      "revPerSit": 10293
     },
     {
       "name": "Michael Dietrich",
@@ -93,15 +93,15 @@
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
-      "apptsSet": 291,
+      "apptsSet": 292,
       "sold": 61,
       "soldDollars": 1017868,
-      "conversion": 21.0
+      "conversion": 20.9
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-03T13:04:22.44Z"
+    "acculynxRun": "2026-12-03T16:04:19.42Z"
   }
 }
