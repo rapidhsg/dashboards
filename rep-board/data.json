@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-03T14:04:26-05:00",
+  "updated": "2026-12-03T17:04:09-05:00",
   "periods": {
     "week": "Nov 30 \u2013 Dec 6",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4248,
+      "close_rate": 0.4211,
       "close_counts": {
         "approved": 48,
-        "demos": 113
+        "demos": 114
       },
-      "sits": 113,
+      "sits": 114,
       "sales": {
         "week": {
           "amount": 39519,
@@ -29,11 +29,11 @@
           "count": 2
         },
         "quarter": {
-          "amount": 777011,
+          "amount": 776511,
           "count": 45
         },
         "year": {
-          "amount": 3217877,
+          "amount": 3217377,
           "count": 212
         }
       },
@@ -42,8 +42,8 @@
         "pct": 0.3619
       },
       "avg_ticket": {
-        "quarter": 17267,
-        "year": 15179
+        "quarter": 17256,
+        "year": 15176
       }
     },
     {
@@ -118,12 +118,12 @@
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.3235,
+      "close_rate": 0.3143,
       "close_counts": {
         "approved": 11,
-        "demos": 34
+        "demos": 35
       },
-      "sits": 34,
+      "sits": 35,
       "sales": {
         "week": {
           "amount": 4068,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3218,
+    "close_rate": 0.32,
     "close_counts": {
       "approved": 112,
-      "demos": 348
+      "demos": 350
     },
-    "sits": 349,
+    "sits": 351,
     "sales": {
       "week": {
         "amount": 117716,
@@ -204,11 +204,11 @@
         "count": 5
       },
       "quarter": {
-        "amount": 1834503,
+        "amount": 1834003,
         "count": 107
       },
       "year": {
-        "amount": 7289236,
+        "amount": 7288736,
         "count": 404
       }
     },
@@ -217,8 +217,8 @@
       "pct": 0.3566
     },
     "avg_ticket": {
-      "quarter": 17145,
-      "year": 18043
+      "quarter": 17140,
+      "year": 18041
     }
   }
 }
