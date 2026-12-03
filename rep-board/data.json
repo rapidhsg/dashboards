@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-02T17:04:04-05:00",
+  "updated": "2026-12-03T05:04:35-05:00",
   "periods": {
     "week": "Nov 30 \u2013 Dec 6",
     "month": "December",
@@ -83,12 +83,12 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2115,
+      "close_rate": 0.2095,
       "close_counts": {
         "approved": 22,
-        "demos": 104
+        "demos": 105
       },
-      "sits": 104,
+      "sits": 105,
       "sales": {
         "week": {
           "amount": 0,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3275,
+    "close_rate": 0.3265,
     "close_counts": {
       "approved": 112,
-      "demos": 342
+      "demos": 343
     },
-    "sits": 343,
+    "sits": 344,
     "sales": {
       "week": {
         "amount": 117716,

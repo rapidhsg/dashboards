@@ -3,10 +3,10 @@
     "label": "Q4 2026",
     "startDate": "2026-10-01",
     "endDate": "2026-12-31",
-    "refreshDate": "2026-12-02"
+    "refreshDate": "2026-12-03"
   },
   "freshness": {
-    "acculynxRun": "2026-12-02T22:04:04.7866667Z",
+    "acculynxRun": "2026-12-03T10:04:35.1433333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-03T02:00:42.125540+00:00"
+    "builtAt": "2026-12-03T10:08:01.525669+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 490,
-    "sold": 175,
-    "soldDollars": 3063611,
+    "demos": 484,
+    "sold": 173,
+    "soldDollars": 3034173,
     "closeRate": 35.7,
-    "revPerSit": 6252
+    "revPerSit": 6269
   },
   "reps": [
     {
@@ -44,21 +44,21 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 184,
+      "demos": 180,
       "sold": 81,
       "soldDollars": 1290684,
-      "closeRate": 44.0,
-      "revPerSit": 7015
+      "closeRate": 45.0,
+      "revPerSit": 7170
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 156,
-      "sold": 40,
-      "soldDollars": 638221,
-      "closeRate": 25.6,
-      "revPerSit": 4091
+      "demos": 154,
+      "sold": 38,
+      "soldDollars": 608783,
+      "closeRate": 24.7,
+      "revPerSit": 3953
     },
     {
       "name": "Leo Santana",
@@ -85,23 +85,23 @@
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 392,
-      "sold": 94,
-      "soldDollars": 1576354,
-      "conversion": 24.0
+      "apptsSet": 388,
+      "sold": 91,
+      "soldDollars": 1536975,
+      "conversion": 23.5
     },
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
-      "apptsSet": 292,
-      "sold": 62,
-      "soldDollars": 1019428,
-      "conversion": 21.2
+      "apptsSet": 291,
+      "sold": 61,
+      "soldDollars": 1017868,
+      "conversion": 21.0
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-02T22:04:04.7866667Z"
+    "acculynxRun": "2026-12-03T10:04:35.1433333Z"
   }
 }
