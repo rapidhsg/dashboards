@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:04:21-05:00",
+  "updated": "2026-12-04T14:04:11-05:00",
   "quarter": "Q4 2026",
   "day": 65,
   "days": 92,
@@ -101,11 +101,11 @@
       "pass": true
     },
     "close_rate": {
-      "value": 0.321,
+      "value": 0.3174,
       "min": 0.3,
       "pass": true,
       "sold": 113,
-      "demos": 352,
+      "demos": 356,
       "sales_short": 0
     }
   },

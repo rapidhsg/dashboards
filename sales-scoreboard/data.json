@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-04"
   },
   "freshness": {
-    "acculynxRun": "2026-12-04T16:04:21.45Z",
+    "acculynxRun": "2026-12-04T19:04:11.4366667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-04T16:21:50.299441+00:00"
+    "builtAt": "2026-12-04T19:08:02.985257+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 489,
+    "demos": 493,
     "sold": 170,
     "soldDollars": 2848735,
-    "closeRate": 34.8,
-    "revPerSit": 5826
+    "closeRate": 34.5,
+    "revPerSit": 5778
   },
   "reps": [
     {
@@ -44,31 +44,31 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 179,
+      "demos": 180,
       "sold": 79,
       "soldDollars": 1261984,
-      "closeRate": 44.1,
-      "revPerSit": 7050
+      "closeRate": 43.9,
+      "revPerSit": 7011
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 155,
+      "demos": 157,
       "sold": 38,
       "soldDollars": 608783,
-      "closeRate": 24.5,
-      "revPerSit": 3928
+      "closeRate": 24.2,
+      "revPerSit": 3878
     },
     {
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 42,
+      "demos": 43,
       "sold": 9,
       "soldDollars": 166310,
-      "closeRate": 21.4,
-      "revPerSit": 3960
+      "closeRate": 20.9,
+      "revPerSit": 3868
     },
     {
       "name": "Dan Leverich",
@@ -85,10 +85,10 @@
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 396,
+      "apptsSet": 400,
       "sold": 92,
       "soldDollars": 1559431,
-      "conversion": 23.2
+      "conversion": 23.0
     },
     {
       "name": "JOSHUA",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-04T16:04:21.45Z"
+    "acculynxRun": "2026-12-04T19:04:11.4366667Z"
   }
 }
