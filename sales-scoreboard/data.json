@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-04"
   },
   "freshness": {
-    "acculynxRun": "2026-12-04T13:04:28.5833333Z",
+    "acculynxRun": "2026-12-04T16:04:21.45Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-04T13:48:02.369403+00:00"
+    "builtAt": "2026-12-04T16:06:59.208433+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,32 +23,32 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 486,
+    "demos": 489,
     "sold": 170,
     "soldDollars": 2848735,
-    "closeRate": 35.0,
-    "revPerSit": 5862
+    "closeRate": 34.8,
+    "revPerSit": 5826
   },
   "reps": [
     {
       "name": "Francesco Ambrosio",
       "short": "FRANCESCO",
       "role": "OUTSIDE SALES LEAD",
-      "demos": 76,
+      "demos": 77,
       "sold": 32,
       "soldDollars": 602583,
-      "closeRate": 42.1,
-      "revPerSit": 7929
+      "closeRate": 41.6,
+      "revPerSit": 7826
     },
     {
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 178,
+      "demos": 179,
       "sold": 79,
       "soldDollars": 1261984,
-      "closeRate": 44.4,
-      "revPerSit": 7090
+      "closeRate": 44.1,
+      "revPerSit": 7050
     },
     {
       "name": "Joseph Young",
@@ -74,21 +74,21 @@
       "name": "Dan Leverich",
       "short": "DANIEL LEVERICH",
       "role": "OUTSIDE SALES",
-      "demos": 35,
+      "demos": 36,
       "sold": 12,
       "soldDollars": 209075,
-      "closeRate": 34.3,
-      "revPerSit": 5974
+      "closeRate": 33.3,
+      "revPerSit": 5808
     }
   ],
   "setters": [
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 394,
+      "apptsSet": 396,
       "sold": 92,
       "soldDollars": 1559431,
-      "conversion": 23.4
+      "conversion": 23.2
     },
     {
       "name": "JOSHUA",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-04T13:04:28.5833333Z"
+    "acculynxRun": "2026-12-04T16:04:21.45Z"
   }
 }
