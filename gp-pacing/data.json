@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-03T17:04:09-05:00",
   "quarter": "Q4 2026",
-  "day": 64,
+  "day": 65,
   "days": 92,
   "quarter_end": "Dec 31",
-  "weeks_left": 4.0,
+  "weeks_left": 3.9,
   "revenue_goal": 2905000,
   "gp_goal_pct": 0.37,
   "gp_goal": 1074850,
@@ -17,7 +17,7 @@
   "closed_value": 1898076,
   "open_jobs": 41,
   "open_value": 980063,
-  "pace_target": 747722,
+  "pace_target": 759405,
   "months": [
     {
       "month": "October",
@@ -51,11 +51,11 @@
     }
   ],
   "scheduled": {
-    "value": 593570,
-    "jobs": 31
+    "value": 582930,
+    "jobs": 30
   },
-  "projected_gp": 1295542,
-  "projected_bonus": 25911,
+  "projected_gp": 1291572,
+  "projected_bonus": 25831,
   "tiers": [
     {
       "name": "94%",
@@ -77,7 +77,7 @@
       "bonus": 16123,
       "gp_needed": 811,
       "install_needed": 2173,
-      "per_week": 543,
+      "per_week": 563,
       "beyond_schedule": 0,
       "hit": false
     },
@@ -89,7 +89,7 @@
       "bonus": 23647,
       "gp_needed": 108296,
       "install_needed": 290205,
-      "per_week": 72551,
+      "per_week": 75238,
       "beyond_schedule": 0,
       "hit": false
     }
