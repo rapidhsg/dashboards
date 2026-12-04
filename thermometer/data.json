@@ -3,10 +3,10 @@
     "label": "Q4 2026",
     "startDate": "2026-10-01",
     "endDate": "2026-12-31",
-    "refreshDate": "2026-12-03"
+    "refreshDate": "2026-12-04"
   },
   "freshness": {
-    "acculynxRun": "2026-12-03T22:04:09.2333333Z",
+    "acculynxRun": "2026-12-04T10:04:46.69Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-04T07:47:26.036948+00:00"
+    "builtAt": "2026-12-04T10:07:08.038454+00:00"
   },
   "metrics": [
     {
@@ -24,7 +24,7 @@
       "type": "currency",
       "tier": "headline",
       "verb": "SELL",
-      "actual": 2591319,
+      "actual": 2614276,
       "goal": 3769500
     },
     {
@@ -34,7 +34,7 @@
       "tier": "headline",
       "isCoverage": true,
       "greenThreshold": 98,
-      "actual": 597170,
+      "actual": 620126,
       "goal": 263865
     },
     {
@@ -63,7 +63,7 @@
       "tier": "funnel",
       "verb": "GET",
       "greenThreshold": 98,
-      "actual": 774,
+      "actual": 779,
       "goal": 1596
     },
     {

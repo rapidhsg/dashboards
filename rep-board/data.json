@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-03T17:04:09-05:00",
+  "updated": "2026-12-04T05:04:46-05:00",
   "periods": {
     "week": "Nov 30 \u2013 Dec 6",
     "month": "December",
@@ -118,28 +118,28 @@
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.3143,
+      "close_rate": 0.3429,
       "close_counts": {
-        "approved": 11,
+        "approved": 12,
         "demos": 35
       },
       "sits": 35,
       "sales": {
         "week": {
-          "amount": 4068,
-          "count": 1
+          "amount": 27024,
+          "count": 2
         },
         "month": {
-          "amount": 4068,
-          "count": 1
+          "amount": 27024,
+          "count": 2
         },
         "quarter": {
-          "amount": 186119,
-          "count": 11
+          "amount": 209075,
+          "count": 12
         },
         "year": {
-          "amount": 186119,
-          "count": 11
+          "amount": 209075,
+          "count": 12
         }
       },
       "gp": {
@@ -147,8 +147,8 @@
         "pct": 0.4295
       },
       "avg_ticket": {
-        "quarter": 16920,
-        "year": 16920
+        "quarter": 17423,
+        "year": 17423
       }
     },
     {
@@ -188,28 +188,28 @@
     }
   ],
   "team": {
-    "close_rate": 0.32,
+    "close_rate": 0.3229,
     "close_counts": {
-      "approved": 112,
+      "approved": 113,
       "demos": 350
     },
     "sits": 351,
     "sales": {
       "week": {
-        "amount": 117716,
-        "count": 7
+        "amount": 140672,
+        "count": 8
       },
       "month": {
-        "amount": 64345,
-        "count": 5
+        "amount": 87301,
+        "count": 6
       },
       "quarter": {
-        "amount": 1834003,
-        "count": 107
+        "amount": 1856959,
+        "count": 108
       },
       "year": {
-        "amount": 7288736,
-        "count": 404
+        "amount": 7311692,
+        "count": 405
       }
     },
     "gp": {
@@ -217,8 +217,8 @@
       "pct": 0.3566
     },
     "avg_ticket": {
-      "quarter": 17140,
-      "year": 18041
+      "quarter": 17194,
+      "year": 18054
     }
   }
 }
