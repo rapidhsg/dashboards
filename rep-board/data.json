@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-05T14:04:02-05:00",
+  "updated": "2026-12-05T17:03:58-05:00",
   "periods": {
     "week": "Nov 30 \u2013 Dec 6",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4274,
+      "close_rate": 0.4237,
       "close_counts": {
         "approved": 50,
-        "demos": 117
+        "demos": 118
       },
-      "sits": 117,
+      "sits": 118,
       "sales": {
         "week": {
           "amount": 70066,
@@ -83,12 +83,12 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.1982,
+      "close_rate": 0.1964,
       "close_counts": {
         "approved": 22,
-        "demos": 111
+        "demos": 112
       },
-      "sits": 111,
+      "sits": 112,
       "sales": {
         "week": {
           "amount": 0,
@@ -153,27 +153,27 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.2,
+      "close_rate": 0.1957,
       "close_counts": {
         "approved": 9,
-        "demos": 45
+        "demos": 46
       },
-      "sits": 45,
+      "sits": 46,
       "sales": {
         "week": {
-          "amount": 18914,
+          "amount": 19664,
           "count": 1
         },
         "month": {
-          "amount": 18914,
+          "amount": 19664,
           "count": 1
         },
         "quarter": {
-          "amount": 148083,
+          "amount": 148833,
           "count": 8
         },
         "year": {
-          "amount": 148083,
+          "amount": 148833,
           "count": 8
         }
       },
@@ -182,33 +182,33 @@
         "pct": 0.4371
       },
       "avg_ticket": {
-        "quarter": 18510,
-        "year": 18510
+        "quarter": 18604,
+        "year": 18604
       }
     }
   ],
   "team": {
-    "close_rate": 0.3196,
+    "close_rate": 0.3169,
     "close_counts": {
       "approved": 116,
-      "demos": 363
+      "demos": 366
     },
-    "sits": 363,
+    "sits": 366,
     "sales": {
       "week": {
-        "amount": 185391,
+        "amount": 186141,
         "count": 11
       },
       "month": {
-        "amount": 132020,
+        "amount": 132770,
         "count": 9
       },
       "quarter": {
-        "amount": 1904178,
+        "amount": 1904928,
         "count": 111
       },
       "year": {
-        "amount": 7358911,
+        "amount": 7359661,
         "count": 408
       }
     },
@@ -217,8 +217,8 @@
       "pct": 0.3566
     },
     "avg_ticket": {
-      "quarter": 17155,
-      "year": 18037
+      "quarter": 17162,
+      "year": 18038
     }
   }
 }
