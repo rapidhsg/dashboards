@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-05"
   },
   "freshness": {
-    "acculynxRun": "2026-12-05T10:04:23.75Z",
+    "acculynxRun": "2026-12-05T13:04:12.6233333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-05T12:40:26.302394+00:00"
+    "builtAt": "2026-12-05T13:07:12.013461+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-05T10:04:23.75Z"
+    "acculynxRun": "2026-12-05T13:04:12.6233333Z"
   }
 }
