@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-06"
   },
   "freshness": {
-    "acculynxRun": "2026-12-06T10:04:32.94Z",
+    "acculynxRun": "2026-12-06T13:04:12.17Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-06T10:34:40.499634+00:00"
+    "builtAt": "2026-12-06T13:06:52.405301+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 493,
+    "demos": 494,
     "sold": 170,
     "soldDollars": 2853706,
-    "closeRate": 34.5,
-    "revPerSit": 5788
+    "closeRate": 34.4,
+    "revPerSit": 5777
   },
   "reps": [
     {
@@ -44,11 +44,11 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 177,
+      "demos": 178,
       "sold": 78,
       "soldDollars": 1249533,
-      "closeRate": 44.1,
-      "revPerSit": 7060
+      "closeRate": 43.8,
+      "revPerSit": 7020
     },
     {
       "name": "Joseph Young",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-06T10:04:32.94Z"
+    "acculynxRun": "2026-12-06T13:04:12.17Z"
   }
 }
