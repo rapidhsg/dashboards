@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-06T11:04:11-05:00",
+  "updated": "2026-12-06T14:04:06-05:00",
   "periods": {
     "week": "Nov 30 \u2013 Dec 6",
     "month": "December",
@@ -13,28 +13,28 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4202,
+      "close_rate": 0.4286,
       "close_counts": {
-        "approved": 50,
+        "approved": 51,
         "demos": 119
       },
       "sits": 119,
       "sales": {
         "week": {
-          "amount": 70066,
-          "count": 5
+          "amount": 87179,
+          "count": 6
         },
         "month": {
-          "amount": 53163,
-          "count": 4
+          "amount": 70276,
+          "count": 5
         },
         "quarter": {
-          "amount": 807058,
-          "count": 47
+          "amount": 824171,
+          "count": 48
         },
         "year": {
-          "amount": 3247924,
-          "count": 214
+          "amount": 3265037,
+          "count": 215
         }
       },
       "gp": {
@@ -42,8 +42,8 @@
         "pct": 0.3619
       },
       "avg_ticket": {
-        "quarter": 17171,
-        "year": 15177
+        "quarter": 17170,
+        "year": 15186
       }
     },
     {
@@ -188,28 +188,28 @@
     }
   ],
   "team": {
-    "close_rate": 0.3161,
+    "close_rate": 0.3188,
     "close_counts": {
-      "approved": 116,
+      "approved": 117,
       "demos": 367
     },
     "sits": 367,
     "sales": {
       "week": {
-        "amount": 186141,
-        "count": 11
+        "amount": 203254,
+        "count": 12
       },
       "month": {
-        "amount": 132770,
-        "count": 9
+        "amount": 149883,
+        "count": 10
       },
       "quarter": {
-        "amount": 1904928,
-        "count": 111
+        "amount": 1922041,
+        "count": 112
       },
       "year": {
-        "amount": 7359661,
-        "count": 408
+        "amount": 7376774,
+        "count": 409
       }
     },
     "gp": {
@@ -217,8 +217,8 @@
       "pct": 0.3566
     },
     "avg_ticket": {
-      "quarter": 17162,
-      "year": 18038
+      "quarter": 17161,
+      "year": 18036
     }
   }
 }
