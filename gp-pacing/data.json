@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T05:04:53-05:00",
+  "updated": "2026-12-07T08:04:46-05:00",
   "quarter": "Q4 2026",
   "day": 68,
   "days": 92,
@@ -8,54 +8,54 @@
   "revenue_goal": 2905000,
   "gp_goal_pct": 0.37,
   "gp_goal": 1074850,
-  "gp_to_date": 1119406,
-  "actual_gp": 708307,
-  "estimate_gp": 411098,
-  "installed": 2999709,
-  "installed_jobs": 188,
+  "gp_to_date": 1148038,
+  "actual_gp": 708254,
+  "estimate_gp": 439783,
+  "installed": 3076667,
+  "installed_jobs": 194,
   "closed_jobs": 140,
   "closed_value": 1898076,
-  "open_jobs": 48,
-  "open_value": 1101634,
+  "open_jobs": 54,
+  "open_value": 1178591,
   "pace_target": 794454,
   "months": [
     {
       "month": "October",
       "installed": 1267658,
       "closed_jobs": 90,
-      "actual_gp": 434817,
+      "actual_gp": 434802,
       "open_jobs": 3,
       "open_value": 86342,
-      "estimate_gp": 32220,
+      "estimate_gp": 32218,
       "source": "AccuLynx"
     },
     {
       "month": "November",
       "installed": 1458681,
       "closed_jobs": 50,
-      "actual_gp": 273491,
+      "actual_gp": 273452,
       "open_jobs": 29,
       "open_value": 741921,
-      "estimate_gp": 276864,
+      "estimate_gp": 276843,
       "source": "AccuLynx"
     },
     {
       "month": "December",
-      "installed": 273370,
+      "installed": 350328,
       "closed_jobs": 0,
       "actual_gp": 0,
-      "open_jobs": 16,
-      "open_value": 273370,
-      "estimate_gp": 102014,
+      "open_jobs": 22,
+      "open_value": 350328,
+      "estimate_gp": 130723,
       "source": "AccuLynx"
     }
   ],
   "scheduled": {
-    "value": 479632,
-    "jobs": 22
+    "value": 435262,
+    "jobs": 20
   },
-  "projected_gp": 1298390,
-  "projected_bonus": 25968,
+  "projected_gp": 1310453,
+  "projected_bonus": 26209,
   "tiers": [
     {
       "name": "94%",
@@ -87,16 +87,16 @@
       "rate": 0.02,
       "gp_target": 1182335,
       "bonus": 23647,
-      "gp_needed": 62929,
-      "install_needed": 168634,
-      "per_week": 49185,
+      "gp_needed": 34297,
+      "install_needed": 91915,
+      "per_week": 26809,
       "beyond_schedule": 0,
       "hit": false
     }
   ],
   "gates": {
     "margin": {
-      "value": 0.3732,
+      "value": 0.3731,
       "min": 0.3478,
       "pass": true
     },
