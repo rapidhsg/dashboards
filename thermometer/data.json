@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-07"
   },
   "freshness": {
-    "acculynxRun": "2026-12-07T16:04:15.8066667Z",
+    "acculynxRun": "2026-12-07T19:04:08.0266667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-07T16:23:55.008659+00:00"
+    "builtAt": "2026-12-07T19:07:01.568836+00:00"
   },
   "metrics": [
     {
@@ -24,7 +24,7 @@
       "type": "currency",
       "tier": "headline",
       "verb": "SELL",
-      "actual": 2679358,
+      "actual": 2730780,
       "goal": 3769500
     },
     {
@@ -34,7 +34,7 @@
       "tier": "headline",
       "isCoverage": true,
       "greenThreshold": 98,
-      "actual": 444862,
+      "actual": 496284,
       "goal": 263865
     },
     {
@@ -63,7 +63,7 @@
       "tier": "funnel",
       "verb": "GET",
       "greenThreshold": 98,
-      "actual": 804,
+      "actual": 810,
       "goal": 1596
     },
     {
@@ -73,7 +73,7 @@
       "tier": "funnel",
       "verb": "BOOK",
       "greenThreshold": 98,
-      "actual": 459,
+      "actual": 461,
       "goal": 718
     },
     {

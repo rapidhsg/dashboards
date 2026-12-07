@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-07"
   },
   "freshness": {
-    "acculynxRun": "2026-12-07T16:04:15.8066667Z",
+    "acculynxRun": "2026-12-07T19:04:08.0266667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-07T16:23:55.807376+00:00"
+    "builtAt": "2026-12-07T19:07:02.401723+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,85 +23,85 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 492,
-    "sold": 170,
-    "soldDollars": 2865232,
-    "closeRate": 34.6,
-    "revPerSit": 5824
+    "demos": 494,
+    "sold": 173,
+    "soldDollars": 2916654,
+    "closeRate": 35.0,
+    "revPerSit": 5904
   },
   "reps": [
     {
       "name": "Francesco Ambrosio",
       "short": "FRANCESCO",
       "role": "OUTSIDE SALES LEAD",
-      "demos": 78,
+      "demos": 79,
       "sold": 33,
-      "soldDollars": 616755,
-      "closeRate": 42.3,
-      "revPerSit": 7907
+      "soldDollars": 617605,
+      "closeRate": 41.8,
+      "revPerSit": 7818
     },
     {
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
       "demos": 176,
-      "sold": 79,
-      "soldDollars": 1266646,
-      "closeRate": 44.9,
-      "revPerSit": 7197
+      "sold": 81,
+      "soldDollars": 1313258,
+      "closeRate": 46.0,
+      "revPerSit": 7462
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 156,
+      "demos": 157,
       "sold": 37,
       "soldDollars": 605696,
-      "closeRate": 23.7,
-      "revPerSit": 3883
+      "closeRate": 23.6,
+      "revPerSit": 3858
     },
     {
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 47,
-      "sold": 9,
-      "soldDollars": 167060,
-      "closeRate": 19.1,
-      "revPerSit": 3554
+      "demos": 46,
+      "sold": 10,
+      "soldDollars": 171020,
+      "closeRate": 21.7,
+      "revPerSit": 3718
     },
     {
       "name": "Dan Leverich",
       "short": "DANIEL LEVERICH",
       "role": "OUTSIDE SALES",
-      "demos": 35,
+      "demos": 36,
       "sold": 12,
       "soldDollars": 209075,
-      "closeRate": 34.3,
-      "revPerSit": 5974
+      "closeRate": 33.3,
+      "revPerSit": 5808
     }
   ],
   "setters": [
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 396,
-      "sold": 91,
-      "soldDollars": 1562740,
-      "conversion": 23.0
+      "apptsSet": 399,
+      "sold": 94,
+      "soldDollars": 1613312,
+      "conversion": 23.6
     },
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
       "apptsSet": 291,
       "sold": 61,
-      "soldDollars": 1015889,
+      "soldDollars": 1016739,
       "conversion": 21.0
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-07T16:04:15.8066667Z"
+    "acculynxRun": "2026-12-07T19:04:08.0266667Z"
   }
 }
