@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-07"
   },
   "freshness": {
-    "acculynxRun": "2026-12-07T13:04:46.5533333Z",
+    "acculynxRun": "2026-12-07T16:04:15.8066667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-07T13:22:01.109497+00:00"
+    "builtAt": "2026-12-07T16:12:08.727387+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 491,
+    "demos": 492,
     "sold": 170,
     "soldDollars": 2865232,
     "closeRate": 34.6,
-    "revPerSit": 5836
+    "revPerSit": 5824
   },
   "reps": [
     {
@@ -54,31 +54,31 @@
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 155,
+      "demos": 156,
       "sold": 37,
       "soldDollars": 605696,
-      "closeRate": 23.9,
-      "revPerSit": 3908
+      "closeRate": 23.7,
+      "revPerSit": 3883
     },
     {
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 46,
+      "demos": 47,
       "sold": 9,
       "soldDollars": 167060,
-      "closeRate": 19.6,
-      "revPerSit": 3632
+      "closeRate": 19.1,
+      "revPerSit": 3554
     },
     {
       "name": "Dan Leverich",
       "short": "DANIEL LEVERICH",
       "role": "OUTSIDE SALES",
-      "demos": 36,
+      "demos": 35,
       "sold": 12,
       "soldDollars": 209075,
-      "closeRate": 33.3,
-      "revPerSit": 5808
+      "closeRate": 34.3,
+      "revPerSit": 5974
     }
   ],
   "setters": [
@@ -93,7 +93,7 @@
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
-      "apptsSet": 290,
+      "apptsSet": 291,
       "sold": 61,
       "soldDollars": 1015889,
       "conversion": 21.0
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-07T13:04:46.5533333Z"
+    "acculynxRun": "2026-12-07T16:04:15.8066667Z"
   }
 }
