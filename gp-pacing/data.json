@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-06T17:04:04-05:00",
   "quarter": "Q4 2026",
-  "day": 67,
+  "day": 68,
   "days": 92,
   "quarter_end": "Dec 31",
-  "weeks_left": 3.6,
+  "weeks_left": 3.4,
   "revenue_goal": 2905000,
   "gp_goal_pct": 0.37,
   "gp_goal": 1074850,
@@ -17,7 +17,7 @@
   "closed_value": 1898076,
   "open_jobs": 48,
   "open_value": 1101634,
-  "pace_target": 782771,
+  "pace_target": 794454,
   "months": [
     {
       "month": "October",
@@ -89,7 +89,7 @@
       "bonus": 23647,
       "gp_needed": 62929,
       "install_needed": 168634,
-      "per_week": 47218,
+      "per_week": 49185,
       "beyond_schedule": 0,
       "hit": false
     }
