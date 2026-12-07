@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-07T14:04:08-05:00",
+  "updated": "2026-12-07T17:04:06-05:00",
   "periods": {
     "week": "Dec 7 \u2013 Dec 13",
     "month": "December",
@@ -29,21 +29,21 @@
           "count": 7
         },
         "quarter": {
-          "amount": 870782,
+          "amount": 870482,
           "count": 50
         },
         "year": {
-          "amount": 3311648,
+          "amount": 3311348,
           "count": 217
         }
       },
       "gp": {
-        "amount": 1120969,
-        "pct": 0.362
+        "amount": 1142035,
+        "pct": 0.3619
       },
       "avg_ticket": {
-        "quarter": 17416,
-        "year": 15261
+        "quarter": 17410,
+        "year": 15260
       }
     },
     {
@@ -73,8 +73,8 @@
         }
       },
       "gp": {
-        "amount": 615877,
-        "pct": 0.3553
+        "amount": 619094,
+        "pct": 0.3561
       },
       "avg_ticket": {
         "quarter": 18111,
@@ -83,10 +83,10 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.193,
+      "close_rate": 0.1947,
       "close_counts": {
         "approved": 22,
-        "demos": 114
+        "demos": 113
       },
       "sits": 114,
       "sales": {
@@ -108,8 +108,8 @@
         }
       },
       "gp": {
-        "amount": 358611,
-        "pct": 0.3381
+        "amount": 381682,
+        "pct": 0.334
       },
       "avg_ticket": {
         "quarter": 15441,
@@ -118,12 +118,12 @@
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.3333,
+      "close_rate": 0.3243,
       "close_counts": {
         "approved": 12,
-        "demos": 36
+        "demos": 37
       },
-      "sits": 36,
+      "sits": 37,
       "sales": {
         "week": {
           "amount": 0,
@@ -143,8 +143,8 @@
         }
       },
       "gp": {
-        "amount": 27978,
-        "pct": 0.4295
+        "amount": 37746,
+        "pct": 0.4467
       },
       "avg_ticket": {
         "quarter": 17423,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.2174,
+      "close_rate": 0.2128,
       "close_counts": {
         "approved": 10,
-        "demos": 46
+        "demos": 47
       },
-      "sits": 46,
+      "sits": 47,
       "sales": {
         "week": {
           "amount": 3960,
@@ -178,8 +178,8 @@
         }
       },
       "gp": {
-        "amount": 3604,
-        "pct": 0.4371
+        "amount": 24861,
+        "pct": 0.467
       },
       "avg_ticket": {
         "quarter": 16977,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3235,
+    "close_rate": 0.3226,
     "close_counts": {
       "approved": 120,
-      "demos": 371
+      "demos": 372
     },
-    "sits": 371,
+    "sits": 373,
     "sales": {
       "week": {
         "amount": 50572,
@@ -204,21 +204,21 @@
         "count": 13
       },
       "quarter": {
-        "amount": 1973463,
+        "amount": 1973163,
         "count": 115
       },
       "year": {
-        "amount": 7428196,
+        "amount": 7427896,
         "count": 412
       }
     },
     "gp": {
-      "amount": 2127040,
-      "pct": 0.3566
+      "amount": 2205416,
+      "pct": 0.3572
     },
     "avg_ticket": {
-      "quarter": 17161,
-      "year": 18030
+      "quarter": 17158,
+      "year": 18029
     }
   }
 }
