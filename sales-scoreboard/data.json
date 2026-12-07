@@ -3,10 +3,10 @@
     "label": "Q4 2026",
     "startDate": "2026-10-01",
     "endDate": "2026-12-31",
-    "refreshDate": "2026-12-06"
+    "refreshDate": "2026-12-07"
   },
   "freshness": {
-    "acculynxRun": "2026-12-06T22:04:04.6833333Z",
+    "acculynxRun": "2026-12-07T10:04:53.3466667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-07T09:56:37.881260+00:00"
+    "builtAt": "2026-12-07T10:06:50.409925+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 494,
-    "sold": 171,
-    "soldDollars": 2870819,
+    "demos": 491,
+    "sold": 170,
+    "soldDollars": 2865232,
     "closeRate": 34.6,
-    "revPerSit": 5811
+    "revPerSit": 5836
   },
   "reps": [
     {
@@ -44,21 +44,21 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 178,
+      "demos": 176,
       "sold": 79,
       "soldDollars": 1266646,
-      "closeRate": 44.4,
-      "revPerSit": 7116
+      "closeRate": 44.9,
+      "revPerSit": 7197
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 156,
-      "sold": 38,
-      "soldDollars": 611283,
-      "closeRate": 24.4,
-      "revPerSit": 3918
+      "demos": 155,
+      "sold": 37,
+      "soldDollars": 605696,
+      "closeRate": 23.9,
+      "revPerSit": 3908
     },
     {
       "name": "Leo Santana",
@@ -85,10 +85,10 @@
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 399,
-      "sold": 92,
-      "soldDollars": 1578463,
-      "conversion": 23.1
+      "apptsSet": 396,
+      "sold": 91,
+      "soldDollars": 1562740,
+      "conversion": 23.0
     },
     {
       "name": "JOSHUA",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-06T22:04:04.6833333Z"
+    "acculynxRun": "2026-12-07T10:04:53.3466667Z"
   }
 }
