@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-08"
   },
   "freshness": {
-    "acculynxRun": "2026-12-08T19:04:09.8Z",
+    "acculynxRun": "2026-12-08T22:04:04.6233333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-08T21:52:00.257315+00:00"
+    "builtAt": "2026-12-08T22:07:03.488364+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 492,
-    "sold": 172,
-    "soldDollars": 2884605,
-    "closeRate": 35.0,
-    "revPerSit": 5863
+    "demos": 495,
+    "sold": 174,
+    "soldDollars": 2909977,
+    "closeRate": 35.2,
+    "revPerSit": 5879
   },
   "reps": [
     {
@@ -55,40 +55,40 @@
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
       "demos": 155,
-      "sold": 38,
-      "soldDollars": 614678,
-      "closeRate": 24.5,
-      "revPerSit": 3966
+      "sold": 39,
+      "soldDollars": 626050,
+      "closeRate": 25.2,
+      "revPerSit": 4039
     },
     {
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 48,
+      "demos": 50,
       "sold": 10,
       "soldDollars": 171020,
-      "closeRate": 20.8,
-      "revPerSit": 3563
+      "closeRate": 20.0,
+      "revPerSit": 3420
     },
     {
       "name": "Dan Leverich",
       "short": "DANIEL LEVERICH",
       "role": "OUTSIDE SALES",
-      "demos": 37,
-      "sold": 12,
-      "soldDollars": 209075,
-      "closeRate": 32.4,
-      "revPerSit": 5651
+      "demos": 38,
+      "sold": 13,
+      "soldDollars": 223075,
+      "closeRate": 34.2,
+      "revPerSit": 5870
     }
   ],
   "setters": [
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 400,
-      "sold": 94,
-      "soldDollars": 1600979,
-      "conversion": 23.5
+      "apptsSet": 402,
+      "sold": 96,
+      "soldDollars": 1626351,
+      "conversion": 23.9
     },
     {
       "name": "JOSHUA",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-08T19:04:09.8Z"
+    "acculynxRun": "2026-12-08T22:04:04.6233333Z"
   }
 }
