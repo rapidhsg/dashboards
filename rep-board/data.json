@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-09T11:04:30-05:00",
+  "updated": "2026-12-09T14:04:14-05:00",
   "periods": {
     "week": "Dec 7 \u2013 Dec 13",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.45,
+      "close_rate": 0.4463,
       "close_counts": {
         "approved": 54,
-        "demos": 120
+        "demos": 121
       },
-      "sits": 120,
+      "sits": 121,
       "sales": {
         "week": {
           "amount": 59612,
@@ -29,11 +29,11 @@
           "count": 8
         },
         "quarter": {
-          "amount": 883482,
+          "amount": 884282,
           "count": 51
         },
         "year": {
-          "amount": 3324348,
+          "amount": 3325148,
           "count": 218
         }
       },
@@ -42,8 +42,8 @@
         "pct": 0.3619
       },
       "avg_ticket": {
-        "quarter": 17323,
-        "year": 15249
+        "quarter": 17339,
+        "year": 15253
       }
     },
     {
@@ -83,12 +83,12 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2193,
+      "close_rate": 0.2174,
       "close_counts": {
         "approved": 25,
-        "demos": 114
+        "demos": 115
       },
-      "sits": 115,
+      "sits": 116,
       "sales": {
         "week": {
           "amount": 39353,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3289,
+    "close_rate": 0.3272,
     "close_counts": {
       "approved": 125,
-      "demos": 380
+      "demos": 382
     },
-    "sits": 381,
+    "sits": 383,
     "sales": {
       "week": {
         "amount": 116924,
@@ -204,11 +204,11 @@
         "count": 18
       },
       "quarter": {
-        "amount": 2039516,
+        "amount": 2040316,
         "count": 120
       },
       "year": {
-        "amount": 7494248,
+        "amount": 7495048,
         "count": 417
       }
     },
@@ -217,8 +217,8 @@
       "pct": 0.3572
     },
     "avg_ticket": {
-      "quarter": 16996,
-      "year": 17972
+      "quarter": 17003,
+      "year": 17974
     }
   }
 }

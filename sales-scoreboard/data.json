@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-09"
   },
   "freshness": {
-    "acculynxRun": "2026-12-09T16:04:30.59Z",
+    "acculynxRun": "2026-12-09T19:04:14.72Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-09T18:52:12.613026+00:00"
+    "builtAt": "2026-12-09T19:06:52.660839+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 493,
+    "demos": 495,
     "sold": 174,
-    "soldDollars": 2919477,
-    "closeRate": 35.3,
-    "revPerSit": 5922
+    "soldDollars": 2920277,
+    "closeRate": 35.2,
+    "revPerSit": 5900
   },
   "reps": [
     {
@@ -44,21 +44,21 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 171,
+      "demos": 172,
       "sold": 80,
-      "soldDollars": 1285227,
-      "closeRate": 46.8,
-      "revPerSit": 7516
+      "soldDollars": 1286027,
+      "closeRate": 46.5,
+      "revPerSit": 7477
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 155,
+      "demos": 156,
       "sold": 39,
       "soldDollars": 626050,
-      "closeRate": 25.2,
-      "revPerSit": 4039
+      "closeRate": 25.0,
+      "revPerSit": 4013
     },
     {
       "name": "Leo Santana",
@@ -87,21 +87,21 @@
       "role": "APPT SETTER",
       "apptsSet": 394,
       "sold": 94,
-      "soldDollars": 1601176,
+      "soldDollars": 1601976,
       "conversion": 23.9
     },
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
-      "apptsSet": 287,
+      "apptsSet": 289,
       "sold": 61,
       "soldDollars": 1021092,
-      "conversion": 21.3
+      "conversion": 21.1
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-09T16:04:30.59Z"
+    "acculynxRun": "2026-12-09T19:04:14.72Z"
   }
 }
