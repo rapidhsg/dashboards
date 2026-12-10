@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-10T14:04:11-05:00",
+  "updated": "2026-12-10T17:04:02-05:00",
   "periods": {
     "week": "Dec 7 \u2013 Dec 13",
     "month": "December",
@@ -118,28 +118,28 @@
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.3171,
+      "close_rate": 0.3333,
       "close_counts": {
-        "approved": 13,
-        "demos": 41
+        "approved": 14,
+        "demos": 42
       },
-      "sits": 41,
+      "sits": 42,
       "sales": {
         "week": {
-          "amount": 14000,
-          "count": 1
+          "amount": 40349,
+          "count": 2
         },
         "month": {
-          "amount": 41024,
-          "count": 3
+          "amount": 67372,
+          "count": 4
         },
         "quarter": {
-          "amount": 223075,
-          "count": 13
+          "amount": 249424,
+          "count": 14
         },
         "year": {
-          "amount": 223075,
-          "count": 13
+          "amount": 249424,
+          "count": 14
         }
       },
       "gp": {
@@ -147,18 +147,18 @@
         "pct": 0.4467
       },
       "avg_ticket": {
-        "quarter": 17160,
-        "year": 17160
+        "quarter": 17816,
+        "year": 17816
       }
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1923,
+      "close_rate": 0.1887,
       "close_counts": {
         "approved": 10,
-        "demos": 52
+        "demos": 53
       },
-      "sits": 52,
+      "sits": 53,
       "sales": {
         "week": {
           "amount": 3960,
@@ -188,28 +188,28 @@
     }
   ],
   "team": {
-    "close_rate": 0.3256,
+    "close_rate": 0.3265,
     "close_counts": {
-      "approved": 127,
-      "demos": 390
+      "approved": 128,
+      "demos": 392
     },
-    "sits": 390,
+    "sits": 392,
     "sales": {
       "week": {
-        "amount": 158424,
-        "count": 10
+        "amount": 184773,
+        "count": 11
       },
       "month": {
-        "amount": 308307,
-        "count": 20
+        "amount": 334656,
+        "count": 21
       },
       "quarter": {
-        "amount": 2081816,
-        "count": 122
+        "amount": 2108165,
+        "count": 123
       },
       "year": {
-        "amount": 7536548,
-        "count": 419
+        "amount": 7562897,
+        "count": 420
       }
     },
     "gp": {
@@ -217,8 +217,8 @@
       "pct": 0.3572
     },
     "avg_ticket": {
-      "quarter": 17064,
-      "year": 17987
+      "quarter": 17140,
+      "year": 18007
     }
   }
 }

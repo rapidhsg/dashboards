@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-10"
   },
   "freshness": {
-    "acculynxRun": "2026-12-10T19:04:11.5366667Z",
+    "acculynxRun": "2026-12-10T22:04:02.3633333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-10T21:52:48.407777+00:00"
+    "builtAt": "2026-12-10T22:07:17.076930+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 495,
-    "sold": 174,
-    "soldDollars": 2936263,
+    "demos": 497,
+    "sold": 175,
+    "soldDollars": 2962612,
     "closeRate": 35.2,
-    "revPerSit": 5932
+    "revPerSit": 5961
   },
   "reps": [
     {
@@ -64,21 +64,21 @@
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 52,
+      "demos": 53,
       "sold": 10,
       "soldDollars": 171020,
-      "closeRate": 19.2,
-      "revPerSit": 3289
+      "closeRate": 18.9,
+      "revPerSit": 3227
     },
     {
       "name": "Dan Leverich",
       "short": "DANIEL LEVERICH",
       "role": "OUTSIDE SALES",
-      "demos": 41,
-      "sold": 13,
-      "soldDollars": 223075,
-      "closeRate": 31.7,
-      "revPerSit": 5441
+      "demos": 42,
+      "sold": 14,
+      "soldDollars": 249424,
+      "closeRate": 33.3,
+      "revPerSit": 5939
     }
   ],
   "setters": [
@@ -86,14 +86,14 @@
       "name": "MARCO",
       "role": "APPT SETTER",
       "apptsSet": 394,
-      "sold": 95,
-      "soldDollars": 1631976,
-      "conversion": 24.1
+      "sold": 96,
+      "soldDollars": 1658325,
+      "conversion": 24.4
     },
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
-      "apptsSet": 294,
+      "apptsSet": 295,
       "sold": 61,
       "soldDollars": 957758,
       "conversion": 20.7
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-10T19:04:11.5366667Z"
+    "acculynxRun": "2026-12-10T22:04:02.3633333Z"
   }
 }
