@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-10T11:04:23-05:00",
+  "updated": "2026-12-10T14:04:11-05:00",
   "periods": {
     "week": "Dec 7 \u2013 Dec 13",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4426,
+      "close_rate": 0.439,
       "close_counts": {
         "approved": 54,
-        "demos": 122
+        "demos": 123
       },
-      "sits": 122,
+      "sits": 123,
       "sales": {
         "week": {
           "amount": 59612,
@@ -83,12 +83,12 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2261,
+      "close_rate": 0.2241,
       "close_counts": {
         "approved": 26,
-        "demos": 115
+        "demos": 116
       },
-      "sits": 116,
+      "sits": 117,
       "sales": {
         "week": {
           "amount": 50853,
@@ -118,12 +118,12 @@
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.325,
+      "close_rate": 0.3171,
       "close_counts": {
         "approved": 13,
-        "demos": 40
+        "demos": 41
       },
-      "sits": 40,
+      "sits": 41,
       "sales": {
         "week": {
           "amount": 14000,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1961,
+      "close_rate": 0.1923,
       "close_counts": {
         "approved": 10,
-        "demos": 51
+        "demos": 52
       },
-      "sits": 51,
+      "sits": 52,
       "sales": {
         "week": {
           "amount": 3960,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.329,
+    "close_rate": 0.3256,
     "close_counts": {
       "approved": 127,
-      "demos": 386
+      "demos": 390
     },
-    "sits": 386,
+    "sits": 390,
     "sales": {
       "week": {
         "amount": 158424,
