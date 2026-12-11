@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-11T14:04:03-05:00",
+  "updated": "2026-12-11T17:04:15-05:00",
   "periods": {
     "week": "Dec 7 \u2013 Dec 13",
     "month": "December",
@@ -13,28 +13,28 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.44,
+      "close_rate": 0.4444,
       "close_counts": {
-        "approved": 55,
-        "demos": 125
+        "approved": 56,
+        "demos": 126
       },
-      "sits": 125,
+      "sits": 126,
       "sales": {
         "week": {
-          "amount": 64378,
-          "count": 4
+          "amount": 86845,
+          "count": 5
         },
         "month": {
-          "amount": 134643,
-          "count": 9
+          "amount": 157110,
+          "count": 10
         },
         "quarter": {
-          "amount": 889037,
-          "count": 52
+          "amount": 911505,
+          "count": 53
         },
         "year": {
-          "amount": 3329903,
-          "count": 219
+          "amount": 3352371,
+          "count": 220
         }
       },
       "gp": {
@@ -42,8 +42,8 @@
         "pct": 0.3619
       },
       "avg_ticket": {
-        "quarter": 17097,
-        "year": 15205
+        "quarter": 17198,
+        "year": 15238
       }
     },
     {
@@ -73,8 +73,8 @@
         }
       },
       "gp": {
-        "amount": 619094,
-        "pct": 0.3561
+        "amount": 691337,
+        "pct": 0.3517
       },
       "avg_ticket": {
         "quarter": 18606,
@@ -83,28 +83,28 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2222,
+      "close_rate": 0.2288,
       "close_counts": {
-        "approved": 26,
-        "demos": 117
+        "approved": 27,
+        "demos": 118
       },
-      "sits": 118,
+      "sits": 119,
       "sales": {
         "week": {
-          "amount": 50853,
-          "count": 4
+          "amount": 79713,
+          "count": 5
         },
         "month": {
-          "amount": 50853,
-          "count": 4
+          "amount": 79713,
+          "count": 5
         },
         "quarter": {
-          "amount": 375113,
-          "count": 25
+          "amount": 403973,
+          "count": 26
         },
         "year": {
-          "amount": 1387919,
-          "count": 80
+          "amount": 1416780,
+          "count": 81
         }
       },
       "gp": {
@@ -112,8 +112,8 @@
         "pct": 0.334
       },
       "avg_ticket": {
-        "quarter": 15005,
-        "year": 17349
+        "quarter": 15537,
+        "year": 17491
       }
     },
     {
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1887,
+      "close_rate": 0.1852,
       "close_counts": {
         "approved": 10,
-        "demos": 53
+        "demos": 54
       },
-      "sits": 53,
+      "sits": 54,
       "sales": {
         "week": {
           "amount": 3960,
@@ -178,8 +178,8 @@
         }
       },
       "gp": {
-        "amount": 24861,
-        "pct": 0.467
+        "amount": 37252,
+        "pct": 0.4818
       },
       "avg_ticket": {
         "quarter": 16977,
@@ -188,37 +188,37 @@
     }
   ],
   "team": {
-    "close_rate": 0.3258,
+    "close_rate": 0.3283,
     "close_counts": {
-      "approved": 129,
-      "demos": 396
+      "approved": 131,
+      "demos": 399
     },
-    "sits": 396,
+    "sits": 399,
     "sales": {
       "week": {
-        "amount": 189539,
-        "count": 12
+        "amount": 240867,
+        "count": 14
       },
       "month": {
-        "amount": 339410,
-        "count": 22
+        "amount": 390738,
+        "count": 24
       },
       "quarter": {
-        "amount": 2112919,
-        "count": 124
+        "amount": 2164247,
+        "count": 126
       },
       "year": {
-        "amount": 7567651,
-        "count": 421
+        "amount": 7618979,
+        "count": 423
       }
     },
     "gp": {
-      "amount": 2204714,
-      "pct": 0.3572
+      "amount": 2289350,
+      "pct": 0.3564
     },
     "avg_ticket": {
-      "quarter": 17040,
-      "year": 17975
+      "quarter": 17177,
+      "year": 18012
     }
   }
 }
