@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-12T05:04:39-05:00",
+  "updated": "2026-12-12T08:04:16-05:00",
   "periods": {
     "week": "Dec 7 \u2013 Dec 13",
     "month": "December",
@@ -118,12 +118,12 @@
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.3256,
+      "close_rate": 0.3182,
       "close_counts": {
         "approved": 14,
-        "demos": 43
+        "demos": 44
       },
-      "sits": 43,
+      "sits": 44,
       "sales": {
         "week": {
           "amount": 40349,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3283,
+    "close_rate": 0.3275,
     "close_counts": {
       "approved": 131,
-      "demos": 399
+      "demos": 400
     },
-    "sits": 399,
+    "sits": 400,
     "sales": {
       "week": {
         "amount": 241467,

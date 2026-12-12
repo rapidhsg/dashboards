@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-12"
   },
   "freshness": {
-    "acculynxRun": "2026-12-12T10:04:39.6433333Z",
+    "acculynxRun": "2026-12-12T13:04:16.5166667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-12T12:54:24.996014+00:00"
+    "builtAt": "2026-12-12T13:07:37.448343+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 495,
+    "demos": 496,
     "sold": 171,
     "soldDollars": 2910869,
     "closeRate": 34.5,
-    "revPerSit": 5881
+    "revPerSit": 5869
   },
   "reps": [
     {
@@ -74,11 +74,11 @@
       "name": "Dan Leverich",
       "short": "DANIEL LEVERICH",
       "role": "OUTSIDE SALES",
-      "demos": 43,
+      "demos": 44,
       "sold": 14,
       "soldDollars": 249424,
-      "closeRate": 32.6,
-      "revPerSit": 5801
+      "closeRate": 31.8,
+      "revPerSit": 5669
     }
   ],
   "setters": [
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-12T10:04:39.6433333Z"
+    "acculynxRun": "2026-12-12T13:04:16.5166667Z"
   }
 }
