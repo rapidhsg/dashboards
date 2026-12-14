@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-14T23:22:17.689581+00:00"
+    "builtAt": "2026-12-14T23:24:46.366395+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1768,7 +1768,8 @@
         }
       ],
       "rep": false,
-      "tag": ""
+      "tag": "",
+      "group": "Leadership"
     },
     {
       "name": "Richie Troy",
@@ -1798,7 +1799,8 @@
         }
       ],
       "rep": false,
-      "tag": ""
+      "tag": "",
+      "group": "Leadership"
     },
     {
       "name": "Bryan Natole",
@@ -1828,7 +1830,8 @@
         }
       ],
       "rep": false,
-      "tag": ""
+      "tag": "",
+      "group": "Leadership"
     },
     {
       "name": "Michael Meinardus",
@@ -1858,7 +1861,8 @@
         }
       ],
       "rep": false,
-      "tag": ""
+      "tag": "",
+      "group": "Leadership"
     },
     {
       "name": "Maha Abdelal",
@@ -1888,7 +1892,8 @@
         }
       ],
       "rep": false,
-      "tag": ""
+      "tag": "",
+      "group": "Leadership"
     },
     {
       "name": "Ryan Romero",
@@ -1918,7 +1923,8 @@
         }
       ],
       "rep": false,
-      "tag": ""
+      "tag": "",
+      "group": "Production"
     },
     {
       "name": "Kevin Vanegas",
@@ -1948,7 +1954,8 @@
         }
       ],
       "rep": false,
-      "tag": ""
+      "tag": "",
+      "group": "Production"
     },
     {
       "name": "Francesco Ambrosio",
@@ -1978,7 +1985,8 @@
         }
       ],
       "rep": true,
-      "tag": ""
+      "tag": "",
+      "group": "Sales"
     },
     {
       "name": "Mike Dietrich",
@@ -2008,7 +2016,8 @@
         }
       ],
       "rep": true,
-      "tag": ""
+      "tag": "",
+      "group": "Sales"
     },
     {
       "name": "Joe Young",
@@ -2038,7 +2047,8 @@
         }
       ],
       "rep": true,
-      "tag": ""
+      "tag": "",
+      "group": "Sales"
     },
     {
       "name": "Leo Santana",
@@ -2068,7 +2078,8 @@
         }
       ],
       "rep": true,
-      "tag": ""
+      "tag": "",
+      "group": "Sales"
     },
     {
       "name": "Dan Leverich",
@@ -2098,7 +2109,8 @@
         }
       ],
       "rep": true,
-      "tag": ""
+      "tag": "",
+      "group": "Sales"
     }
   ],
   "people": {
@@ -2134,6 +2146,7 @@
     {
       "photo": "photos/joseph-elshazly.webp",
       "name": "Joseph Elshazly",
+      "group": "Leadership",
       "role": "Visionary",
       "does": [
         "Vision and big ideas",
@@ -2150,6 +2163,7 @@
     {
       "photo": "photos/richie-troy.webp",
       "name": "Richie Troy",
+      "group": "Leadership",
       "role": "COO / Sales Manager",
       "does": [
         "Revenue",
@@ -2166,6 +2180,7 @@
     {
       "photo": "photos/michael-meinardus.webp",
       "name": "Michael Meinardus",
+      "group": "Leadership",
       "role": "Operations Director",
       "does": [
         "Project execution and customer satisfaction",
@@ -2182,6 +2197,7 @@
     {
       "photo": "photos/maha-abdelal.webp",
       "name": "Maha Abdelal",
+      "group": "Leadership",
       "role": "Finance / Admin Director",
       "does": [
         "CFO duties",
@@ -2198,6 +2214,7 @@
     {
       "photo": "photos/ryan-romero.webp",
       "name": "Ryan Romero",
+      "group": "Production",
       "role": "Production Manager",
       "does": [
         "Runs the sub crews",
@@ -2214,6 +2231,7 @@
     {
       "photo": "photos/kevin-vanegas.webp",
       "name": "Kevin Vanegas",
+      "group": "Production",
       "role": "Project Manager",
       "does": [
         "Runs the sub crews",
