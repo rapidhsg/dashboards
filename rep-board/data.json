@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-14T05:05:06-05:00",
+  "updated": "2026-12-14T08:04:37-05:00",
   "periods": {
     "week": "Dec 14 \u2013 Dec 20",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4308,
+      "close_rate": 0.4211,
       "close_counts": {
         "approved": 56,
-        "demos": 130
+        "demos": 133
       },
-      "sits": 130,
+      "sits": 133,
       "sales": {
         "week": {
           "amount": 0,
@@ -178,8 +178,8 @@
         }
       },
       "gp": {
-        "amount": 37252,
-        "pct": 0.4818
+        "amount": 37092,
+        "pct": 0.4797
       },
       "avg_ticket": {
         "quarter": 17044,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3251,
+    "close_rate": 0.3227,
     "close_counts": {
       "approved": 132,
-      "demos": 406
+      "demos": 409
     },
-    "sits": 406,
+    "sits": 409,
     "sales": {
       "week": {
         "amount": 0,
@@ -213,8 +213,8 @@
       }
     },
     "gp": {
-      "amount": 2289350,
-      "pct": 0.3564
+      "amount": 2289190,
+      "pct": 0.3563
     },
     "avg_ticket": {
       "quarter": 17172,
