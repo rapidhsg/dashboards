@@ -351,7 +351,7 @@ S.climb = function(){
   function q(label, v, g, money, i){
     if (!g) return "";
     var s = v/g, k = status(s, c.qShare), gap = v - g*c.qShare;
-    return '<div class="pnl qk wm in"' + dl(i) + '><div><div class="lbl">' + label + '</div><div class="num">' + (money ? up(v,"M") : up(v)) + '</div></div><span class="chip ' + k[0] + '">' + k[1] + "</span>" +
+    return '<div class="pnl qk in"' + dl(i) + '><div><div class="lbl">' + label + '</div><div class="num">' + (money ? up(v,"M") : up(v)) + '</div></div><span class="chip ' + k[0] + '">' + k[1] + "</span>" +
       '<div class="bar"><i class="' + k[0] + '" data-w="' + Math.min(100,s*100) + '"></i><u style="left:' + (c.qShare*100) + '%"></u></div>' +
       '<div class="help">' + pct(s) + " of " + (money ? M(g) : N(g)) + " goal · " + (gap >= 0 ? (money ? M(gap) : N(gap)) + " ahead of pace" : (money ? M(-gap) : N(-gap)) + " behind pace") + "</div></div>";
   }
@@ -421,7 +421,7 @@ S.sold = function(){
       '</div><div class="w">' + esc(x.rep) + "<small>" + esc(x.town || "") + (x.upgrade ? " · UPGRADE" : "") + '</small></div><div class="a">' + $(x.amount) + "</div></div>"; }).join("");
   var left = '<div class="soldL"><div class="pnl y in"><div class="bell">' + fa("bell") + '</div><div class="lbl" style="margin-top:10px">Sold this week</div><div class="num yl">' + up(D.records.thisWeek,"M") + "</div>" +
     (nToday ? '<div style="margin-top:14px"><span class="chip r" style="font-size:28px">' + nToday + " SOLD TODAY</span></div>" : "") + "</div>" +
-    '<div class="pnl wm in"' + dl(2) + '><div class="lbl">Jobs sold · ' + D.climb.year + '</div><div class="num">' + up(D.records.jobsSoldThisYear) + "</div></div></div>";
+    '<div class="pnl in"' + dl(2) + '><div class="lbl">Jobs sold · ' + D.climb.year + '</div><div class="num">' + up(D.records.jobsSoldThisYear) + "</div></div></div>";
   return { eyebrow: "Sales · Live ticker", html: H("Just", "sold.", "The latest signed jobs") + '<div class="body"><div class="sold">' + left + '<div class="ticker">' + rows + "</div></div></div>", confetti: nToday > 0 };
 };
 
@@ -434,7 +434,7 @@ S.reviews = function(){
   var body = '<div class="rev"><div class="pnl quote in"><div class="qm">"</div><div class="stars">' + stars + '</div><div class="txt">' + esc(qq.text) + '</div><div class="who">' + esc(qq.name) + " <span>· " + esc(qq.location) + " · " + day(qq.date) + "</span></div></div>" +
     '<div class="rstats"><div class="pnl in"' + dl(2) + '><div class="lbl">5-star reviews · this week ' + wkst + '</div><div class="num yl">' + R.fiveStarWeek + '<span class="mu" style="font-size:48px"> / ' + goal + '</span></div><div class="wk">' + bars + "</div></div>" +
     '<div class="pnl in"' + dl(3) + '><div class="lbl">This month · this year</div><div class="num">' + up(R.fiveStarMonth) + '<span class="mu"> · </span>' + up(R.fiveStarYear) + "</div></div>" +
-    '<div class="pnl wm in"' + dl(4) + '><div class="lbl">All-time 5-stars · avg rating</div><div class="num">' + up(R.fiveStarAllTime) + ' <span class="yl">' + R.avg + "</span></div></div>" +
+    '<div class="pnl in"' + dl(4) + '><div class="lbl">All-time 5-stars · avg rating</div><div class="num">' + up(R.fiveStarAllTime) + ' <span class="yl">' + R.avg + "</span></div></div>" +
     (R.daysSinceBad != null ? '<div class="pnl g in"' + dl(5) + '><div class="lbl">Days since a review under 4 stars</div><div class="num gd">' + up(R.daysSinceBad) + "</div></div>" : "") + "</div></div>";
   return { eyebrow: "Customers · Google reviews", html: H("The review", "wall.") + '<div class="body">' + body + "</div>" };
 };
@@ -457,7 +457,7 @@ S.records = function(){
   var hot = D.reps.slice().sort(function(a,b){ return b.streakWeeks - a.streakWeeks; })[0];
   if (hot && hot.streakWeeks >= 3) c.push(["fire", hot.streakWeeks + " weeks", hot.short + " · weeks in a row with at least one sale", true]);
   if (c.length < 6) c.push(["house", N(R.jobsSoldThisYear), "Jobs sold in " + y]);
-  var html = '<div class="recs">' + c.slice(0,6).map(function(x, i){ return '<div class="pnl rec wm in' + (x[3] ? " hot" : "") + '"' + dl(i) + ">" + fa(x[0], "ic") + '<div class="num' + (x[3] ? " yl" : "") + '">' + esc(x[1]) + '</div><div class="help">' + esc(x[2]) + "</div></div>"; }).join("") + "</div>";
+  var html = '<div class="recs">' + c.slice(0,6).map(function(x, i){ return '<div class="pnl rec in' + (x[3] ? " hot" : "") + '"' + dl(i) + ">" + fa(x[0], "ic") + '<div class="num' + (x[3] ? " yl" : "") + '">' + esc(x[1]) + '</div><div class="help">' + esc(x[2]) + "</div></div>"; }).join("") + "</div>";
   return { eyebrow: "Sales · Records " + y, html: H("Records &amp;", "wins.") + '<div class="body">' + html + "</div>" };
 };
 
@@ -483,7 +483,7 @@ S.fun = function(){
   var tiles = [["house-chimney", up(F.homesProtected), "Homes protected by Rapid · all time"], ["sack-dollar", up(F.salesAllTime,"M"), "Sold since day one"],
     ["money-bill-wave", F.billStackFeet + " FT", y + " sales stacked in $100 bills · " + story], ["bullseye", up(F.avgTicketYear,"$"), "Average ticket · " + y],
     ["phone-volume", up(F.leadsThisYear), "Leads in " + y + " · " + N(F.sitsThisYear) + " sits"]];
-  var html = '<div class="fun">' + tiles.map(function(t, i){ return '<div class="pnl fn wm in"' + dl(i) + ">" + fa(t[0], "ic") + '<div class="num">' + t[1] + '</div><div class="help">' + t[2] + "</div></div>"; }).join("") +
+  var html = '<div class="fun">' + tiles.map(function(t, i){ return '<div class="pnl fn in"' + dl(i) + ">" + fa(t[0], "ic") + '<div class="num">' + t[1] + '</div><div class="help">' + t[2] + "</div></div>"; }).join("") +
     '<div class="pnl y fn in" id="wx"' + dl(5) + ">" + fa("helmet-safety", "ic") + '<div class="num">' + up(F.jobsInstalledThisYear) + '</div><div class="help">Jobs installed · ' + y + "</div></div></div>";
   return { eyebrow: "Company · By the numbers", html: H("By the", "numbers.") + '<div class="body">' + html + "</div>", after: weather };
 };
