@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-14T23:14:34.877947+00:00"
+    "builtAt": "2026-12-14T23:20:53.140805+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1739,6 +1739,368 @@
     "avgTicketYear": 19405,
     "jobsInstalledThisYear": 477
   },
+  "crew": [
+    {
+      "name": "Joseph Elshazly",
+      "role": "Visionary",
+      "photo": "photos/joseph-elshazly.webp",
+      "does": [
+        "Vision and big ideas",
+        "Culture",
+        "Big relationships",
+        "Business plan and core processes"
+      ],
+      "stats": [
+        {
+          "v": 140.5,
+          "f": "%",
+          "l": "Of the 2026 goal"
+        },
+        {
+          "v": 2596,
+          "f": "N",
+          "l": "Homes protected, all time"
+        },
+        {
+          "v": 873,
+          "f": "N",
+          "l": "5-star Google reviews"
+        }
+      ],
+      "rep": false,
+      "tag": ""
+    },
+    {
+      "name": "Richie Troy",
+      "role": "COO / Sales Manager",
+      "photo": "photos/richie-troy.webp",
+      "does": [
+        "Revenue",
+        "Sales process and metrics",
+        "Training and development",
+        "Recruiting and team building"
+      ],
+      "stats": [
+        {
+          "v": 2187845,
+          "f": "M",
+          "l": "Sales team, Q4 2026"
+        },
+        {
+          "v": 35.9,
+          "f": "%",
+          "l": "Close rate, last 30 days"
+        },
+        {
+          "v": 85.0,
+          "f": "%",
+          "l": "Sit rate, last 30 days"
+        }
+      ],
+      "rep": false,
+      "tag": ""
+    },
+    {
+      "name": "Bryan Natole",
+      "role": "Marketing Director",
+      "photo": null,
+      "does": [
+        "Brand",
+        "Lead generation",
+        "Growth initiatives",
+        "Marketing strategy and budget"
+      ],
+      "stats": [
+        {
+          "v": 3207,
+          "f": "N",
+          "l": "Leads in 2026"
+        },
+        {
+          "v": 1998,
+          "f": "N",
+          "l": "Appointments set in 2026"
+        },
+        {
+          "v": 190,
+          "f": "N",
+          "l": "5-star reviews in 2026"
+        }
+      ],
+      "rep": false,
+      "tag": ""
+    },
+    {
+      "name": "Michael Meinardus",
+      "role": "Operations Director",
+      "photo": "photos/michael-meinardus.webp",
+      "does": [
+        "Project execution and customer satisfaction",
+        "Job costing and margin control",
+        "Scheduling and workflow",
+        "Safety and compliance"
+      ],
+      "stats": [
+        {
+          "v": 9426993,
+          "f": "M",
+          "l": "Revenue installed in 2026"
+        },
+        {
+          "v": 36.87,
+          "f": "%",
+          "l": "Gross profit, last 30 days"
+        },
+        {
+          "v": 580497.13,
+          "f": "M",
+          "l": "Backlog lined up"
+        }
+      ],
+      "rep": false,
+      "tag": ""
+    },
+    {
+      "name": "Maha Abdelal",
+      "role": "Finance / Admin Director",
+      "photo": "photos/maha-abdelal.webp",
+      "does": [
+        "CFO duties",
+        "Accounting and payables",
+        "Bookkeeping",
+        "Keeps the money right"
+      ],
+      "stats": [
+        {
+          "v": 9624735,
+          "f": "M",
+          "l": "Sold in 2026"
+        },
+        {
+          "v": 9426993,
+          "f": "M",
+          "l": "Revenue installed in 2026"
+        },
+        {
+          "v": 477,
+          "f": "N",
+          "l": "Roofs installed in 2026"
+        }
+      ],
+      "rep": false,
+      "tag": ""
+    },
+    {
+      "name": "Ryan Romero",
+      "role": "Production Manager",
+      "photo": "photos/ryan-romero.webp",
+      "does": [
+        "Runs the sub crews",
+        "Customer liaison on the job",
+        "Builds to standard, contract and code",
+        "Profit protector"
+      ],
+      "stats": [
+        {
+          "v": 477,
+          "f": "N",
+          "l": "Roofs installed in 2026"
+        },
+        {
+          "v": 237639.74,
+          "f": "M",
+          "l": "On the schedule this week"
+        },
+        {
+          "v": 109391,
+          "f": "M",
+          "l": "Sold personally in 2026"
+        }
+      ],
+      "rep": false,
+      "tag": ""
+    },
+    {
+      "name": "Kevin Vanegas",
+      "role": "Project Manager",
+      "photo": "photos/kevin-vanegas.webp",
+      "does": [
+        "Runs the sub crews",
+        "Customer liaison on the job",
+        "Builds to standard, contract and code",
+        "Job site brand advocate"
+      ],
+      "stats": [
+        {
+          "v": 168,
+          "f": "N",
+          "l": "Roofs installed, Q4 2026"
+        },
+        {
+          "v": 237639.74,
+          "f": "M",
+          "l": "On the schedule this week"
+        },
+        {
+          "v": 190,
+          "f": "N",
+          "l": "5-star reviews in 2026"
+        }
+      ],
+      "rep": false,
+      "tag": ""
+    },
+    {
+      "name": "Francesco Ambrosio",
+      "role": "Outside Sales Lead",
+      "photo": "photos/francesco-ambrosio.webp",
+      "does": [
+        "Leads the sales floor",
+        "Serves homeowners and closes deals",
+        "Builds relationships",
+        "Builds a personal brand"
+      ],
+      "stats": [
+        {
+          "v": 2454612,
+          "f": "M",
+          "l": "Sold in 2026"
+        },
+        {
+          "v": 100,
+          "f": "N",
+          "l": "Homeowners signed in 2026"
+        },
+        {
+          "v": 453552,
+          "f": "M",
+          "l": "Sold, Q4 2026"
+        }
+      ],
+      "rep": true,
+      "tag": ""
+    },
+    {
+      "name": "Mike Dietrich",
+      "role": "Outside Sales",
+      "photo": "photos/mike-dietrich.webp",
+      "does": [
+        "Serves homeowners and closes deals",
+        "Builds relationships",
+        "Builds a personal brand",
+        "Gets better every week"
+      ],
+      "stats": [
+        {
+          "v": 3352371,
+          "f": "M",
+          "l": "Sold in 2026"
+        },
+        {
+          "v": 220,
+          "f": "N",
+          "l": "Homeowners signed in 2026"
+        },
+        {
+          "v": 911505,
+          "f": "M",
+          "l": "Sold, Q4 2026"
+        }
+      ],
+      "rep": true,
+      "tag": ""
+    },
+    {
+      "name": "Joe Young",
+      "role": "Outside Sales",
+      "photo": "photos/joe-young.webp",
+      "does": [
+        "Serves homeowners and closes deals",
+        "Builds relationships",
+        "Builds a personal brand",
+        "Gets better every week"
+      ],
+      "stats": [
+        {
+          "v": 1432779,
+          "f": "M",
+          "l": "Sold in 2026"
+        },
+        {
+          "v": 82,
+          "f": "N",
+          "l": "Homeowners signed in 2026"
+        },
+        {
+          "v": 419972,
+          "f": "M",
+          "l": "Sold, Q4 2026"
+        }
+      ],
+      "rep": true,
+      "tag": ""
+    },
+    {
+      "name": "Leo Santana",
+      "role": "Outside Sales",
+      "photo": null,
+      "does": [
+        "Serves homeowners and closes deals",
+        "Builds relationships",
+        "Builds a personal brand",
+        "Gets better every week"
+      ],
+      "stats": [
+        {
+          "v": 153393,
+          "f": "M",
+          "l": "Sold in 2026"
+        },
+        {
+          "v": 9,
+          "f": "N",
+          "l": "Homeowners signed in 2026"
+        },
+        {
+          "v": 17044,
+          "f": "M",
+          "l": "Average ticket, Q4 2026"
+        }
+      ],
+      "rep": true,
+      "tag": ""
+    },
+    {
+      "name": "Dan Leverich",
+      "role": "Outside Sales",
+      "photo": null,
+      "does": [
+        "Serves homeowners and closes deals",
+        "Builds relationships",
+        "Builds a personal brand",
+        "Gets better every week"
+      ],
+      "stats": [
+        {
+          "v": 249424,
+          "f": "M",
+          "l": "Sold in 2026"
+        },
+        {
+          "v": 14,
+          "f": "N",
+          "l": "Homeowners signed in 2026"
+        },
+        {
+          "v": 17816,
+          "f": "M",
+          "l": "Average ticket, Q4 2026"
+        }
+      ],
+      "rep": true,
+      "tag": ""
+    }
+  ],
   "people": {
     "birthdays": [],
     "anniversaries": [],
@@ -1770,49 +2132,136 @@
   "tagline": "We Are Rapid For A Reason.",
   "team": [
     {
-      "photo": "photos/ryan-romero.webp",
-      "name": "Ryan Romero",
-      "role": "Production Manager"
-    },
-    {
-      "photo": "photos/michael-meinardus.webp",
-      "name": "Michael Meinardus",
-      "role": "Operations Director"
-    },
-    {
-      "photo": "photos/maha-abdelal.webp",
-      "name": "Maha Abdelal",
-      "role": "Finance/Admin Director"
+      "photo": "photos/joseph-elshazly.webp",
+      "name": "Joseph Elshazly",
+      "role": "Visionary",
+      "does": [
+        "Vision and big ideas",
+        "Culture",
+        "Big relationships",
+        "Business plan and core processes"
+      ],
+      "stats": [
+        "yearPctGoal",
+        "homesProtected",
+        "fiveStarAllTime"
+      ]
     },
     {
       "photo": "photos/richie-troy.webp",
       "name": "Richie Troy",
-      "role": "COO / Sales Manager"
+      "role": "COO / Sales Manager",
+      "does": [
+        "Revenue",
+        "Sales process and metrics",
+        "Training and development",
+        "Recruiting and team building"
+      ],
+      "stats": [
+        "teamSalesQ",
+        "closeRateR30",
+        "sitRateR30"
+      ]
     },
     {
-      "photo": "photos/joseph-elshazly.webp",
-      "name": "Joseph Elshazly",
-      "role": "Visionary"
+      "photo": "photos/michael-meinardus.webp",
+      "name": "Michael Meinardus",
+      "role": "Operations Director",
+      "does": [
+        "Project execution and customer satisfaction",
+        "Job costing and margin control",
+        "Scheduling and workflow",
+        "Safety and compliance"
+      ],
+      "stats": [
+        "revenueYear",
+        "gpR30",
+        "backlog"
+      ]
     },
     {
-      "photo": "photos/francesco-ambrosio.webp",
-      "name": "Francesco Ambrosio",
-      "role": "Outside Sales Lead"
+      "photo": "photos/maha-abdelal.webp",
+      "name": "Maha Abdelal",
+      "role": "Finance / Admin Director",
+      "does": [
+        "CFO duties",
+        "Accounting and payables",
+        "Bookkeeping",
+        "Keeps the money right"
+      ],
+      "stats": [
+        "yearSales",
+        "revenueYear",
+        "jobsInstalledYear"
+      ]
     },
     {
-      "photo": "photos/mike-dietrich.webp",
-      "name": "Mike Dietrich",
-      "role": "Outside Sales"
-    },
-    {
-      "photo": "photos/joe-young.webp",
-      "name": "Joe Young",
-      "role": "Outside Sales"
+      "photo": "photos/ryan-romero.webp",
+      "name": "Ryan Romero",
+      "role": "Production Manager",
+      "does": [
+        "Runs the sub crews",
+        "Customer liaison on the job",
+        "Builds to standard, contract and code",
+        "Profit protector"
+      ],
+      "stats": [
+        "jobsInstalledYear",
+        "scheduledWeek",
+        "soldBy:Ryan Romero"
+      ]
     },
     {
       "photo": "photos/kevin-vanegas.webp",
       "name": "Kevin Vanegas",
-      "role": "Project Manager"
+      "role": "Project Manager",
+      "does": [
+        "Runs the sub crews",
+        "Customer liaison on the job",
+        "Builds to standard, contract and code",
+        "Job site brand advocate"
+      ],
+      "stats": [
+        "jobsInstalledQ",
+        "scheduledWeek",
+        "fiveStarYear"
+      ]
+    },
+    {
+      "photo": "photos/francesco-ambrosio.webp",
+      "name": "Francesco Ambrosio",
+      "role": "Outside Sales Lead",
+      "rep": "Francesco Ambrosio",
+      "does": [
+        "Leads the sales floor",
+        "Serves homeowners and closes deals",
+        "Builds relationships",
+        "Builds a personal brand"
+      ]
+    },
+    {
+      "photo": "photos/mike-dietrich.webp",
+      "name": "Mike Dietrich",
+      "role": "Outside Sales",
+      "rep": "Michael Dietrich",
+      "does": [
+        "Serves homeowners and closes deals",
+        "Builds relationships",
+        "Builds a personal brand",
+        "Gets better every week"
+      ]
+    },
+    {
+      "photo": "photos/joe-young.webp",
+      "name": "Joe Young",
+      "role": "Outside Sales",
+      "rep": "Joseph Young",
+      "does": [
+        "Serves homeowners and closes deals",
+        "Builds relationships",
+        "Builds a personal brand",
+        "Gets better every week"
+      ]
     }
   ],
   "slideSeconds": 15,
