@@ -1,13 +1,40 @@
 {
-  "_comment": "Quarterly goals — the ONLY thing updated by hand each quarter. Keys are the thermometer metric keys (thermometer/config.json) and MUST match the dashboards' quarter label exactly (e.g. 'Q4 2026', 'Q1 2027'). 'in_progress' is the weekly install target (Revenue Installed goal / 13 weeks). Update these 7 numbers at the start of each quarter. NOTE: 'Q1 2027' holds PLACEHOLDER numbers (copied from Q4 2026) so the board never freezes at the year rollover — replace all 7 with the real 2027 Q1 goals when they're set.",
+  "_comment": "Quarterly goals — the ONLY thing updated by hand each quarter. Keys are the thermometer metric keys (thermometer/config.json) and MUST match the dashboards' quarter label exactly (e.g. 'Q4 2026', 'Q1 2027'). 'in_progress' is the weekly install target (Revenue Installed goal / 13 weeks). Update these 7 numbers at the start of each quarter. 2027 goals come from the '2027 Rapid Roofing Quarterly Goals' sheet (Q1 to Q4 tabs, Q GOAL column; Total Jobs -> jobs, Upgrades ($) -> upsells), entered Dec 14, 2026.",
   "Q1 2027": {
-    "sales": 3018750,
-    "in_progress": 222923,
-    "revenue": 2898000,
-    "upsells": 202860,
-    "leads": 1278,
-    "sits": 575,
-    "jobs": 166
+    "sales": 3450000,
+    "in_progress": 254769,
+    "revenue": 3312000,
+    "upsells": 345000,
+    "leads": 1139,
+    "sits": 581,
+    "jobs": 174
+  },
+  "Q2 2027": {
+    "sales": 4050000,
+    "in_progress": 299077,
+    "revenue": 3888000,
+    "upsells": 405000,
+    "leads": 1338,
+    "sits": 682,
+    "jobs": 205
+  },
+  "Q3 2027": {
+    "sales": 4050000,
+    "in_progress": 299077,
+    "revenue": 3888000,
+    "upsells": 405000,
+    "leads": 1338,
+    "sits": 682,
+    "jobs": 205
+  },
+  "Q4 2027": {
+    "sales": 3450000,
+    "in_progress": 254769,
+    "revenue": 3312000,
+    "upsells": 345000,
+    "leads": 1139,
+    "sits": 581,
+    "jobs": 174
   },
   "Q2 2026": {
     "sales": 2055000,
