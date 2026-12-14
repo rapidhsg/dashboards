@@ -1,0 +1,1824 @@
+{
+  "updated": "2026-12-14T17:04:13-05:00",
+  "reportDate": "2026-12-14",
+  "freshness": {
+    "acculynxRun": "2026-12-14T22:04:13.4466667Z",
+    "scheduleET": [
+      "05:00",
+      "08:00",
+      "11:00",
+      "14:00",
+      "17:00"
+    ],
+    "lagMinutes": 20,
+    "builtAt": "2026-12-14T22:48:48.646672+00:00"
+  },
+  "climb": {
+    "year": 2026,
+    "sales": 9624735,
+    "goal": 6850000,
+    "revenue": 9426993,
+    "daysLeft": 17,
+    "yearShare": 0.9534,
+    "quarter": "Q4 2026",
+    "qSales": 2983415,
+    "qSalesGoal": 3769500,
+    "qRevenue": 3343070,
+    "qRevenueGoal": 3430245,
+    "qSits": 505,
+    "qSitsGoal": 718,
+    "qShare": 0.8152,
+    "qDaysLeft": 17
+  },
+  "reps": [
+    {
+      "name": "Francesco Ambrosio",
+      "short": "FRANCESCO",
+      "first": "Francesco",
+      "role": "OUTSIDE SALES LEAD",
+      "photo": null,
+      "nickname": null,
+      "week": {
+        "amount": 7000,
+        "count": 1
+      },
+      "month": {
+        "amount": 69918,
+        "count": 4
+      },
+      "quarter": {
+        "amount": 453552,
+        "count": 25
+      },
+      "year": {
+        "amount": 2454612,
+        "count": 100
+      },
+      "record": {
+        "wins": 25,
+        "losses": 33
+      },
+      "closeRate": 0.431,
+      "sits": 57,
+      "avgTicket": 18142,
+      "biggest": 37319,
+      "streakWeeks": 6,
+      "bestPastQuarter": 943647,
+      "quarterPace": 556369,
+      "onPaceForBest": false,
+      "titles": [
+        "THE CLOSER",
+        "BIG TICKET"
+      ]
+    },
+    {
+      "name": "Michael Dietrich",
+      "short": "MIKE DIETRICH",
+      "first": "Michael",
+      "role": "OUTSIDE SALES",
+      "photo": null,
+      "nickname": null,
+      "week": {
+        "amount": 0,
+        "count": 0
+      },
+      "month": {
+        "amount": 157110,
+        "count": 10
+      },
+      "quarter": {
+        "amount": 911505,
+        "count": 53
+      },
+      "year": {
+        "amount": 3352371,
+        "count": 220
+      },
+      "record": {
+        "wins": 56,
+        "losses": 76
+      },
+      "closeRate": 0.4242,
+      "sits": 133,
+      "avgTicket": 17198,
+      "biggest": 31585,
+      "streakWeeks": 26,
+      "bestPastQuarter": 955653,
+      "quarterPace": 1118137,
+      "onPaceForBest": true,
+      "titles": [
+        "THE MACHINE",
+        "ON FIRE",
+        "MONEY MAKER"
+      ]
+    },
+    {
+      "name": "Joseph Young",
+      "short": "JOE YOUNG",
+      "first": "Joseph",
+      "role": "OUTSIDE SALES",
+      "photo": null,
+      "nickname": null,
+      "week": {
+        "amount": 0,
+        "count": 0
+      },
+      "month": {
+        "amount": 95712,
+        "count": 6
+      },
+      "quarter": {
+        "amount": 419972,
+        "count": 27
+      },
+      "year": {
+        "amount": 1432779,
+        "count": 82
+      },
+      "record": {
+        "wins": 28,
+        "losses": 93
+      },
+      "closeRate": 0.2314,
+      "sits": 122,
+      "avgTicket": 15555,
+      "biggest": 28861,
+      "streakWeeks": 1,
+      "bestPastQuarter": 709832,
+      "quarterPace": 515177,
+      "onPaceForBest": false
+    },
+    {
+      "name": "Leo Santana",
+      "short": "LEO SANTANA",
+      "first": "Leo",
+      "role": "OUTSIDE SALES",
+      "photo": null,
+      "nickname": null,
+      "week": {
+        "amount": 0,
+        "count": 0
+      },
+      "month": {
+        "amount": 24224,
+        "count": 2
+      },
+      "quarter": {
+        "amount": 153393,
+        "count": 9
+      },
+      "year": {
+        "amount": 153393,
+        "count": 9
+      },
+      "record": {
+        "wins": 10,
+        "losses": 46
+      },
+      "closeRate": 0.1786,
+      "sits": 56,
+      "avgTicket": 17044,
+      "biggest": 29745,
+      "streakWeeks": 5,
+      "bestPastQuarter": 0,
+      "quarterPace": 188166,
+      "onPaceForBest": false
+    },
+    {
+      "name": "Dan Leverich",
+      "short": "DANIEL LEVERICH",
+      "first": "Dan",
+      "role": "OUTSIDE SALES",
+      "photo": null,
+      "nickname": null,
+      "week": {
+        "amount": 0,
+        "count": 0
+      },
+      "month": {
+        "amount": 67372,
+        "count": 4
+      },
+      "quarter": {
+        "amount": 249424,
+        "count": 14
+      },
+      "year": {
+        "amount": 249424,
+        "count": 14
+      },
+      "record": {
+        "wins": 14,
+        "losses": 30
+      },
+      "closeRate": 0.3182,
+      "sits": 44,
+      "avgTicket": 17816,
+      "biggest": 31293,
+      "streakWeeks": 7,
+      "bestPastQuarter": 0,
+      "quarterPace": 305967,
+      "onPaceForBest": false
+    }
+  ],
+  "openSeats": 2,
+  "justSold": [
+    {
+      "rep": "Francesco",
+      "town": "Long Beach",
+      "amount": 7000,
+      "date": "2026-12-14",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Joe Y.",
+      "town": "Wantagh",
+      "amount": 15998,
+      "date": "2026-12-12",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Mike D.",
+      "town": "Wantagh",
+      "amount": 22467,
+      "date": "2026-12-11",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Joe Y.",
+      "town": "Rocky Point",
+      "amount": 28861,
+      "date": "2026-12-11",
+      "trade": "Gutters & Soffits, Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Rapid Team",
+      "town": "North Babylon",
+      "amount": 10934,
+      "date": "2026-12-11",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Mike D.",
+      "town": "Hauppauge",
+      "amount": 4766,
+      "date": "2026-12-11",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Daniel L.",
+      "town": "Stony Brook",
+      "amount": 26349,
+      "date": "2026-12-10",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Francesco",
+      "town": "East Hampton",
+      "amount": 30000,
+      "date": "2026-12-10",
+      "trade": "Gutters & Soffits, Signature Roofing, Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Rapid Team",
+      "town": "Farmingville",
+      "amount": 12000,
+      "date": "2026-12-10",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Joe Y.",
+      "town": "Long Beach",
+      "amount": 11500,
+      "date": "2026-12-09",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Rapid Team",
+      "town": "South Farmingdale",
+      "amount": 1320,
+      "date": "2026-12-09",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Mike D.",
+      "town": "Wyandanch",
+      "amount": 13000,
+      "date": "2026-12-09",
+      "trade": "Roofing",
+      "upgrade": false
+    }
+  ],
+  "records": {
+    "bestWeek": {
+      "amount": 507445,
+      "week": "2026-07-20",
+      "isThisWeek": false
+    },
+    "thisWeek": 7000,
+    "bestMonth": {
+      "amount": 1400232,
+      "month": "October"
+    },
+    "biggestSale": {
+      "amount": 227458,
+      "town": "East Hampton",
+      "rep": "Francesco",
+      "date": "2026-07-24"
+    },
+    "mostJobsOneDay": {
+      "count": 8,
+      "date": "2026-07-22"
+    },
+    "sameDayClosesThisMonth": 0,
+    "jobsSoldThisYear": 496
+  },
+  "towns": {
+    "points": [
+      {
+        "zip": "11733",
+        "lat": 40.9426,
+        "lng": -73.1116,
+        "all": 87,
+        "q": 3
+      },
+      {
+        "zip": "11776",
+        "lat": 40.9136,
+        "lng": -73.0464,
+        "all": 86,
+        "q": 3
+      },
+      {
+        "zip": "11779",
+        "lat": 40.8083,
+        "lng": -73.1305,
+        "all": 67,
+        "q": 6
+      },
+      {
+        "zip": "11746",
+        "lat": 40.8143,
+        "lng": -73.3634,
+        "all": 66,
+        "q": 5
+      },
+      {
+        "zip": "11787",
+        "lat": 40.8542,
+        "lng": -73.2138,
+        "all": 56,
+        "q": 0
+      },
+      {
+        "zip": "11777",
+        "lat": 40.9457,
+        "lng": -73.0611,
+        "all": 52,
+        "q": 1
+      },
+      {
+        "zip": "11720",
+        "lat": 40.8705,
+        "lng": -73.0822,
+        "all": 50,
+        "q": 1
+      },
+      {
+        "zip": "11772",
+        "lat": 40.7609,
+        "lng": -72.9871,
+        "all": 48,
+        "q": 3
+      },
+      {
+        "zip": "11763",
+        "lat": 40.8174,
+        "lng": -72.9852,
+        "all": 46,
+        "q": 3
+      },
+      {
+        "zip": "11756",
+        "lat": 40.7254,
+        "lng": -73.5166,
+        "all": 44,
+        "q": 1
+      },
+      {
+        "zip": "11706",
+        "lat": 40.7051,
+        "lng": -73.243,
+        "all": 44,
+        "q": 4
+      },
+      {
+        "zip": "11766",
+        "lat": 40.9271,
+        "lng": -73.0127,
+        "all": 44,
+        "q": 1
+      },
+      {
+        "zip": "11758",
+        "lat": 40.6682,
+        "lng": -73.4588,
+        "all": 43,
+        "q": 5
+      },
+      {
+        "zip": "11764",
+        "lat": 40.9436,
+        "lng": -72.9913,
+        "all": 41,
+        "q": 1
+      },
+      {
+        "zip": "11727",
+        "lat": 40.885,
+        "lng": -73.0069,
+        "all": 41,
+        "q": 2
+      },
+      {
+        "zip": "11741",
+        "lat": 40.7964,
+        "lng": -73.0718,
+        "all": 41,
+        "q": 1
+      },
+      {
+        "zip": "11725",
+        "lat": 40.843,
+        "lng": -73.2799,
+        "all": 40,
+        "q": 1
+      },
+      {
+        "zip": "11743",
+        "lat": 40.8676,
+        "lng": -73.4102,
+        "all": 39,
+        "q": 2
+      },
+      {
+        "zip": "11791",
+        "lat": 40.8146,
+        "lng": -73.5024,
+        "all": 37,
+        "q": 3
+      },
+      {
+        "zip": "11566",
+        "lat": 40.6685,
+        "lng": -73.5536,
+        "all": 37,
+        "q": 1
+      },
+      {
+        "zip": "11784",
+        "lat": 40.8699,
+        "lng": -73.0448,
+        "all": 36,
+        "q": 0
+      },
+      {
+        "zip": "11801",
+        "lat": 40.7623,
+        "lng": -73.523,
+        "all": 36,
+        "q": 0
+      },
+      {
+        "zip": "11757",
+        "lat": 40.6884,
+        "lng": -73.3745,
+        "all": 36,
+        "q": 2
+      },
+      {
+        "zip": "11729",
+        "lat": 40.7591,
+        "lng": -73.3257,
+        "all": 34,
+        "q": 4
+      },
+      {
+        "zip": "11793",
+        "lat": 40.685,
+        "lng": -73.5103,
+        "all": 33,
+        "q": 5
+      },
+      {
+        "zip": "11778",
+        "lat": 40.9492,
+        "lng": -72.9357,
+        "all": 32,
+        "q": 1
+      },
+      {
+        "zip": "11731",
+        "lat": 40.857,
+        "lng": -73.3146,
+        "all": 30,
+        "q": 1
+      },
+      {
+        "zip": "11510",
+        "lat": 40.6548,
+        "lng": -73.6097,
+        "all": 29,
+        "q": 4
+      },
+      {
+        "zip": "11554",
+        "lat": 40.7149,
+        "lng": -73.5561,
+        "all": 27,
+        "q": 3
+      },
+      {
+        "zip": "11767",
+        "lat": 40.8462,
+        "lng": -73.1482,
+        "all": 27,
+        "q": 1
+      },
+      {
+        "zip": "11790",
+        "lat": 40.9068,
+        "lng": -73.1277,
+        "all": 26,
+        "q": 3
+      },
+      {
+        "zip": "11572",
+        "lat": 40.6362,
+        "lng": -73.6375,
+        "all": 26,
+        "q": 3
+      },
+      {
+        "zip": "11704",
+        "lat": 40.7135,
+        "lng": -73.3546,
+        "all": 25,
+        "q": 2
+      },
+      {
+        "zip": "11795",
+        "lat": 40.7117,
+        "lng": -73.3007,
+        "all": 24,
+        "q": 1
+      },
+      {
+        "zip": "11735",
+        "lat": 40.7315,
+        "lng": -73.4327,
+        "all": 24,
+        "q": 2
+      },
+      {
+        "zip": "11768",
+        "lat": 40.9051,
+        "lng": -73.3309,
+        "all": 24,
+        "q": 1
+      },
+      {
+        "zip": "11937",
+        "lat": 40.993,
+        "lng": -72.179,
+        "all": 23,
+        "q": 4
+      },
+      {
+        "zip": "11780",
+        "lat": 40.8813,
+        "lng": -73.1591,
+        "all": 22,
+        "q": 1
+      },
+      {
+        "zip": "11710",
+        "lat": 40.6729,
+        "lng": -73.5365,
+        "all": 22,
+        "q": 3
+      },
+      {
+        "zip": "11755",
+        "lat": 40.8567,
+        "lng": -73.1168,
+        "all": 21,
+        "q": 1
+      },
+      {
+        "zip": "11967",
+        "lat": 40.8015,
+        "lng": -72.8676,
+        "all": 21,
+        "q": 1
+      },
+      {
+        "zip": "11747",
+        "lat": 40.7946,
+        "lng": -73.403,
+        "all": 21,
+        "q": 0
+      },
+      {
+        "zip": "11716",
+        "lat": 40.7678,
+        "lng": -73.1163,
+        "all": 20,
+        "q": 1
+      },
+      {
+        "zip": "11961",
+        "lat": 40.9018,
+        "lng": -72.8881,
+        "all": 20,
+        "q": 1
+      },
+      {
+        "zip": "11590",
+        "lat": 40.7557,
+        "lng": -73.5723,
+        "all": 19,
+        "q": 1
+      },
+      {
+        "zip": "11717",
+        "lat": 40.7809,
+        "lng": -73.2503,
+        "all": 19,
+        "q": 3
+      },
+      {
+        "zip": "11754",
+        "lat": 40.8861,
+        "lng": -73.2438,
+        "all": 19,
+        "q": 0
+      },
+      {
+        "zip": "11789",
+        "lat": 40.9567,
+        "lng": -72.9742,
+        "all": 19,
+        "q": 2
+      },
+      {
+        "zip": "11702",
+        "lat": 40.6957,
+        "lng": -73.3257,
+        "all": 19,
+        "q": 2
+      },
+      {
+        "zip": "11968",
+        "lat": 40.9043,
+        "lng": -72.4103,
+        "all": 18,
+        "q": 0
+      },
+      {
+        "zip": "11950",
+        "lat": 40.8064,
+        "lng": -72.8566,
+        "all": 18,
+        "q": 1
+      },
+      {
+        "zip": "11520",
+        "lat": 40.6536,
+        "lng": -73.5866,
+        "all": 17,
+        "q": 3
+      },
+      {
+        "zip": "11003",
+        "lat": 40.6976,
+        "lng": -73.7049,
+        "all": 17,
+        "q": 1
+      },
+      {
+        "zip": "11934",
+        "lat": 40.7997,
+        "lng": -72.797,
+        "all": 17,
+        "q": 0
+      },
+      {
+        "zip": "11738",
+        "lat": 40.8366,
+        "lng": -73.0413,
+        "all": 17,
+        "q": 3
+      },
+      {
+        "zip": "11722",
+        "lat": 40.7866,
+        "lng": -73.1961,
+        "all": 16,
+        "q": 1
+      },
+      {
+        "zip": "11951",
+        "lat": 40.7657,
+        "lng": -72.8537,
+        "all": 16,
+        "q": 2
+      },
+      {
+        "zip": "11703",
+        "lat": 40.7321,
+        "lng": -73.3236,
+        "all": 16,
+        "q": 3
+      },
+      {
+        "zip": "11953",
+        "lat": 40.8782,
+        "lng": -72.9525,
+        "all": 16,
+        "q": 1
+      },
+      {
+        "zip": "11701",
+        "lat": 40.6842,
+        "lng": -73.4171,
+        "all": 16,
+        "q": 0
+      },
+      {
+        "zip": "11946",
+        "lat": 40.8726,
+        "lng": -72.5202,
+        "all": 16,
+        "q": 0
+      },
+      {
+        "zip": "11581",
+        "lat": 40.6523,
+        "lng": -73.7118,
+        "all": 16,
+        "q": 1
+      },
+      {
+        "zip": "11730",
+        "lat": 40.7282,
+        "lng": -73.1805,
+        "all": 15,
+        "q": 1
+      },
+      {
+        "zip": "11040",
+        "lat": 40.7294,
+        "lng": -73.6828,
+        "all": 15,
+        "q": 1
+      },
+      {
+        "zip": "11783",
+        "lat": 40.6795,
+        "lng": -73.491,
+        "all": 14,
+        "q": 1
+      },
+      {
+        "zip": "11762",
+        "lat": 40.6807,
+        "lng": -73.4444,
+        "all": 14,
+        "q": 1
+      },
+      {
+        "zip": "11782",
+        "lat": 40.7459,
+        "lng": -73.0859,
+        "all": 14,
+        "q": 0
+      },
+      {
+        "zip": "11788",
+        "lat": 40.8231,
+        "lng": -73.1958,
+        "all": 14,
+        "q": 1
+      },
+      {
+        "zip": "11949",
+        "lat": 40.8421,
+        "lng": -72.8002,
+        "all": 14,
+        "q": 0
+      },
+      {
+        "zip": "11714",
+        "lat": 40.74,
+        "lng": -73.4857,
+        "all": 14,
+        "q": 0
+      },
+      {
+        "zip": "11580",
+        "lat": 40.6742,
+        "lng": -73.7057,
+        "all": 14,
+        "q": 2
+      },
+      {
+        "zip": "11901",
+        "lat": 40.9262,
+        "lng": -72.652,
+        "all": 13,
+        "q": 0
+      },
+      {
+        "zip": "11561",
+        "lat": 40.5877,
+        "lng": -73.6595,
+        "all": 13,
+        "q": 4
+      },
+      {
+        "zip": "11715",
+        "lat": 40.7501,
+        "lng": -73.0352,
+        "all": 13,
+        "q": 0
+      },
+      {
+        "zip": "11001",
+        "lat": 40.7236,
+        "lng": -73.7058,
+        "all": 12,
+        "q": 0
+      },
+      {
+        "zip": "11803",
+        "lat": 40.7781,
+        "lng": -73.4816,
+        "all": 12,
+        "q": 0
+      },
+      {
+        "zip": "11742",
+        "lat": 40.8105,
+        "lng": -73.0416,
+        "all": 12,
+        "q": 2
+      },
+      {
+        "zip": "11545",
+        "lat": 40.8281,
+        "lng": -73.6076,
+        "all": 12,
+        "q": 0
+      },
+      {
+        "zip": "11792",
+        "lat": 40.952,
+        "lng": -72.8348,
+        "all": 11,
+        "q": 1
+      },
+      {
+        "zip": "11577",
+        "lat": 40.7845,
+        "lng": -73.6403,
+        "all": 11,
+        "q": 0
+      },
+      {
+        "zip": "11542",
+        "lat": 40.865,
+        "lng": -73.6277,
+        "all": 11,
+        "q": 3
+      },
+      {
+        "zip": "11030",
+        "lat": 40.7934,
+        "lng": -73.6888,
+        "all": 11,
+        "q": 1
+      },
+      {
+        "zip": "11769",
+        "lat": 40.7382,
+        "lng": -73.1297,
+        "all": 11,
+        "q": 0
+      },
+      {
+        "zip": "11552",
+        "lat": 40.6929,
+        "lng": -73.6539,
+        "all": 10,
+        "q": 1
+      },
+      {
+        "zip": "11705",
+        "lat": 40.7444,
+        "lng": -73.0542,
+        "all": 10,
+        "q": 0
+      },
+      {
+        "zip": "11963",
+        "lat": 40.982,
+        "lng": -72.3067,
+        "all": 10,
+        "q": 0
+      },
+      {
+        "zip": "11530",
+        "lat": 40.7245,
+        "lng": -73.6487,
+        "all": 10,
+        "q": 0
+      },
+      {
+        "zip": "11751",
+        "lat": 40.7348,
+        "lng": -73.2221,
+        "all": 10,
+        "q": 0
+      },
+      {
+        "zip": "11550",
+        "lat": 40.7049,
+        "lng": -73.6176,
+        "all": 10,
+        "q": 1
+      },
+      {
+        "zip": "11753",
+        "lat": 40.7881,
+        "lng": -73.5331,
+        "all": 10,
+        "q": 0
+      },
+      {
+        "zip": "11930",
+        "lat": 40.9895,
+        "lng": -72.0959,
+        "all": 10,
+        "q": 0
+      },
+      {
+        "zip": "11771",
+        "lat": 40.866,
+        "lng": -73.5272,
+        "all": 10,
+        "q": 2
+      },
+      {
+        "zip": "11797",
+        "lat": 40.8154,
+        "lng": -73.4716,
+        "all": 9,
+        "q": 1
+      },
+      {
+        "zip": "11942",
+        "lat": 40.8428,
+        "lng": -72.5813,
+        "all": 9,
+        "q": 0
+      },
+      {
+        "zip": "11050",
+        "lat": 40.835,
+        "lng": -73.6964,
+        "all": 8,
+        "q": 0
+      },
+      {
+        "zip": "11570",
+        "lat": 40.6637,
+        "lng": -73.638,
+        "all": 8,
+        "q": 1
+      },
+      {
+        "zip": "11940",
+        "lat": 40.809,
+        "lng": -72.7538,
+        "all": 8,
+        "q": 1
+      },
+      {
+        "zip": "11010",
+        "lat": 40.701,
+        "lng": -73.6758,
+        "all": 8,
+        "q": 0
+      },
+      {
+        "zip": "11553",
+        "lat": 40.702,
+        "lng": -73.592,
+        "all": 8,
+        "q": 2
+      },
+      {
+        "zip": "11971",
+        "lat": 41.0555,
+        "lng": -72.429,
+        "all": 7,
+        "q": 0
+      },
+      {
+        "zip": "11980",
+        "lat": 40.837,
+        "lng": -72.9174,
+        "all": 7,
+        "q": 0
+      },
+      {
+        "zip": "11021",
+        "lat": 40.7867,
+        "lng": -73.727,
+        "all": 7,
+        "q": 0
+      },
+      {
+        "zip": "11558",
+        "lat": 40.604,
+        "lng": -73.6554,
+        "all": 7,
+        "q": 2
+      },
+      {
+        "zip": "11786",
+        "lat": 40.9485,
+        "lng": -72.8927,
+        "all": 7,
+        "q": 0
+      },
+      {
+        "zip": "11954",
+        "lat": 41.0459,
+        "lng": -71.944,
+        "all": 7,
+        "q": 0
+      },
+      {
+        "zip": "11978",
+        "lat": 40.8295,
+        "lng": -72.6473,
+        "all": 6,
+        "q": 0
+      },
+      {
+        "zip": "11977",
+        "lat": 40.818,
+        "lng": -72.6699,
+        "all": 6,
+        "q": 0
+      },
+      {
+        "zip": "11752",
+        "lat": 40.7548,
+        "lng": -73.1827,
+        "all": 6,
+        "q": 2
+      },
+      {
+        "zip": "11740",
+        "lat": 40.8621,
+        "lng": -73.3646,
+        "all": 6,
+        "q": 0
+      },
+      {
+        "zip": "11976",
+        "lat": 40.9209,
+        "lng": -72.3491,
+        "all": 6,
+        "q": 0
+      },
+      {
+        "zip": "11726",
+        "lat": 40.6778,
+        "lng": -73.3963,
+        "all": 6,
+        "q": 0
+      },
+      {
+        "zip": "11933",
+        "lat": 40.9297,
+        "lng": -72.7423,
+        "all": 6,
+        "q": 1
+      },
+      {
+        "zip": "11798",
+        "lat": 40.7523,
+        "lng": -73.3761,
+        "all": 5,
+        "q": 1
+      },
+      {
+        "zip": "11713",
+        "lat": 40.7733,
+        "lng": -72.9469,
+        "all": 5,
+        "q": 0
+      },
+      {
+        "zip": "11931",
+        "lat": 40.9445,
+        "lng": -72.627,
+        "all": 5,
+        "q": 0
+      },
+      {
+        "zip": "11357",
+        "lat": 40.7851,
+        "lng": -73.8096,
+        "all": 5,
+        "q": 0
+      },
+      {
+        "zip": "11796",
+        "lat": 40.732,
+        "lng": -73.1,
+        "all": 5,
+        "q": 0
+      },
+      {
+        "zip": "11575",
+        "lat": 40.6802,
+        "lng": -73.5867,
+        "all": 5,
+        "q": 0
+      },
+      {
+        "zip": "11960",
+        "lat": 40.8086,
+        "lng": -72.7064,
+        "all": 5,
+        "q": 0
+      },
+      {
+        "zip": "11514",
+        "lat": 40.7512,
+        "lng": -73.6119,
+        "all": 5,
+        "q": 0
+      },
+      {
+        "zip": "11749",
+        "lat": 40.8067,
+        "lng": -73.1709,
+        "all": 5,
+        "q": 0
+      },
+      {
+        "zip": "11509",
+        "lat": 40.5887,
+        "lng": -73.7255,
+        "all": 4,
+        "q": 0
+      },
+      {
+        "zip": "11721",
+        "lat": 40.8929,
+        "lng": -73.3754,
+        "all": 4,
+        "q": 1
+      },
+      {
+        "zip": "11935",
+        "lat": 41.0139,
+        "lng": -72.4803,
+        "all": 4,
+        "q": 0
+      },
+      {
+        "zip": "11563",
+        "lat": 40.6571,
+        "lng": -73.6741,
+        "all": 4,
+        "q": 0
+      },
+      {
+        "zip": "11516",
+        "lat": 40.6236,
+        "lng": -73.7264,
+        "all": 4,
+        "q": 0
+      },
+      {
+        "zip": "11719",
+        "lat": 40.7843,
+        "lng": -72.8921,
+        "all": 4,
+        "q": 1
+      },
+      {
+        "zip": "11560",
+        "lat": 40.8817,
+        "lng": -73.5927,
+        "all": 4,
+        "q": 0
+      },
+      {
+        "zip": "11501",
+        "lat": 40.7469,
+        "lng": -73.6398,
+        "all": 4,
+        "q": 1
+      },
+      {
+        "zip": "11507",
+        "lat": 40.7703,
+        "lng": -73.6514,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11739",
+        "lat": 40.7297,
+        "lng": -73.1607,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11096",
+        "lat": 40.6205,
+        "lng": -73.7474,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11804",
+        "lat": 40.765,
+        "lng": -73.4575,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11709",
+        "lat": 40.9074,
+        "lng": -73.5601,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11724",
+        "lat": 40.8601,
+        "lng": -73.4423,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11932",
+        "lat": 40.9339,
+        "lng": -72.3077,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11020",
+        "lat": 40.7742,
+        "lng": -73.7189,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11596",
+        "lat": 40.7592,
+        "lng": -73.6449,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11718",
+        "lat": 40.728,
+        "lng": -73.2646,
+        "all": 3,
+        "q": 1
+      },
+      {
+        "zip": "11370",
+        "lat": 40.7611,
+        "lng": -73.8916,
+        "all": 3,
+        "q": 0
+      },
+      {
+        "zip": "11947",
+        "lat": 40.9495,
+        "lng": -72.5815,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11518",
+        "lat": 40.6404,
+        "lng": -73.6674,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11765",
+        "lat": 40.8857,
+        "lng": -73.5526,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11557",
+        "lat": 40.6404,
+        "lng": -73.6957,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11024",
+        "lat": 40.8171,
+        "lng": -73.7416,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11955",
+        "lat": 40.8095,
+        "lng": -72.8229,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11975",
+        "lat": 40.9396,
+        "lng": -72.2425,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11944",
+        "lat": 41.1039,
+        "lng": -72.3674,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11434",
+        "lat": 40.6775,
+        "lng": -73.7758,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11568",
+        "lat": 40.7882,
+        "lng": -73.5875,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11365",
+        "lat": 40.7374,
+        "lng": -73.7951,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11565",
+        "lat": 40.675,
+        "lng": -73.6731,
+        "all": 2,
+        "q": 1
+      },
+      {
+        "zip": "11732",
+        "lat": 40.8472,
+        "lng": -73.5349,
+        "all": 2,
+        "q": 0
+      },
+      {
+        "zip": "11957",
+        "lat": 41.1437,
+        "lng": -72.2879,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11576",
+        "lat": 40.7984,
+        "lng": -73.6477,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11355",
+        "lat": 40.7536,
+        "lng": -73.8226,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11419",
+        "lat": 40.6884,
+        "lng": -73.8228,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11413",
+        "lat": 40.6645,
+        "lng": -73.7559,
+        "all": 1,
+        "q": 1
+      },
+      {
+        "zip": "11361",
+        "lat": 40.7627,
+        "lng": -73.7745,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11939",
+        "lat": 41.1264,
+        "lng": -72.3419,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11972",
+        "lat": 40.8195,
+        "lng": -72.7054,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11412",
+        "lat": 40.6958,
+        "lng": -73.7617,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11354",
+        "lat": 40.7667,
+        "lng": -73.8241,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11428",
+        "lat": 40.7208,
+        "lng": -73.7433,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11358",
+        "lat": 40.7606,
+        "lng": -73.7968,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11023",
+        "lat": 40.7993,
+        "lng": -73.7343,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11368",
+        "lat": 40.7453,
+        "lng": -73.8611,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11962",
+        "lat": 40.9305,
+        "lng": -72.2707,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11959",
+        "lat": 40.8226,
+        "lng": -72.6012,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11377",
+        "lat": 40.745,
+        "lng": -73.9069,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11364",
+        "lat": 40.7428,
+        "lng": -73.7588,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11948",
+        "lat": 40.9674,
+        "lng": -72.554,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11598",
+        "lat": 40.6326,
+        "lng": -73.7141,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11417",
+        "lat": 40.6769,
+        "lng": -73.8448,
+        "all": 1,
+        "q": 0
+      },
+      {
+        "zip": "11360",
+        "lat": 40.7807,
+        "lng": -73.7812,
+        "all": 1,
+        "q": 0
+      }
+    ],
+    "topYear": [
+      {
+        "town": "Port Jefferson Station",
+        "jobs": 17
+      },
+      {
+        "town": "Setauket-East Setauket",
+        "jobs": 16
+      },
+      {
+        "town": "Massapequa",
+        "jobs": 14
+      },
+      {
+        "town": "Syosset",
+        "jobs": 11
+      },
+      {
+        "town": "Oceanside",
+        "jobs": 11
+      },
+      {
+        "town": "Medford",
+        "jobs": 11
+      },
+      {
+        "town": "Lindenhurst",
+        "jobs": 10
+      },
+      {
+        "town": "Wantagh",
+        "jobs": 10
+      }
+    ],
+    "townsAllTime": 189,
+    "townsThisQuarter": 83
+  },
+  "reviews": {
+    "quotes": [
+      {
+        "text": "I needed a part of my roof repaired...Dan the salesman was knowledgeable and efficient .Price was right and work proceeded on time and beautiful outcome",
+        "name": "Lucky L.",
+        "location": "Port Jefferson Station",
+        "date": "2026-12-01"
+      },
+      {
+        "text": "I just wanted to thank Mike and everyone on his team. They did an outstanding job with my roof replacement! They were very professional and explained the process in every step. I highly recommend every person that needs their roof replaced to give them a call. Thank you again!",
+        "name": "Donald N.",
+        "location": "Port Jefferson Station",
+        "date": "2026-11-28"
+      },
+      {
+        "text": "They were very professional. Came on time and completed the work in time. No complaints",
+        "name": "Koshy",
+        "location": "Syosset",
+        "date": "2026-11-22"
+      },
+      {
+        "text": "From the estimate to the installation, the process was flawless and very professional.",
+        "name": "Patricia C.",
+        "location": "Port Jefferson Station",
+        "date": "2026-11-18"
+      },
+      {
+        "text": "Rapid Roofing did a fantastic job putting a new roof on my 2 car garage. They came right over, and explained everything completely. The price was very reasonable compared to other estimates we got. Then, the roofers did great work, with attention to details, and a spotless clean up! Highly recommended.",
+        "name": "Vincent G.",
+        "location": "Oceanside",
+        "date": "2026-11-13"
+      },
+      {
+        "text": "Great experience. Have used them for a few things and they never disappoint. I highly recommend them.",
+        "name": "Daniel B.",
+        "location": "Syosset",
+        "date": "2026-11-07"
+      },
+      {
+        "text": "Nice job nice people had a bit of a clerical error but was fixed right away. I also got a skylight I love it. opens closes and shade opens and closes with remote no more stick. They also cleaned up chimney.",
+        "name": "Donna M.",
+        "location": "Port Jefferson Station",
+        "date": "2026-11-06"
+      },
+      {
+        "text": "Roof came out great! Clean up was great and the crew communicated well throughout the day.",
+        "name": "Diana T.",
+        "location": "Oceanside",
+        "date": "2026-11-05"
+      },
+      {
+        "text": "I had my Roof repaired by Rapid Roofing company. I was very happy with the work they performed. They explained what and how they were doing the work! Very impressed! I would recommend this company to anyone looking for a Roofing company. Thank you \ud83d\ude0a",
+        "name": "Darryl Y.",
+        "location": "Wantagh",
+        "date": "2026-10-31"
+      },
+      {
+        "text": "This is the first time I ever had to deal with a major home project. I had multiple companies come to my house. Rapidly Roofing showed me the product they were going to and gave an amazing price.",
+        "name": "C S.",
+        "location": "Port Jefferson Station",
+        "date": "2026-10-29"
+      },
+      {
+        "text": "They came on time at 7AM and got the work done before 5pm",
+        "name": "Roy T.",
+        "location": "Oceanside",
+        "date": "2026-10-24"
+      },
+      {
+        "text": "Rapid roof were on time, reliable and the clean up was great. They answered all my questions and concerns. I would recommend them to my friends and family.",
+        "name": "Rosemary F.",
+        "location": "Port Jefferson Station",
+        "date": "2026-10-24"
+      },
+      {
+        "text": "Rapid roofing is very professional and they did a great job with our roof. Showed us everything we were getting and we were more than pleased!",
+        "name": "Eileen M.",
+        "location": "Syosset",
+        "date": "2026-10-23"
+      },
+      {
+        "text": "I could not have asked for better service. I was kept abreast of every step in the process. They arrived when they said they did an incredible job from beginning to end.",
+        "name": "Gracene G.",
+        "location": "Syosset",
+        "date": "2026-10-18"
+      }
+    ],
+    "fiveStarWeek": 0,
+    "fiveStarMonth": 7,
+    "fiveStarYear": 190,
+    "fiveStarAllTime": 873,
+    "allTime": 898,
+    "avg": 4.94,
+    "daysSinceBad": 129,
+    "byLocationYear": {
+      "Port Jefferson Station": 84,
+      "Oceanside": 33,
+      "Wantagh": 31,
+      "Syosset": 22,
+      "Bohemia": 20
+    },
+    "shoutouts": [
+      {
+        "name": "Mike Dietrich",
+        "mentions": 4
+      },
+      {
+        "name": "Joe Young",
+        "mentions": 2
+      },
+      {
+        "name": "Francesco",
+        "mentions": 1
+      },
+      {
+        "name": "Daniel Leverich",
+        "mentions": 1
+      }
+    ],
+    "weeklyGoal": 5
+  },
+  "fun": {
+    "homesProtected": 2596,
+    "salesAllTime": 35528201,
+    "billStackFeet": 34.5,
+    "sitsThisYear": 1589,
+    "leadsThisYear": 3203,
+    "avgTicketYear": 19405,
+    "jobsInstalledThisYear": 477
+  },
+  "people": {
+    "birthdays": [],
+    "anniversaries": [],
+    "welcome": [],
+    "shoutouts": []
+  },
+  "values": [
+    {
+      "name": "We Own It.",
+      "line": "Extreme ownership. No excuses, no blame. We fix it fast and fix it for good."
+    },
+    {
+      "name": "We Grow or Die.",
+      "line": "Progress is not optional. Learn, train, stretch and level each other up."
+    },
+    {
+      "name": "We Do the Right Thing.",
+      "line": "Integrity is our foundation, even when no one is watching."
+    },
+    {
+      "name": "We Do Whatever It Takes.",
+      "line": "Relentless about the outcome. No task is beneath us if it helps the team win."
+    },
+    {
+      "name": "We Are Rapid for a Reason.",
+      "line": "We move with urgency because people matter. Speed builds trust."
+    }
+  ],
+  "tagline": "We Are Rapid For A Reason.",
+  "team": [
+    {
+      "photo": "photos/person-1.webp",
+      "name": "",
+      "role": ""
+    },
+    {
+      "photo": "photos/person-2.webp",
+      "name": "",
+      "role": ""
+    },
+    {
+      "photo": "photos/person-3.webp",
+      "name": "",
+      "role": ""
+    },
+    {
+      "photo": "photos/person-4.webp",
+      "name": "",
+      "role": ""
+    },
+    {
+      "photo": "photos/person-5.webp",
+      "name": "",
+      "role": ""
+    },
+    {
+      "photo": "photos/person-6.webp",
+      "name": "",
+      "role": ""
+    },
+    {
+      "photo": "photos/person-7.webp",
+      "name": "",
+      "role": ""
+    },
+    {
+      "photo": "photos/person-8.webp",
+      "name": "",
+      "role": ""
+    },
+    {
+      "photo": "photos/person-9.webp",
+      "name": "",
+      "role": ""
+    }
+  ],
+  "slideSeconds": 15,
+  "weather": {
+    "place": "Long Island",
+    "lat": 40.81,
+    "lng": -73.11
+  }
+}
