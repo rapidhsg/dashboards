@@ -1,10 +1,10 @@
 {
   "updated": "2026-12-13T17:04:17-05:00",
   "quarter": "Q4 2026",
-  "day": 74,
+  "day": 75,
   "days": 92,
   "quarter_end": "Dec 31",
-  "weeks_left": 2.6,
+  "weeks_left": 2.4,
   "revenue_goal": 2905000,
   "gp_goal_pct": 0.37,
   "gp_goal": 1074850,
@@ -17,7 +17,7 @@
   "closed_value": 2484054,
   "open_jobs": 48,
   "open_value": 721296,
-  "pace_target": 864553,
+  "pace_target": 876236,
   "months": [
     {
       "month": "October",
