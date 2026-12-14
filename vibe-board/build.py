@@ -239,11 +239,79 @@ def main():
         "jobsInstalledThisYear": ym["jobs_installed"],
     }
 
+    # ---------- Crew: every person on the team, tied to the numbers their seat owns ----------
+    # Stat ids are chosen per person in config.json team[].stats. Every number comes from rr_metrics
+    # (masks / metrics / scorecard): nothing is defined here.
+    sc_vals = {}
+    try:
+        ex = rr.load_expenses(str(data_dir / "job_expenses_latest.csv"))
+        sc = rr.scorecard(df, ex, str(data_dir / "Revenue_In_Progress_latest.csv"), report_date=today, data_date=run_iso,
+                          reviews_path=str(data_dir / "google_reviews_latest.csv"))
+        sc_vals = {r.Metric: r.Actual for r in sc.itertuples()}
+        sc_week = sc.attrs.get("week", "")
+    except Exception as e:  # a scorecard problem must not take the whole board down
+        print("scorecard skipped:", e)
+        sc_week = ""
+    r30 = rr.masks(df, today - pd.Timedelta(days=30), today)
+    t30 = rr.metrics(df, today - pd.Timedelta(days=30), today)
+    team_q = ca[MQ["sales"] & sp.isin(roster)].sum()
+    my_all = rr.masks(df, y0, today)
+    five_y = int(((rv["stars"].astype(str) == "5") & (rv["d"] >= y0)).sum())
+    def pct(a, b):
+        return round(a / b * 100, 1) if b else None
+    STATS = {
+        "yearSales": (money(ym["sales"]), "M", f"Sold in {year}"),
+        "yearPctGoal": (pct(ym["sales"], ygoal), "%", f"Of the {year} goal"),
+        "homesProtected": (fun["homesProtected"], "N", "Homes protected, all time"),
+        "fiveStarAllTime": (reviews["fiveStarAllTime"], "N", "5-star Google reviews"),
+        "fiveStarYear": (five_y, "N", f"5-star reviews in {year}"),
+        "teamSalesQ": (money(team_q), "M", f"Sales team, {q['label']}"),
+        "closeRateR30": (pct(t30["close_sold_company"], t30["close_sits_company"]), "%", "Close rate, last 30 days"),
+        "sitRateR30": (pct(t30["sits"], t30["appointments"]), "%", "Sit rate, last 30 days"),
+        "revenueYear": (money(ym["revenue"]), "M", f"Revenue installed in {year}"),
+        "gpR30": (sc_vals.get("GP% (R30)"), "%", "Gross profit, last 30 days"),
+        "backlog": (sc_vals.get("Backlog $"), "M", "Backlog lined up"),
+        "ar30": (sc_vals.get("A/R 30+"), "M", "A/R 30+ days"),
+        "avgTicketR30": (sc_vals.get("AVG Ticket (R30)"), "M", "Avg ticket, last 30 days"),
+        "scheduledWeek": (sc_vals.get("Scheduled This Week $"), "M", "On the schedule this week"),
+        "jobsInstalledYear": (ym["jobs_installed"], "N", f"Roofs installed in {year}"),
+        "jobsInstalledQ": (qm["jobs_installed"], "N", f"Roofs installed, {q['label']}"),
+        "upgradesYear": (money(ym["upgrades"]), "M", f"Upgrades installed in {year}"),
+        "leadsYear": (ym["leads"], "N", f"Leads in {year}"),
+        "apptsYear": (ym["appointments"], "N", f"Appointments set in {year}"),
+        "sitsYear": (ym["sits"], "N", f"Homeowners sat in {year}"),
+        "jobsSoldYear": (ym["jobs_sold"], "N", f"Jobs sold in {year}"),
+    }
+    by_rep = {r["name"]: r for r in reps}
+    crew = []
+    for t in CONFIG.get("team", []):
+        if not t.get("name"):
+            continue
+        photo = t.get("photo") if t.get("photo") and (HERE / t["photo"]).exists() else None
+        stats = []
+        rep = by_rep.get(t.get("rep"))
+        if rep:  # sales reps: their own numbers this quarter and year
+            stats = [{"v": rep["year"]["amount"], "f": "M", "l": f"Sold in {year}"},
+                     {"v": rep["year"]["count"], "f": "N", "l": f"Homeowners signed in {year}"},
+                     {"v": rep["quarter"]["amount"], "f": "M", "l": f"Sold, {q['label']}"}]
+            if rep["quarter"]["amount"] == rep["year"]["amount"] and rep.get("avgTicket"):  # new this quarter: show average ticket instead of a repeat
+                stats[2] = {"v": rep["avgTicket"], "f": "M", "l": f"Average ticket, {q['label']}"}
+        for sid in t.get("stats", []):
+            if sid.startswith("soldBy:"):
+                who = sid.split(":", 1)[1]
+                v = money(ca[my_all["sales"] & (sp == who)].sum())
+                stats.append({"v": v, "f": "M", "l": f"Sold personally in {year}"})
+            elif sid in STATS and STATS[sid][0] is not None:
+                v, f, l = STATS[sid]
+                stats.append({"v": v, "f": f, "l": l})
+        crew.append({"name": t["name"], "role": t.get("role", ""), "photo": photo, "does": t.get("does", [])[:4],
+                     "stats": stats[:3], "rep": bool(rep), "tag": t.get("tag", "")})
+
     data = {
         "updated": run_dt.isoformat(timespec="seconds"), "reportDate": t_ymd,
         "freshness": dashlib.freshness(run_iso),
         "climb": climb, "reps": reps, "openSeats": open_seats, "justSold": just_sold, "records": records,
-        "towns": towns, "reviews": reviews, "fun": fun,
+        "towns": towns, "reviews": reviews, "fun": fun, "crew": crew,
         "people": {k: v for k, v in CONFIG.get("people", {}).items() if not k.startswith("_")},
         "values": CONFIG.get("values", []), "tagline": CONFIG.get("tagline"),
         "team": [t for t in CONFIG.get("team", []) if t.get("photo") and (HERE / t["photo"]).exists()],
