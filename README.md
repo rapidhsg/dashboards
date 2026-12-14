@@ -8,6 +8,7 @@ see and the numbers builder behind it.
 | `thermometer/` | Quarterly Thermometer (quarter to date vs goals; was RR1) | https://rapidhsg.github.io/dashboards/thermometer/ |
 | `sales-scoreboard/` | Sales Scoreboard (rolling 90 days, reps and setters; was RR2) | https://rapidhsg.github.io/dashboards/sales-scoreboard/ |
 | `rep-board/` | Rep Board (reps across, metrics down) | https://rapidhsg.github.io/dashboards/rep-board/ |
+| `vibe-board/` | VIBE Board (office screensaver: goals, fight cards, reviews, records, map, squad; settings in `vibe-board/config.json`) | https://rapidhsg.github.io/dashboards/vibe-board/ |
 | `gp-pacing/` | Gross Profit Pacing (quarter GP vs the GM comp plan) | https://rapidhsg.github.io/dashboards/gp-pacing/ |
 
 ## How it works

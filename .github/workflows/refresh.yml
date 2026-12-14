@@ -50,7 +50,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install pandas
+      - run: pip install pandas zipcodes
 
       - name: Build Thermometer
         id: thermometer
@@ -88,11 +88,20 @@ jobs:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
         run: python gp-pacing/build.py
 
+      - name: Build VIBE Board
+        id: vibeboard
+        continue-on-error: true
+        env:
+          RRM_RULES: .rrm/rules
+          RRM_DATA: .rrd/data
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: python vibe-board/build.py
+
       - name: Publish the new numbers (only if changed)
         run: |
           git config user.name "dashboards[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add thermometer/data.json sales-scoreboard/data.json rep-board/data.json gp-pacing/data.json
+          git add thermometer/data.json sales-scoreboard/data.json rep-board/data.json gp-pacing/data.json vibe-board/data.json
           if git diff --staged --quiet; then
             echo "No data change."
           else
@@ -102,7 +111,7 @@ jobs:
           fi
 
       - name: Turn red if any dashboard failed
-        if: steps.thermometer.outcome == 'failure' || steps.salesscoreboard.outcome == 'failure' || steps.repboard.outcome == 'failure' || steps.gppacing.outcome == 'failure'
+        if: steps.thermometer.outcome == 'failure' || steps.salesscoreboard.outcome == 'failure' || steps.repboard.outcome == 'failure' || steps.gppacing.outcome == 'failure' || steps.vibeboard.outcome == 'failure'
         run: |
-          echo "Thermometer: ${{ steps.thermometer.outcome }} | Sales Scoreboard: ${{ steps.salesscoreboard.outcome }} | Rep Board: ${{ steps.repboard.outcome }} | GP Pacing: ${{ steps.gppacing.outcome }}"
+          echo "Thermometer: ${{ steps.thermometer.outcome }} | Sales Scoreboard: ${{ steps.salesscoreboard.outcome }} | Rep Board: ${{ steps.repboard.outcome }} | GP Pacing: ${{ steps.gppacing.outcome }} | VIBE Board: ${{ steps.vibeboard.outcome }}"
           exit 1
