@@ -1,0 +1,48 @@
+{
+  "_read_me": "VIBE Board settings. Everything here is optional; a slide with nothing to show is skipped. Numbers never come from here: they come from rr-metrics. Reps and roles come from sales-scoreboard/config.json repDisplay.",
+  "slideSeconds": 15,
+  "tagline": "We Are Rapid For A Reason.",
+  "reviewsWeeklyGoal": 5,
+
+  "_team_note": "The Squad slide: everyone in vibe-board/photos/ in a lineup. Fill in name and role for each photo (leave name blank to show the photo only). To put a photo on a rep's fight card, also add it under photos above, e.g. \"Michael Dietrich\": \"photos/person-3.webp\".",
+  "team": [
+    {"photo": "photos/person-1.webp", "name": "", "role": ""},
+    {"photo": "photos/person-2.webp", "name": "", "role": ""},
+    {"photo": "photos/person-3.webp", "name": "", "role": ""},
+    {"photo": "photos/person-4.webp", "name": "", "role": ""},
+    {"photo": "photos/person-5.webp", "name": "", "role": ""},
+    {"photo": "photos/person-6.webp", "name": "", "role": ""},
+    {"photo": "photos/person-7.webp", "name": "", "role": ""},
+    {"photo": "photos/person-8.webp", "name": "", "role": ""},
+    {"photo": "photos/person-9.webp", "name": "", "role": ""}
+  ],
+
+  "_photos_note": "Player card photos. Key = exact AccuLynx name (as in repDisplay fullName). Put the image in vibe-board/photos/ (square-ish, at least 800px, a plain background works best). No photo = a big initials badge.",
+  "photos": {},
+
+  "_nicknames_note": "Fight-card nickname shown in quotes on the player card, e.g. \"Michael Dietrich\": \"THE ROOF RAIDER\". No nickname = the board gives a title from the numbers (THE CLOSER, BIG TICKET, THE MACHINE, ON FIRE, MONEY MAKER).",
+  "nicknames": {},
+
+  "_shoutoutNames_note": "Non-sales people to look for in 5-star review text (reps are found automatically). Name shown: [words to match]. Use names customers would write.",
+  "shoutoutNames": {},
+
+  "_people_note": "The People slide. Dates as MM-DD. Birthdays and anniversaries show for the 7 days before and the day of. welcome: new hires (name, role, start date YYYY-MM-DD) show for 30 days. shoutouts: free text, shown until you remove them.",
+  "people": {
+    "birthdays": [],
+    "anniversaries": [],
+    "welcome": [],
+    "shoutouts": []
+  },
+
+  "_values_note": "Core values from the Leadership Team V/TO in Ninety.",
+  "values": [
+    {"name": "We Own It.", "line": "Extreme ownership. No excuses, no blame. We fix it fast and fix it for good."},
+    {"name": "We Grow or Die.", "line": "Progress is not optional. Learn, train, stretch and level each other up."},
+    {"name": "We Do the Right Thing.", "line": "Integrity is our foundation, even when no one is watching."},
+    {"name": "We Do Whatever It Takes.", "line": "Relentless about the outcome. No task is beneath us if it helps the team win."},
+    {"name": "We Are Rapid for a Reason.", "line": "We move with urgency because people matter. Speed builds trust."}
+  ],
+
+  "_weather_note": "Today's weather on the Fun Numbers slide, fetched by the screen itself from open-meteo.com (free, no key). Set to null to hide.",
+  "weather": {"place": "Long Island", "lat": 40.81, "lng": -73.11}
+}
