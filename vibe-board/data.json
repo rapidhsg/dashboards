@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-14T23:07:05.460859+00:00"
+    "builtAt": "2026-12-14T23:09:39.714035+00:00"
   },
   "climb": {
     "year": 2026,
@@ -36,7 +36,7 @@
       "short": "FRANCESCO",
       "first": "Francesco",
       "role": "OUTSIDE SALES LEAD",
-      "photo": null,
+      "photo": "photos/francesco-ambrosio.webp",
       "nickname": null,
       "week": {
         "amount": 7000,
@@ -76,7 +76,7 @@
       "short": "MIKE DIETRICH",
       "first": "Michael",
       "role": "OUTSIDE SALES",
-      "photo": null,
+      "photo": "photos/mike-dietrich.webp",
       "nickname": null,
       "week": {
         "amount": 0,
@@ -117,7 +117,7 @@
       "short": "JOE YOUNG",
       "first": "Joseph",
       "role": "OUTSIDE SALES",
-      "photo": null,
+      "photo": "photos/joe-young.webp",
       "nickname": null,
       "week": {
         "amount": 0,
@@ -1770,49 +1770,49 @@
   "tagline": "We Are Rapid For A Reason.",
   "team": [
     {
-      "photo": "photos/person-1.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/ryan-romero.webp",
+      "name": "Ryan Romero",
+      "role": "Production Manager"
     },
     {
-      "photo": "photos/person-2.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/michael-meinardus.webp",
+      "name": "Michael Meinardus",
+      "role": "Operations Director"
     },
     {
-      "photo": "photos/person-3.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/maha-abdelal.webp",
+      "name": "Maha Abdelal",
+      "role": "Finance/Admin Director"
     },
     {
-      "photo": "photos/person-4.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/richie-troy.webp",
+      "name": "Richie Troy",
+      "role": "COO / Sales Manager"
     },
     {
-      "photo": "photos/person-5.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/joseph-elshazly.webp",
+      "name": "Joseph Elshazly",
+      "role": "Visionary"
     },
     {
-      "photo": "photos/person-6.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/francesco-ambrosio.webp",
+      "name": "Francesco Ambrosio",
+      "role": "Outside Sales Lead"
     },
     {
-      "photo": "photos/person-7.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/mike-dietrich.webp",
+      "name": "Mike Dietrich",
+      "role": "Outside Sales"
     },
     {
-      "photo": "photos/person-8.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/joe-young.webp",
+      "name": "Joe Young",
+      "role": "Outside Sales"
     },
     {
-      "photo": "photos/person-9.webp",
-      "name": "",
-      "role": ""
+      "photo": "photos/kevin-vanegas.webp",
+      "name": "Kevin Vanegas",
+      "role": "Project Manager"
     }
   ],
   "slideSeconds": 15,
