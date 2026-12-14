@@ -4,21 +4,25 @@
   "tagline": "We Are Rapid For A Reason.",
   "reviewsWeeklyGoal": 5,
 
-  "_team_note": "The Squad slide: everyone in vibe-board/photos/ in a lineup. Fill in name and role for each photo (leave name blank to show the photo only). To put a photo on a rep's fight card, also add it under photos above, e.g. \"Michael Dietrich\": \"photos/person-3.webp\".",
+  "_team_note": "The Squad slide: everyone in vibe-board/photos/ in a lineup. Fill in name and role for each photo (leave name blank to show the photo only). To put a photo on a rep's fight card, also add it under photos above, e.g. \"Michael Dietrich\": \"photos/mike-dietrich.webp\". Roles match the Ninety accountability chart.",
   "team": [
-    {"photo": "photos/person-1.webp", "name": "", "role": ""},
-    {"photo": "photos/person-2.webp", "name": "", "role": ""},
-    {"photo": "photos/person-3.webp", "name": "", "role": ""},
-    {"photo": "photos/person-4.webp", "name": "", "role": ""},
-    {"photo": "photos/person-5.webp", "name": "", "role": ""},
-    {"photo": "photos/person-6.webp", "name": "", "role": ""},
-    {"photo": "photos/person-7.webp", "name": "", "role": ""},
-    {"photo": "photos/person-8.webp", "name": "", "role": ""},
-    {"photo": "photos/person-9.webp", "name": "", "role": ""}
+    {"photo": "photos/ryan-romero.webp", "name": "Ryan Romero", "role": "Production Manager"},
+    {"photo": "photos/michael-meinardus.webp", "name": "Michael Meinardus", "role": "Operations Director"},
+    {"photo": "photos/maha-abdelal.webp", "name": "Maha Abdelal", "role": "Finance/Admin Director"},
+    {"photo": "photos/richie-troy.webp", "name": "Richie Troy", "role": "COO / Sales Manager"},
+    {"photo": "photos/joseph-elshazly.webp", "name": "Joseph Elshazly", "role": "Visionary"},
+    {"photo": "photos/francesco-ambrosio.webp", "name": "Francesco Ambrosio", "role": "Outside Sales Lead"},
+    {"photo": "photos/mike-dietrich.webp", "name": "Mike Dietrich", "role": "Outside Sales"},
+    {"photo": "photos/joe-young.webp", "name": "Joe Young", "role": "Outside Sales"},
+    {"photo": "photos/kevin-vanegas.webp", "name": "Kevin Vanegas", "role": "Project Manager"}
   ],
 
   "_photos_note": "Player card photos. Key = exact AccuLynx name (as in repDisplay fullName). Put the image in vibe-board/photos/ (square-ish, at least 800px, a plain background works best). No photo = a big initials badge.",
-  "photos": {},
+  "photos": {
+    "Francesco Ambrosio": "photos/francesco-ambrosio.webp",
+    "Michael Dietrich": "photos/mike-dietrich.webp",
+    "Joseph Young": "photos/joe-young.webp"
+  },
 
   "_nicknames_note": "Fight-card nickname shown in quotes on the player card, e.g. \"Michael Dietrich\": \"THE ROOF RAIDER\". No nickname = the board gives a title from the numbers (THE CLOSER, BIG TICKET, THE MACHINE, ON FIRE, MONEY MAKER).",
   "nicknames": {},
