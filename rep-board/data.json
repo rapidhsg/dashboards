@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-14T14:04:05-05:00",
+  "updated": "2026-12-14T17:04:13-05:00",
   "periods": {
     "week": "Dec 14 \u2013 Dec 20",
     "month": "December",
@@ -38,7 +38,7 @@
         }
       },
       "gp": {
-        "amount": 1141332,
+        "amount": 1142035,
         "pct": 0.3619
       },
       "avg_ticket": {
@@ -83,12 +83,12 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2333,
+      "close_rate": 0.2314,
       "close_counts": {
         "approved": 28,
-        "demos": 120
+        "demos": 121
       },
-      "sits": 121,
+      "sits": 122,
       "sales": {
         "week": {
           "amount": 0,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3244,
+    "close_rate": 0.3236,
     "close_counts": {
       "approved": 133,
-      "demos": 410
+      "demos": 411
     },
-    "sits": 411,
+    "sits": 412,
     "sales": {
       "week": {
         "amount": 7000,
@@ -213,7 +213,7 @@
       }
     },
     "gp": {
-      "amount": 2289190,
+      "amount": 2289892,
       "pct": 0.3563
     },
     "avg_ticket": {
