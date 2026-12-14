@@ -305,7 +305,8 @@ def main():
                 v, f, l = STATS[sid]
                 stats.append({"v": v, "f": f, "l": l})
         crew.append({"name": t["name"], "role": t.get("role", ""), "photo": photo, "does": t.get("does", [])[:4],
-                     "stats": stats[:3], "rep": bool(rep), "tag": t.get("tag", "")})
+                     "stats": stats[:3], "rep": bool(rep), "tag": t.get("tag", ""),
+                     "group": t.get("group") or ("Sales" if rep else "Team")})
 
     data = {
         "updated": run_dt.isoformat(timespec="seconds"), "reportDate": t_ymd,
