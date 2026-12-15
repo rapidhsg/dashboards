@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T14:04:24-05:00",
+  "updated": "2026-12-15T17:04:21-05:00",
   "reportDate": "2026-12-15",
   "freshness": {
-    "acculynxRun": "2026-12-15T19:04:24.63Z",
+    "acculynxRun": "2026-12-15T22:04:21.1066667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,21 +11,21 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-15T21:52:34.041480+00:00"
+    "builtAt": "2026-12-15T22:07:14.337290+00:00"
   },
   "climb": {
     "year": 2026,
-    "sales": 9643435,
+    "sales": 9643635,
     "goal": 6850000,
     "revenue": 9426993,
     "daysLeft": 16,
     "yearShare": 0.9562,
     "quarter": "Q4 2026",
-    "qSales": 3002115,
+    "qSales": 3002315,
     "qSalesGoal": 3769500,
     "qRevenue": 3343070,
     "qRevenueGoal": 3430245,
-    "qSits": 511,
+    "qSits": 512,
     "qSitsGoal": 718,
     "qShare": 0.8261,
     "qDaysLeft": 16
@@ -39,19 +39,19 @@
       "photo": "photos/francesco-ambrosio.webp",
       "nickname": null,
       "week": {
-        "amount": 7000,
+        "amount": 7200,
         "count": 1
       },
       "month": {
-        "amount": 69918,
+        "amount": 70118,
         "count": 4
       },
       "quarter": {
-        "amount": 453552,
+        "amount": 453752,
         "count": 25
       },
       "year": {
-        "amount": 2454612,
+        "amount": 2454812,
         "count": 100
       },
       "record": {
@@ -60,11 +60,11 @@
       },
       "closeRate": 0.431,
       "sits": 62,
-      "avgTicket": 18142,
+      "avgTicket": 18150,
       "biggest": 37319,
       "streakWeeks": 6,
       "bestPastQuarter": 943647,
-      "quarterPace": 549028,
+      "quarterPace": 549270,
       "onPaceForBest": false,
       "titles": [
         "THE CLOSER",
@@ -137,10 +137,10 @@
       },
       "record": {
         "wins": 28,
-        "losses": 93
+        "losses": 94
       },
-      "closeRate": 0.2314,
-      "sits": 122,
+      "closeRate": 0.2295,
+      "sits": 123,
       "avgTicket": 15555,
       "biggest": 28861,
       "streakWeeks": 1,
@@ -234,7 +234,7 @@
     {
       "rep": "Francesco",
       "town": "Long Beach",
-      "amount": 7000,
+      "amount": 7200,
       "date": "2026-12-14",
       "trade": "Roofing",
       "upgrade": false
@@ -326,7 +326,7 @@
       "week": "2026-07-20",
       "isThisWeek": false
     },
-    "thisWeek": 25700,
+    "thisWeek": 25900,
     "bestMonth": {
       "amount": 1400232,
       "month": "October"
@@ -1732,11 +1732,11 @@
   },
   "fun": {
     "homesProtected": 2596,
-    "salesAllTime": 35546901,
+    "salesAllTime": 35547101,
     "billStackFeet": 34.6,
-    "sitsThisYear": 1595,
-    "leadsThisYear": 3226,
-    "avgTicketYear": 19403,
+    "sitsThisYear": 1596,
+    "leadsThisYear": 3231,
+    "avgTicketYear": 19404,
     "jobsInstalledThisYear": 477
   },
   "crew": [
@@ -1783,17 +1783,17 @@
       ],
       "stats": [
         {
-          "v": 2206545,
+          "v": 2206745,
           "f": "M",
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 37.4,
+          "v": 37.2,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 80.0,
+          "v": 80.1,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1814,12 +1814,12 @@
       ],
       "stats": [
         {
-          "v": 3226,
+          "v": 3231,
           "f": "N",
           "l": "Leads in 2026"
         },
         {
-          "v": 2010,
+          "v": 2011,
           "f": "N",
           "l": "Appointments set in 2026"
         },
@@ -1855,7 +1855,7 @@
           "l": "Gross profit, last 30 days"
         },
         {
-          "v": 599197.13,
+          "v": 599397.13,
           "f": "M",
           "l": "Backlog lined up"
         }
@@ -1876,7 +1876,7 @@
       ],
       "stats": [
         {
-          "v": 9643435,
+          "v": 9643635,
           "f": "M",
           "l": "Sold in 2026"
         },
@@ -1969,7 +1969,7 @@
       ],
       "stats": [
         {
-          "v": 2454612,
+          "v": 2454812,
           "f": "M",
           "l": "Sold in 2026"
         },
@@ -1979,7 +1979,7 @@
           "l": "Homeowners signed in 2026"
         },
         {
-          "v": 453552,
+          "v": 453752,
           "f": "M",
           "l": "Sold, Q4 2026"
         }

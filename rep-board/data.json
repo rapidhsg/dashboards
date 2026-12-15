@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-15T14:04:24-05:00",
+  "updated": "2026-12-15T17:04:21-05:00",
   "periods": {
     "week": "Dec 14 \u2013 Dec 20",
     "month": "December",
@@ -56,19 +56,19 @@
       "sits": 62,
       "sales": {
         "week": {
-          "amount": 7000,
+          "amount": 7200,
           "count": 1
         },
         "month": {
-          "amount": 69918,
+          "amount": 70118,
           "count": 4
         },
         "quarter": {
-          "amount": 453552,
+          "amount": 453752,
           "count": 25
         },
         "year": {
-          "amount": 2454612,
+          "amount": 2454812,
           "count": 100
         }
       },
@@ -77,18 +77,18 @@
         "pct": 0.3517
       },
       "avg_ticket": {
-        "quarter": 18142,
-        "year": 24546
+        "quarter": 18150,
+        "year": 24548
       }
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2314,
+      "close_rate": 0.2295,
       "close_counts": {
         "approved": 28,
-        "demos": 121
+        "demos": 122
       },
-      "sits": 122,
+      "sits": 123,
       "sales": {
         "week": {
           "amount": 0,
@@ -188,27 +188,27 @@
     }
   ],
   "team": {
-    "close_rate": 0.3245,
+    "close_rate": 0.3237,
     "close_counts": {
       "approved": 134,
-      "demos": 413
+      "demos": 414
     },
-    "sits": 419,
+    "sits": 420,
     "sales": {
       "week": {
-        "amount": 25700,
+        "amount": 25900,
         "count": 2
       },
       "month": {
-        "amount": 433036,
+        "amount": 433236,
         "count": 27
       },
       "quarter": {
-        "amount": 2206545,
+        "amount": 2206745,
         "count": 129
       },
       "year": {
-        "amount": 7661278,
+        "amount": 7661478,
         "count": 426
       }
     },
@@ -217,8 +217,8 @@
       "pct": 0.3563
     },
     "avg_ticket": {
-      "quarter": 17105,
-      "year": 17984
+      "quarter": 17107,
+      "year": 17985
     }
   }
 }
