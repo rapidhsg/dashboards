@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-15T08:04:28-05:00",
+  "updated": "2026-12-15T11:04:36-05:00",
   "periods": {
     "week": "Dec 14 \u2013 Dec 20",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4242,
+      "close_rate": 0.4211,
       "close_counts": {
         "approved": 56,
-        "demos": 132
+        "demos": 133
       },
-      "sits": 133,
+      "sits": 134,
       "sales": {
         "week": {
           "amount": 0,
@@ -53,7 +53,7 @@
         "approved": 25,
         "demos": 58
       },
-      "sits": 57,
+      "sits": 62,
       "sales": {
         "week": {
           "amount": 7000,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1786,
+      "close_rate": 0.1818,
       "close_counts": {
         "approved": 10,
-        "demos": 56
+        "demos": 55
       },
-      "sits": 56,
+      "sits": 55,
       "sales": {
         "week": {
           "amount": 0,
@@ -193,7 +193,7 @@
       "approved": 133,
       "demos": 411
     },
-    "sits": 412,
+    "sits": 417,
     "sales": {
       "week": {
         "amount": 7000,
