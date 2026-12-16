@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-15T21:04:19-05:00",
+  "updated": "2026-12-16T05:04:43-05:00",
   "periods": {
     "week": "Dec 14 \u2013 Dec 20",
     "month": "December",
@@ -38,8 +38,8 @@
         }
       },
       "gp": {
-        "amount": 1142035,
-        "pct": 0.3619
+        "amount": 1169110,
+        "pct": 0.3616
       },
       "avg_ticket": {
         "quarter": 17226,
@@ -73,8 +73,8 @@
         }
       },
       "gp": {
-        "amount": 691337,
-        "pct": 0.3517
+        "amount": 704346,
+        "pct": 0.3516
       },
       "avg_ticket": {
         "quarter": 18150,
@@ -108,8 +108,8 @@
         }
       },
       "gp": {
-        "amount": 381682,
-        "pct": 0.334
+        "amount": 397153,
+        "pct": 0.3335
       },
       "avg_ticket": {
         "quarter": 15555,
@@ -118,12 +118,12 @@
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.3111,
+      "close_rate": 0.3182,
       "close_counts": {
         "approved": 14,
-        "demos": 45
+        "demos": 44
       },
-      "sits": 45,
+      "sits": 44,
       "sales": {
         "week": {
           "amount": 0,
@@ -143,8 +143,8 @@
         }
       },
       "gp": {
-        "amount": 37746,
-        "pct": 0.4467
+        "amount": 45771,
+        "pct": 0.4415
       },
       "avg_ticket": {
         "quarter": 17816,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3237,
+    "close_rate": 0.3245,
     "close_counts": {
       "approved": 134,
-      "demos": 414
+      "demos": 413
     },
-    "sits": 420,
+    "sits": 419,
     "sales": {
       "week": {
         "amount": 25900,
@@ -213,8 +213,8 @@
       }
     },
     "gp": {
-      "amount": 2289892,
-      "pct": 0.3563
+      "amount": 2353472,
+      "pct": 0.3562
     },
     "avg_ticket": {
       "quarter": 17107,
