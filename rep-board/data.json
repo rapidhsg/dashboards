@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-16T14:04:11-05:00",
+  "updated": "2026-12-16T17:04:06-05:00",
   "periods": {
     "week": "Dec 14 \u2013 Dec 20",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4191,
+      "close_rate": 0.4161,
       "close_counts": {
         "approved": 57,
-        "demos": 136
+        "demos": 137
       },
-      "sits": 137,
+      "sits": 138,
       "sales": {
         "week": {
           "amount": 18700,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3246,
+    "close_rate": 0.3238,
     "close_counts": {
       "approved": 136,
-      "demos": 419
+      "demos": 420
     },
-    "sits": 425,
+    "sits": 426,
     "sales": {
       "week": {
         "amount": 48001,
