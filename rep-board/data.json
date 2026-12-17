@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-17T17:04:06-05:00",
+  "updated": "2026-12-17T18:04:12-05:00",
   "periods": {
     "week": "Dec 14 \u2013 Dec 20",
     "month": "December",
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1897,
+      "close_rate": 0.1864,
       "close_counts": {
         "approved": 11,
-        "demos": 58
+        "demos": 59
       },
-      "sits": 58,
+      "sits": 59,
       "sales": {
         "week": {
           "amount": 5305,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3208,
+    "close_rate": 0.32,
     "close_counts": {
       "approved": 136,
-      "demos": 424
+      "demos": 425
     },
-    "sits": 430,
+    "sits": 431,
     "sales": {
       "week": {
         "amount": 48001,
