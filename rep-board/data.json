@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-17T11:04:27-05:00",
+  "updated": "2026-12-17T14:04:21-05:00",
   "periods": {
     "week": "Dec 14 \u2013 Dec 20",
     "month": "December",
@@ -83,12 +83,12 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2276,
+      "close_rate": 0.2258,
       "close_counts": {
         "approved": 28,
-        "demos": 123
+        "demos": 124
       },
-      "sits": 124,
+      "sits": 125,
       "sales": {
         "week": {
           "amount": 0,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1964,
+      "close_rate": 0.193,
       "close_counts": {
         "approved": 11,
-        "demos": 56
+        "demos": 57
       },
-      "sits": 56,
+      "sits": 57,
       "sales": {
         "week": {
           "amount": 5305,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3238,
+    "close_rate": 0.3223,
     "close_counts": {
       "approved": 136,
-      "demos": 420
+      "demos": 422
     },
-    "sits": 426,
+    "sits": 428,
     "sales": {
       "week": {
         "amount": 48001,
