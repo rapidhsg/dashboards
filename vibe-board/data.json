@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T20:04:04-05:00",
+  "updated": "2026-12-18T21:04:04-05:00",
   "reportDate": "2026-12-18",
   "freshness": {
-    "acculynxRun": "2026-12-19T01:04:04.3633333Z",
+    "acculynxRun": "2026-12-19T02:04:04.3933333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-19T01:51:48.592777+00:00"
+    "builtAt": "2026-12-19T02:07:08.598785+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1737,7 +1737,7 @@
     "salesAllTime": 35618360,
     "billStackFeet": 34.8,
     "sitsThisYear": 1619,
-    "leadsThisYear": 3284,
+    "leadsThisYear": 3285,
     "avgTicketYear": 19314,
     "jobsInstalledThisYear": 482
   },
@@ -1816,7 +1816,7 @@
       ],
       "stats": [
         {
-          "v": 3284,
+          "v": 3285,
           "f": "N",
           "l": "Leads in 2026"
         },
