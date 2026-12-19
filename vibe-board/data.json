@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T14:04:02-05:00",
+  "updated": "2026-12-19T17:03:59-05:00",
   "reportDate": "2026-12-19",
   "freshness": {
-    "acculynxRun": "2026-12-19T19:04:02.8066667Z",
+    "acculynxRun": "2026-12-19T22:03:59.9266667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-19T21:51:40.948579+00:00"
+    "builtAt": "2026-12-19T22:07:33.673835+00:00"
   },
   "climb": {
     "year": 2026,
@@ -25,7 +25,7 @@
     "qSalesGoal": 3769500,
     "qRevenue": 3472960,
     "qRevenueGoal": 3430245,
-    "qSits": 536,
+    "qSits": 538,
     "qSitsGoal": 718,
     "qShare": 0.8696,
     "qDaysLeft": 12
@@ -95,10 +95,10 @@
       },
       "record": {
         "wins": 57,
-        "losses": 84
+        "losses": 85
       },
-      "closeRate": 0.4043,
-      "sits": 142,
+      "closeRate": 0.4014,
+      "sits": 143,
       "avgTicket": 17226,
       "biggest": 31585,
       "streakWeeks": 27,
@@ -172,10 +172,10 @@
       },
       "record": {
         "wins": 11,
-        "losses": 51
+        "losses": 52
       },
-      "closeRate": 0.1774,
-      "sits": 62,
+      "closeRate": 0.1746,
+      "sits": 63,
       "avgTicket": 15870,
       "biggest": 29745,
       "streakWeeks": 6,
@@ -1740,8 +1740,8 @@
     "homesProtected": 2603,
     "salesAllTime": 35625900,
     "billStackFeet": 34.8,
-    "sitsThisYear": 1619,
-    "leadsThisYear": 3289,
+    "sitsThisYear": 1621,
+    "leadsThisYear": 3290,
     "avgTicketYear": 19329,
     "jobsInstalledThisYear": 484
   },
@@ -1794,12 +1794,12 @@
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 32.3,
+          "v": 32.0,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 83.1,
+          "v": 84.1,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1820,7 +1820,7 @@
       ],
       "stats": [
         {
-          "v": 3289,
+          "v": 3290,
           "f": "N",
           "l": "Leads in 2026"
         },
