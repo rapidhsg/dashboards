@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T18:04:13-05:00",
+  "updated": "2026-12-18T19:04:30-05:00",
   "reportDate": "2026-12-18",
   "freshness": {
-    "acculynxRun": "2026-12-18T23:04:13.99Z",
+    "acculynxRun": "2026-12-19T00:04:30.74Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-18T23:52:07.298370+00:00"
+    "builtAt": "2026-12-19T00:07:29.547818+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1614,6 +1614,12 @@
   "reviews": {
     "quotes": [
       {
+        "text": "Completed a full roof to and replacement in one day! Kept in communication with me throughout the process. Would recommend",
+        "name": "Mahesh S.",
+        "location": "Port Jefferson Station",
+        "date": "2026-12-18"
+      },
+      {
         "text": "I needed a part of my roof repaired...Dan the salesman was knowledgeable and efficient .Price was right and work proceeded on time and beautiful outcome",
         "name": "Lucky L.",
         "location": "Port Jefferson Station",
@@ -1690,23 +1696,17 @@
         "name": "Eileen M.",
         "location": "Syosset",
         "date": "2026-10-23"
-      },
-      {
-        "text": "I could not have asked for better service. I was kept abreast of every step in the process. They arrived when they said they did an incredible job from beginning to end.",
-        "name": "Gracene G.",
-        "location": "Syosset",
-        "date": "2026-10-18"
       }
     ],
-    "fiveStarWeek": 0,
-    "fiveStarMonth": 7,
-    "fiveStarYear": 190,
-    "fiveStarAllTime": 873,
-    "allTime": 898,
+    "fiveStarWeek": 2,
+    "fiveStarMonth": 9,
+    "fiveStarYear": 192,
+    "fiveStarAllTime": 875,
+    "allTime": 900,
     "avg": 4.94,
     "daysSinceBad": 133,
     "byLocationYear": {
-      "Port Jefferson Station": 84,
+      "Port Jefferson Station": 86,
       "Oceanside": 33,
       "Wantagh": 31,
       "Syosset": 22,
@@ -1764,7 +1764,7 @@
           "l": "Homes protected, all time"
         },
         {
-          "v": 873,
+          "v": 875,
           "f": "N",
           "l": "5-star Google reviews"
         }
@@ -1826,7 +1826,7 @@
           "l": "Appointments set in 2026"
         },
         {
-          "v": 190,
+          "v": 192,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
@@ -1950,7 +1950,7 @@
           "l": "On the schedule this week"
         },
         {
-          "v": 190,
+          "v": 192,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
