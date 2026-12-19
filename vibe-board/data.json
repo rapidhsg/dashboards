@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-19T18:52:05.785004+00:00"
+    "builtAt": "2026-12-19T18:55:08.383936+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1698,16 +1698,16 @@
         "date": "2026-10-23"
       }
     ],
-    "fiveStarWeek": 2,
-    "fiveStarMonth": 9,
-    "fiveStarYear": 192,
-    "fiveStarAllTime": 875,
-    "allTime": 900,
+    "fiveStarWeek": 3,
+    "fiveStarMonth": 10,
+    "fiveStarYear": 193,
+    "fiveStarAllTime": 876,
+    "allTime": 901,
     "avg": 4.94,
     "daysSinceBad": 134,
     "byLocationYear": {
       "Port Jefferson Station": 86,
-      "Oceanside": 33,
+      "Oceanside": 34,
       "Wantagh": 31,
       "Syosset": 22,
       "Bohemia": 20
@@ -1723,6 +1723,10 @@
       },
       {
         "name": "Francesco",
+        "mentions": 1
+      },
+      {
+        "name": "Leo Santana",
         "mentions": 1
       },
       {
@@ -1764,7 +1768,7 @@
           "l": "Homes protected, all time"
         },
         {
-          "v": 875,
+          "v": 876,
           "f": "N",
           "l": "5-star Google reviews"
         }
@@ -1826,7 +1830,7 @@
           "l": "Appointments set in 2026"
         },
         {
-          "v": 192,
+          "v": 193,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
@@ -1950,7 +1954,7 @@
           "l": "On the schedule this week"
         },
         {
-          "v": 192,
+          "v": 193,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
