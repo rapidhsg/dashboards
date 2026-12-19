@@ -3,10 +3,10 @@
     "label": "Q4 2026",
     "startDate": "2026-10-01",
     "endDate": "2026-12-31",
-    "refreshDate": "2026-12-18"
+    "refreshDate": "2026-12-19"
   },
   "freshness": {
-    "acculynxRun": "2026-12-19T02:04:04.3933333Z",
+    "acculynxRun": "2026-12-19T10:04:35.8933333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-19T09:51:36.017412+00:00"
+    "builtAt": "2026-12-19T10:07:23.767389+00:00"
   },
   "metrics": [
     {
@@ -63,7 +63,7 @@
       "tier": "funnel",
       "verb": "GET",
       "greenThreshold": 98,
-      "actual": 975,
+      "actual": 976,
       "goal": 1596
     },
     {
