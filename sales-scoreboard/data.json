@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-20"
   },
   "freshness": {
-    "acculynxRun": "2026-12-20T16:04:16.2266667Z",
+    "acculynxRun": "2026-12-20T19:04:02.0533333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-20T18:55:59.183312+00:00"
+    "builtAt": "2026-12-20T19:07:24.873651+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -85,7 +85,7 @@
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 392,
+      "apptsSet": 393,
       "sold": 88,
       "soldDollars": 1454159,
       "conversion": 22.4
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-20T16:04:16.2266667Z"
+    "acculynxRun": "2026-12-20T19:04:02.0533333Z"
   }
 }
