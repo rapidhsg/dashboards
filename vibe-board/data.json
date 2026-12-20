@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T21:04:01-05:00",
-  "reportDate": "2026-12-19",
+  "updated": "2026-12-20T05:04:55-05:00",
+  "reportDate": "2026-12-20",
   "freshness": {
-    "acculynxRun": "2026-12-20T02:04:01.1066667Z",
+    "acculynxRun": "2026-12-20T10:04:55.5833333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,15 +11,15 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-20T09:51:53.422264+00:00"
+    "builtAt": "2026-12-20T10:07:28.661243+00:00"
   },
   "climb": {
     "year": 2026,
     "sales": 9722433,
     "goal": 6850000,
     "revenue": 9556883,
-    "daysLeft": 12,
-    "yearShare": 0.9671,
+    "daysLeft": 11,
+    "yearShare": 0.9699,
     "quarter": "Q4 2026",
     "qSales": 3081113,
     "qSalesGoal": 3769500,
@@ -27,8 +27,8 @@
     "qRevenueGoal": 3430245,
     "qSits": 538,
     "qSitsGoal": 718,
-    "qShare": 0.8696,
-    "qDaysLeft": 12
+    "qShare": 0.8804,
+    "qDaysLeft": 11
   },
   "reps": [
     {
@@ -64,7 +64,7 @@
       "biggest": 37319,
       "streakWeeks": 6,
       "bestPastQuarter": 943647,
-      "quarterPace": 579166,
+      "quarterPace": 572062,
       "onPaceForBest": false,
       "titles": [
         "THE CLOSER"
@@ -103,7 +103,7 @@
       "biggest": 31585,
       "streakWeeks": 27,
       "bestPastQuarter": 955653,
-      "quarterPace": 1069693,
+      "quarterPace": 1056571,
       "onPaceForBest": true,
       "titles": [
         "THE MACHINE",
@@ -144,7 +144,7 @@
       "biggest": 28861,
       "streakWeeks": 2,
       "bestPastQuarter": 709832,
-      "quarterPace": 487045,
+      "quarterPace": 481070,
       "onPaceForBest": false
     },
     {
@@ -180,7 +180,7 @@
       "biggest": 29745,
       "streakWeeks": 6,
       "bestPastQuarter": 0,
-      "quarterPace": 182495,
+      "quarterPace": 180257,
       "onPaceForBest": false
     },
     {
@@ -216,7 +216,7 @@
       "biggest": 31293,
       "streakWeeks": 7,
       "bestPastQuarter": 0,
-      "quarterPace": 286826,
+      "quarterPace": 283308,
       "onPaceForBest": false,
       "titles": [
         "BIG TICKET"
@@ -1704,7 +1704,7 @@
     "fiveStarAllTime": 877,
     "allTime": 902,
     "avg": 4.94,
-    "daysSinceBad": 134,
+    "daysSinceBad": 135,
     "byLocationYear": {
       "Port Jefferson Station": 87,
       "Oceanside": 34,
@@ -1741,7 +1741,7 @@
     "salesAllTime": 35625900,
     "billStackFeet": 34.8,
     "sitsThisYear": 1621,
-    "leadsThisYear": 3291,
+    "leadsThisYear": 3292,
     "avgTicketYear": 19329,
     "jobsInstalledThisYear": 484
   },
@@ -1794,12 +1794,12 @@
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 32.0,
+          "v": 33.3,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 84.1,
+          "v": 81.2,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1820,7 +1820,7 @@
       ],
       "stats": [
         {
-          "v": 3291,
+          "v": 3292,
           "f": "N",
           "l": "Leads in 2026"
         },

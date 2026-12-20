@@ -3,10 +3,10 @@
     "label": "Q4 2026",
     "startDate": "2026-10-01",
     "endDate": "2026-12-31",
-    "refreshDate": "2026-12-19"
+    "refreshDate": "2026-12-20"
   },
   "freshness": {
-    "acculynxRun": "2026-12-20T02:04:01.1066667Z",
+    "acculynxRun": "2026-12-20T10:04:55.5833333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-20T09:51:49.811362+00:00"
+    "builtAt": "2026-12-20T10:07:25.270274+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 493,
-    "sold": 166,
-    "soldDollars": 2768420,
+    "demos": 490,
+    "sold": 165,
+    "soldDollars": 2764940,
     "closeRate": 33.7,
-    "revPerSit": 5615
+    "revPerSit": 5643
   },
   "reps": [
     {
@@ -44,21 +44,21 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 167,
+      "demos": 164,
       "sold": 70,
       "soldDollars": 1170963,
-      "closeRate": 41.9,
-      "revPerSit": 7012
+      "closeRate": 42.7,
+      "revPerSit": 7140
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
       "demos": 145,
-      "sold": 38,
-      "soldDollars": 581848,
-      "closeRate": 26.2,
-      "revPerSit": 4013
+      "sold": 37,
+      "soldDollars": 578368,
+      "closeRate": 25.5,
+      "revPerSit": 3989
     },
     {
       "name": "Leo Santana",
@@ -85,10 +85,10 @@
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 394,
-      "sold": 91,
-      "soldDollars": 1513377,
-      "conversion": 23.1
+      "apptsSet": 389,
+      "sold": 88,
+      "soldDollars": 1454159,
+      "conversion": 22.6
     },
     {
       "name": "JOSHUA",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-20T02:04:01.1066667Z"
+    "acculynxRun": "2026-12-20T10:04:55.5833333Z"
   }
 }
