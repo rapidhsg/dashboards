@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-20T06:18:14.631978+00:00"
+    "builtAt": "2026-12-20T06:20:26.166879+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1698,15 +1698,15 @@
         "date": "2026-10-24"
       }
     ],
-    "fiveStarWeek": 3,
-    "fiveStarMonth": 10,
-    "fiveStarYear": 193,
-    "fiveStarAllTime": 876,
-    "allTime": 901,
+    "fiveStarWeek": 4,
+    "fiveStarMonth": 11,
+    "fiveStarYear": 194,
+    "fiveStarAllTime": 877,
+    "allTime": 902,
     "avg": 4.94,
     "daysSinceBad": 134,
     "byLocationYear": {
-      "Port Jefferson Station": 86,
+      "Port Jefferson Station": 87,
       "Oceanside": 34,
       "Wantagh": 31,
       "Syosset": 22,
@@ -1768,7 +1768,7 @@
           "l": "Homes protected, all time"
         },
         {
-          "v": 876,
+          "v": 877,
           "f": "N",
           "l": "5-star Google reviews"
         }
@@ -1830,7 +1830,7 @@
           "l": "Appointments set in 2026"
         },
         {
-          "v": 193,
+          "v": 194,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
@@ -1954,7 +1954,7 @@
           "l": "On the schedule this week"
         },
         {
-          "v": 193,
+          "v": 194,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
