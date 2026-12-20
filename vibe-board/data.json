@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T18:04:03-05:00",
+  "updated": "2026-12-19T19:04:15-05:00",
   "reportDate": "2026-12-19",
   "freshness": {
-    "acculynxRun": "2026-12-19T23:04:03.35Z",
+    "acculynxRun": "2026-12-20T00:04:15.0833333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-19T23:52:01.330173+00:00"
+    "builtAt": "2026-12-20T00:07:35.367918+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1614,6 +1614,12 @@
   "reviews": {
     "quotes": [
       {
+        "text": "Rapid Roofing Completed a wonderful job on our roof. They were efficient and careful removing the old roof and replacing with a new roof. We would highly recommend the company.",
+        "name": "Lisa K.",
+        "location": "Port Jefferson Station",
+        "date": "2026-12-19"
+      },
+      {
         "text": "Completed a full roof to and replacement in one day! Kept in communication with me throughout the process. Would recommend",
         "name": "Mahesh S.",
         "location": "Port Jefferson Station",
@@ -1690,12 +1696,6 @@
         "name": "Rosemary F.",
         "location": "Port Jefferson Station",
         "date": "2026-10-24"
-      },
-      {
-        "text": "Rapid roofing is very professional and they did a great job with our roof. Showed us everything we were getting and we were more than pleased!",
-        "name": "Eileen M.",
-        "location": "Syosset",
-        "date": "2026-10-23"
       }
     ],
     "fiveStarWeek": 3,
