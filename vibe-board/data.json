@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T14:04:08-05:00",
+  "updated": "2026-12-21T17:04:05-05:00",
   "reportDate": "2026-12-21",
   "freshness": {
-    "acculynxRun": "2026-12-21T19:04:08.3733333Z",
+    "acculynxRun": "2026-12-21T22:04:05.7466667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-21T21:51:52.849447+00:00"
+    "builtAt": "2026-12-21T22:07:29.402087+00:00"
   },
   "climb": {
     "year": 2026,
@@ -25,7 +25,7 @@
     "qSalesGoal": 3769500,
     "qRevenue": 3523469,
     "qRevenueGoal": 3430245,
-    "qSits": 546,
+    "qSits": 550,
     "qSitsGoal": 718,
     "qShare": 0.8913,
     "qDaysLeft": 10
@@ -95,10 +95,10 @@
       },
       "record": {
         "wins": 57,
-        "losses": 88
+        "losses": 89
       },
-      "closeRate": 0.3931,
-      "sits": 146,
+      "closeRate": 0.3904,
+      "sits": 147,
       "avgTicket": 17226,
       "biggest": 31585,
       "streakWeeks": 27,
@@ -136,10 +136,10 @@
       },
       "record": {
         "wins": 29,
-        "losses": 97
+        "losses": 99
       },
-      "closeRate": 0.2302,
-      "sits": 127,
+      "closeRate": 0.2266,
+      "sits": 129,
       "avgTicket": 15114,
       "biggest": 28861,
       "streakWeeks": 2,
@@ -172,10 +172,10 @@
       },
       "record": {
         "wins": 11,
-        "losses": 53
+        "losses": 54
       },
-      "closeRate": 0.1719,
-      "sits": 64,
+      "closeRate": 0.1692,
+      "sits": 65,
       "avgTicket": 15870,
       "biggest": 29745,
       "streakWeeks": 6,
@@ -1740,7 +1740,7 @@
     "homesProtected": 2606,
     "salesAllTime": 35625545,
     "billStackFeet": 34.8,
-    "sitsThisYear": 1629,
+    "sitsThisYear": 1633,
     "leadsThisYear": 3303,
     "avgTicketYear": 19328,
     "jobsInstalledThisYear": 487
@@ -1794,12 +1794,12 @@
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 32.5,
+          "v": 31.7,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 81.0,
+          "v": 82.9,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1856,7 +1856,7 @@
           "l": "Revenue installed in 2026"
         },
         {
-          "v": 37.06,
+          "v": 36.96,
           "f": "%",
           "l": "Gross profit, last 30 days"
         },
