@@ -2,13 +2,13 @@
   "sample": false,
   "updated": "2026-12-20T21:04:06-05:00",
   "periods": {
-    "week": "Dec 14 \u2013 Dec 20",
+    "week": "Dec 21 \u2013 Dec 27",
     "month": "December",
     "quarter": "Q4 2026",
     "year": "2026",
     "close_rate": "Q4 2026",
     "sits": "Q4 2026",
-    "week_of_quarter": "12 / 13"
+    "week_of_quarter": "13 / 13"
   },
   "reps": [
     {
@@ -21,8 +21,8 @@
       "sits": 143,
       "sales": {
         "week": {
-          "amount": 18700,
-          "count": 1
+          "amount": 0,
+          "count": 0
         },
         "month": {
           "amount": 175810,
@@ -56,8 +56,8 @@
       "sits": 67,
       "sales": {
         "week": {
-          "amount": 57091,
-          "count": 5
+          "amount": 0,
+          "count": 0
         },
         "month": {
           "amount": 120009,
@@ -91,8 +91,8 @@
       "sits": 128,
       "sales": {
         "week": {
-          "amount": 3562,
-          "count": 1
+          "amount": 0,
+          "count": 0
         },
         "month": {
           "amount": 99274,
@@ -161,8 +161,8 @@
       "sits": 63,
       "sales": {
         "week": {
-          "amount": 5305,
-          "count": 1
+          "amount": 0,
+          "count": 0
         },
         "month": {
           "amount": 29529,
@@ -196,8 +196,8 @@
     "sits": 447,
     "sales": {
       "week": {
-        "amount": 84659,
-        "count": 8
+        "amount": 0,
+        "count": 0
       },
       "month": {
         "amount": 491995,
