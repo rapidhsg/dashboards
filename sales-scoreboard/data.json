@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-21"
   },
   "freshness": {
-    "acculynxRun": "2026-12-21T13:04:39.5466667Z",
+    "acculynxRun": "2026-12-21T16:04:23.2533333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-21T15:51:32.298834+00:00"
+    "builtAt": "2026-12-21T16:07:06.373593+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 486,
+    "demos": 490,
     "sold": 159,
     "soldDollars": 2652180,
-    "closeRate": 32.7,
-    "revPerSit": 5457
+    "closeRate": 32.4,
+    "revPerSit": 5413
   },
   "reps": [
     {
@@ -44,21 +44,21 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 161,
+      "demos": 164,
       "sold": 67,
       "soldDollars": 1132460,
-      "closeRate": 41.6,
-      "revPerSit": 7034
+      "closeRate": 40.9,
+      "revPerSit": 6905
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 144,
+      "demos": 145,
       "sold": 35,
       "soldDollars": 535111,
-      "closeRate": 24.3,
-      "revPerSit": 3716
+      "closeRate": 24.1,
+      "revPerSit": 3690
     },
     {
       "name": "Leo Santana",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-21T13:04:39.5466667Z"
+    "acculynxRun": "2026-12-21T16:04:23.2533333Z"
   }
 }
