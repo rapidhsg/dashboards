@@ -262,6 +262,7 @@ body{font-family:var(--ui);color:var(--white);-webkit-font-smoothing:antialiased
 .squad .p img{height:100%;max-width:420px;object-fit:contain;object-position:50% 100%;filter:grayscale(1) contrast(1.15) brightness(.5);transition:filter .8s ease-out,transform .8s ease-out;transform-origin:50% 100%}
 .squad .p.on img{filter:grayscale(1) contrast(1.2) brightness(1.08);transform:scale(1.05)} .squad .p.on{z-index:3!important}
 .squad .p.bk{transform-origin:50% 100%;height:90%} .squad .p.bk img{max-width:330px}
+.squad.many .p{margin:0 -84px} .squad.many .p img{max-width:360px} .squad.many .p.bk img{max-width:290px}
 .squad .p .nm{position:absolute;bottom:-70px;white-space:nowrap;font-family:var(--display);font-weight:900;font-size:34px;text-transform:uppercase;color:#fff;opacity:.5;transition:opacity .35s ease-out}
 .squad .p.on .nm{opacity:1}
 .squad .p .nm small{display:block;font-family:var(--ui);font-weight:500;font-size:16px;letter-spacing:.24em;color:var(--yellow);text-align:center}
@@ -567,7 +568,7 @@ S.squad = function(){
       var iv = setInterval(function(){ if (!el.isConnected) return clearInterval(iv); if (k >= 0) ps[k].classList.remove("on"); k = (k + 1) % ps.length; ps[k].classList.add("on");
         var t = T[k], b = el.querySelector(".squad .ban"); if (t && t.name && b) { var w = t.name.split(" "), l = w.pop(); b.innerHTML = "<b>" + esc(w.join(" ")) + " <em>" + esc(l) + "</em></b>" + (t.role ? "<small>" + esc(t.role) + "</small>" : ""); b.classList.remove("flip"); void b.offsetWidth; b.classList.add("flip"); } }, SQ*1000); },
     html: H("The", "squad.", esc(D.tagline || "We Are Rapid For A Reason.")) +
-    '<div class="body"><div class="squad' + (named ? " named" : "") + '">' + sl + '<div class="row">' + row + '</div><div class="ban">Rapid for a&nbsp;<em>reason.</em></div></div></div>' };
+    '<div class="body"><div class="squad' + (named ? " named" : "") + (n >= 10 ? " many" : "") + '">' + sl + '<div class="row">' + row + '</div><div class="ban">Rapid for a&nbsp;<em>reason.</em></div></div></div>' };
 };
 
 S.values = function(){
