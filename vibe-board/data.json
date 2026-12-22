@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T11:04:19-05:00",
+  "updated": "2026-12-22T14:04:08-05:00",
   "reportDate": "2026-12-22",
   "freshness": {
-    "acculynxRun": "2026-12-22T16:04:19.4366667Z",
+    "acculynxRun": "2026-12-22T19:04:08.87Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,21 +11,21 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-22T18:52:17.224193+00:00"
+    "builtAt": "2026-12-22T19:07:41.293803+00:00"
   },
   "climb": {
     "year": 2026,
-    "sales": 9722078,
+    "sales": 9810978,
     "goal": 6850000,
-    "revenue": 9647505,
+    "revenue": 9655045,
     "daysLeft": 9,
     "yearShare": 0.9753,
     "quarter": "Q4 2026",
-    "qSales": 3080758,
+    "qSales": 3169658,
     "qSalesGoal": 3769500,
-    "qRevenue": 3563582,
+    "qRevenue": 3571122,
     "qRevenueGoal": 3430245,
-    "qSits": 553,
+    "qSits": 555,
     "qSitsGoal": 718,
     "qShare": 0.9022,
     "qDaysLeft": 9
@@ -39,35 +39,36 @@
       "photo": "photos/francesco-ambrosio.webp",
       "nickname": null,
       "week": {
-        "amount": 0,
-        "count": 0
+        "amount": 25220,
+        "count": 1
       },
       "month": {
-        "amount": 120009,
-        "count": 8
+        "amount": 145229,
+        "count": 9
       },
       "quarter": {
-        "amount": 503643,
-        "count": 29
+        "amount": 528863,
+        "count": 30
       },
       "year": {
-        "amount": 2504703,
-        "count": 104
+        "amount": 2529923,
+        "count": 105
       },
       "record": {
-        "wins": 29,
+        "wins": 30,
         "losses": 35
       },
-      "closeRate": 0.4531,
-      "sits": 69,
-      "avgTicket": 17367,
+      "closeRate": 0.4615,
+      "sits": 70,
+      "avgTicket": 17629,
       "biggest": 37319,
-      "streakWeeks": 6,
+      "streakWeeks": 7,
       "bestPastQuarter": 943647,
-      "quarterPace": 558239,
+      "quarterPace": 586193,
       "onPaceForBest": false,
       "titles": [
-        "THE CLOSER"
+        "THE CLOSER",
+        "BIG TICKET"
       ]
     },
     {
@@ -78,32 +79,32 @@
       "photo": "photos/mike-dietrich.webp",
       "nickname": null,
       "week": {
-        "amount": 0,
-        "count": 0
+        "amount": 14587,
+        "count": 1
       },
       "month": {
-        "amount": 175810,
-        "count": 11
+        "amount": 190398,
+        "count": 12
       },
       "quarter": {
-        "amount": 930205,
-        "count": 54
+        "amount": 944792,
+        "count": 55
       },
       "year": {
-        "amount": 3371071,
-        "count": 221
+        "amount": 3385658,
+        "count": 222
       },
       "record": {
-        "wins": 57,
-        "losses": 90
+        "wins": 58,
+        "losses": 88
       },
-      "closeRate": 0.3878,
-      "sits": 148,
-      "avgTicket": 17226,
+      "closeRate": 0.3973,
+      "sits": 147,
+      "avgTicket": 17178,
       "biggest": 31585,
-      "streakWeeks": 27,
+      "streakWeeks": 28,
       "bestPastQuarter": 955653,
-      "quarterPace": 1031041,
+      "quarterPace": 1047209,
       "onPaceForBest": true,
       "titles": [
         "THE MACHINE",
@@ -119,32 +120,32 @@
       "photo": "photos/joe-young.webp",
       "nickname": null,
       "week": {
-        "amount": 0,
-        "count": 0
+        "amount": 18437,
+        "count": 1
       },
       "month": {
-        "amount": 98919,
-        "count": 7
+        "amount": 117356,
+        "count": 8
       },
       "quarter": {
-        "amount": 423179,
-        "count": 28
+        "amount": 441616,
+        "count": 29
       },
       "year": {
-        "amount": 1435986,
-        "count": 83
+        "amount": 1454423,
+        "count": 84
       },
       "record": {
-        "wins": 29,
-        "losses": 100
+        "wins": 30,
+        "losses": 99
       },
-      "closeRate": 0.2248,
+      "closeRate": 0.2326,
       "sits": 130,
-      "avgTicket": 15114,
+      "avgTicket": 15228,
       "biggest": 28861,
-      "streakWeeks": 2,
+      "streakWeeks": 3,
       "bestPastQuarter": 709832,
-      "quarterPace": 469052,
+      "quarterPace": 489488,
       "onPaceForBest": false
     },
     {
@@ -172,10 +173,10 @@
       },
       "record": {
         "wins": 11,
-        "losses": 54
+        "losses": 55
       },
-      "closeRate": 0.1692,
-      "sits": 65,
+      "closeRate": 0.1667,
+      "sits": 66,
       "avgTicket": 15870,
       "biggest": 29745,
       "streakWeeks": 6,
@@ -191,40 +192,77 @@
       "photo": null,
       "nickname": null,
       "week": {
-        "amount": 0,
-        "count": 0
+        "amount": 30655,
+        "count": 2
       },
       "month": {
-        "amount": 67372,
-        "count": 4
+        "amount": 98027,
+        "count": 6
       },
       "quarter": {
-        "amount": 249424,
-        "count": 14
+        "amount": 280079,
+        "count": 16
       },
       "year": {
-        "amount": 249424,
-        "count": 14
+        "amount": 280079,
+        "count": 16
       },
       "record": {
-        "wins": 14,
-        "losses": 33
+        "wins": 16,
+        "losses": 32
       },
-      "closeRate": 0.2979,
-      "sits": 47,
-      "avgTicket": 17816,
+      "closeRate": 0.3333,
+      "sits": 48,
+      "avgTicket": 17505,
       "biggest": 31293,
-      "streakWeeks": 0,
+      "streakWeeks": 1,
       "bestPastQuarter": 0,
-      "quarterPace": 276462,
-      "onPaceForBest": false,
-      "titles": [
-        "BIG TICKET"
-      ]
+      "quarterPace": 310440,
+      "onPaceForBest": false
     }
   ],
   "openSeats": 2,
   "justSold": [
+    {
+      "rep": "Mike D.",
+      "town": "Levittown",
+      "amount": 14587,
+      "date": "2026-12-22",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Francesco",
+      "town": "East Meadow",
+      "amount": 25220,
+      "date": "2026-12-22",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Joe Y.",
+      "town": "Holbrook",
+      "amount": 18437,
+      "date": "2026-12-22",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Daniel L.",
+      "town": "Syosset",
+      "amount": 12000,
+      "date": "2026-12-22",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Daniel L.",
+      "town": "Oyster Bay",
+      "amount": 18655,
+      "date": "2026-12-22",
+      "trade": "Roofing",
+      "upgrade": false
+    },
     {
       "rep": "Rapid Team",
       "town": "Mastic Beach",
@@ -280,46 +318,6 @@
       "date": "2026-12-16",
       "trade": "Roofing",
       "upgrade": false
-    },
-    {
-      "rep": "Leo S.",
-      "town": "Long Beach",
-      "amount": 5305,
-      "date": "2026-12-16",
-      "trade": "Roofing",
-      "upgrade": false
-    },
-    {
-      "rep": "Mike D.",
-      "town": "Brentwood",
-      "amount": 18700,
-      "date": "2026-12-15",
-      "trade": "Roofing",
-      "upgrade": false
-    },
-    {
-      "rep": "Francesco",
-      "town": "Long Beach",
-      "amount": 7200,
-      "date": "2026-12-14",
-      "trade": "Roofing",
-      "upgrade": false
-    },
-    {
-      "rep": "Joe Y.",
-      "town": "Wantagh",
-      "amount": 15998,
-      "date": "2026-12-12",
-      "trade": "Roofing",
-      "upgrade": false
-    },
-    {
-      "rep": "Mike D.",
-      "town": "Wantagh",
-      "amount": 22467,
-      "date": "2026-12-11",
-      "trade": "Roofing",
-      "upgrade": false
     }
   ],
   "records": {
@@ -328,7 +326,7 @@
       "week": "2026-07-20",
       "isThisWeek": false
     },
-    "thisWeek": 0,
+    "thisWeek": 88900,
     "bestMonth": {
       "amount": 1400232,
       "month": "October"
@@ -344,7 +342,7 @@
       "date": "2026-07-22"
     },
     "sameDayClosesThisMonth": 2,
-    "jobsSoldThisYear": 503
+    "jobsSoldThisYear": 508
   },
   "towns": {
     "points": [
@@ -415,8 +413,8 @@
         "zip": "11756",
         "lat": 40.7254,
         "lng": -73.5166,
-        "all": 44,
-        "q": 1
+        "all": 45,
+        "q": 2
       },
       {
         "zip": "11766",
@@ -440,18 +438,18 @@
         "q": 5
       },
       {
+        "zip": "11741",
+        "lat": 40.7964,
+        "lng": -73.0718,
+        "all": 42,
+        "q": 2
+      },
+      {
         "zip": "11727",
         "lat": 40.885,
         "lng": -73.0069,
         "all": 41,
         "q": 2
-      },
-      {
-        "zip": "11741",
-        "lat": 40.7964,
-        "lng": -73.0718,
-        "all": 41,
-        "q": 1
       },
       {
         "zip": "11764",
@@ -468,18 +466,18 @@
         "q": 1
       },
       {
+        "zip": "11791",
+        "lat": 40.8146,
+        "lng": -73.5024,
+        "all": 39,
+        "q": 5
+      },
+      {
         "zip": "11743",
         "lat": 40.8676,
         "lng": -73.4102,
         "all": 39,
         "q": 2
-      },
-      {
-        "zip": "11791",
-        "lat": 40.8146,
-        "lng": -73.5024,
-        "all": 38,
-        "q": 4
       },
       {
         "zip": "11566",
@@ -548,8 +546,8 @@
         "zip": "11554",
         "lat": 40.7149,
         "lng": -73.5561,
-        "all": 27,
-        "q": 3
+        "all": 28,
+        "q": 4
       },
       {
         "zip": "11767",
@@ -930,6 +928,13 @@
         "q": 1
       },
       {
+        "zip": "11771",
+        "lat": 40.866,
+        "lng": -73.5272,
+        "all": 11,
+        "q": 3
+      },
+      {
         "zip": "11530",
         "lat": 40.7245,
         "lng": -73.6487,
@@ -963,13 +968,6 @@
         "lng": -72.3067,
         "all": 10,
         "q": 0
-      },
-      {
-        "zip": "11771",
-        "lat": 40.866,
-        "lng": -73.5272,
-        "all": 10,
-        "q": 2
       },
       {
         "zip": "11550",
@@ -1589,7 +1587,7 @@
       },
       {
         "town": "Syosset",
-        "jobs": 12
+        "jobs": 13
       },
       {
         "town": "Oceanside",
@@ -1738,11 +1736,11 @@
   },
   "fun": {
     "homesProtected": 2608,
-    "salesAllTime": 35625545,
-    "billStackFeet": 34.8,
-    "sitsThisYear": 1636,
+    "salesAllTime": 35714444,
+    "billStackFeet": 35.2,
+    "sitsThisYear": 1638,
     "leadsThisYear": 3310,
-    "avgTicketYear": 19328,
+    "avgTicketYear": 19313,
     "jobsInstalledThisYear": 489
   },
   "crew": [
@@ -1758,7 +1756,7 @@
       ],
       "stats": [
         {
-          "v": 141.9,
+          "v": 143.2,
           "f": "%",
           "l": "Of the 2026 goal"
         },
@@ -1789,17 +1787,17 @@
       ],
       "stats": [
         {
-          "v": 2265149,
+          "v": 2354048,
           "f": "M",
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 30.1,
+          "v": 32.7,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 82.4,
+          "v": 83.0,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1825,7 +1823,7 @@
           "l": "Leads in 2026"
         },
         {
-          "v": 2054,
+          "v": 2055,
           "f": "N",
           "l": "Appointments set in 2026"
         },
@@ -1851,7 +1849,7 @@
       ],
       "stats": [
         {
-          "v": 9647505,
+          "v": 9655045,
           "f": "M",
           "l": "Revenue installed in 2026"
         },
@@ -1861,7 +1859,7 @@
           "l": "Gross profit, last 30 days"
         },
         {
-          "v": 444328.83,
+          "v": 525688.33,
           "f": "M",
           "l": "Backlog lined up"
         }
@@ -1882,12 +1880,12 @@
       ],
       "stats": [
         {
-          "v": 9722078,
+          "v": 9810978,
           "f": "M",
           "l": "Sold in 2026"
         },
         {
-          "v": 9647505,
+          "v": 9655045,
           "f": "M",
           "l": "Revenue installed in 2026"
         },
@@ -1918,7 +1916,7 @@
           "l": "Roofs installed in 2026"
         },
         {
-          "v": 153289.06,
+          "v": 171943.98,
           "f": "M",
           "l": "On the schedule this week"
         },
@@ -1949,7 +1947,7 @@
           "l": "Roofs installed, Q4 2026"
         },
         {
-          "v": 153289.06,
+          "v": 171943.98,
           "f": "M",
           "l": "On the schedule this week"
         },
@@ -1975,17 +1973,17 @@
       ],
       "stats": [
         {
-          "v": 2504703,
+          "v": 2529923,
           "f": "M",
           "l": "Sold in 2026"
         },
         {
-          "v": 104,
+          "v": 105,
           "f": "N",
           "l": "Homeowners signed in 2026"
         },
         {
-          "v": 503643,
+          "v": 528863,
           "f": "M",
           "l": "Sold, Q4 2026"
         }
@@ -2006,17 +2004,17 @@
       ],
       "stats": [
         {
-          "v": 3371071,
+          "v": 3385658,
           "f": "M",
           "l": "Sold in 2026"
         },
         {
-          "v": 221,
+          "v": 222,
           "f": "N",
           "l": "Homeowners signed in 2026"
         },
         {
-          "v": 930205,
+          "v": 944792,
           "f": "M",
           "l": "Sold, Q4 2026"
         }
@@ -2037,17 +2035,17 @@
       ],
       "stats": [
         {
-          "v": 1435986,
+          "v": 1454423,
           "f": "M",
           "l": "Sold in 2026"
         },
         {
-          "v": 83,
+          "v": 84,
           "f": "N",
           "l": "Homeowners signed in 2026"
         },
         {
-          "v": 423179,
+          "v": 441616,
           "f": "M",
           "l": "Sold, Q4 2026"
         }
@@ -2099,17 +2097,17 @@
       ],
       "stats": [
         {
-          "v": 249424,
+          "v": 280079,
           "f": "M",
           "l": "Sold in 2026"
         },
         {
-          "v": 14,
+          "v": 16,
           "f": "N",
           "l": "Homeowners signed in 2026"
         },
         {
-          "v": 17816,
+          "v": 17505,
           "f": "M",
           "l": "Average ticket, Q4 2026"
         }

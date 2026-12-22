@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-22T11:04:19-05:00",
+  "updated": "2026-12-22T14:04:08-05:00",
   "periods": {
     "week": "Dec 21 \u2013 Dec 27",
     "month": "December",
@@ -13,152 +13,152 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.3878,
+      "close_rate": 0.3946,
       "close_counts": {
-        "approved": 57,
+        "approved": 58,
         "demos": 147
       },
       "sits": 148,
       "sales": {
         "week": {
-          "amount": 0,
-          "count": 0
+          "amount": 14587,
+          "count": 1
         },
         "month": {
-          "amount": 175810,
-          "count": 11
+          "amount": 190398,
+          "count": 12
         },
         "quarter": {
-          "amount": 930205,
-          "count": 54
+          "amount": 944792,
+          "count": 55
         },
         "year": {
-          "amount": 3371071,
-          "count": 221
+          "amount": 3385658,
+          "count": 222
         }
       },
       "gp": {
-        "amount": 1169291,
-        "pct": 0.3617
+        "amount": 1205868,
+        "pct": 0.3623
       },
       "avg_ticket": {
-        "quarter": 17226,
-        "year": 15254
+        "quarter": 17178,
+        "year": 15251
       }
     },
     {
       "name": "Francesco Ambrosio",
-      "close_rate": 0.4531,
+      "close_rate": 0.4615,
       "close_counts": {
-        "approved": 29,
-        "demos": 64
+        "approved": 30,
+        "demos": 65
       },
-      "sits": 69,
+      "sits": 70,
       "sales": {
         "week": {
-          "amount": 0,
-          "count": 0
+          "amount": 25220,
+          "count": 1
         },
         "month": {
-          "amount": 120009,
-          "count": 8
+          "amount": 145229,
+          "count": 9
         },
         "quarter": {
-          "amount": 503643,
-          "count": 29
+          "amount": 528863,
+          "count": 30
         },
         "year": {
-          "amount": 2504703,
-          "count": 104
+          "amount": 2529923,
+          "count": 105
         }
       },
       "gp": {
-        "amount": 704346,
-        "pct": 0.3516
+        "amount": 743644,
+        "pct": 0.3522
       },
       "avg_ticket": {
-        "quarter": 17367,
-        "year": 24084
+        "quarter": 17629,
+        "year": 24095
       }
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2231,
+      "close_rate": 0.2308,
       "close_counts": {
-        "approved": 29,
+        "approved": 30,
         "demos": 130
       },
       "sits": 131,
       "sales": {
         "week": {
-          "amount": 0,
-          "count": 0
+          "amount": 18437,
+          "count": 1
         },
         "month": {
-          "amount": 98919,
-          "count": 7
+          "amount": 117356,
+          "count": 8
         },
         "quarter": {
-          "amount": 423179,
-          "count": 28
+          "amount": 441616,
+          "count": 29
         },
         "year": {
-          "amount": 1435986,
-          "count": 83
+          "amount": 1454423,
+          "count": 84
         }
       },
       "gp": {
-        "amount": 397153,
-        "pct": 0.3335
+        "amount": 405850,
+        "pct": 0.3339
       },
       "avg_ticket": {
-        "quarter": 15114,
-        "year": 17301
+        "quarter": 15228,
+        "year": 17315
       }
     },
     {
       "name": "Daniel Leverich",
-      "close_rate": 0.2979,
+      "close_rate": 0.3333,
       "close_counts": {
-        "approved": 14,
-        "demos": 47
+        "approved": 16,
+        "demos": 48
       },
-      "sits": 47,
+      "sits": 48,
       "sales": {
         "week": {
-          "amount": 0,
-          "count": 0
+          "amount": 30655,
+          "count": 2
         },
         "month": {
-          "amount": 67372,
-          "count": 4
+          "amount": 98027,
+          "count": 6
         },
         "quarter": {
-          "amount": 249424,
-          "count": 14
+          "amount": 280079,
+          "count": 16
         },
         "year": {
-          "amount": 249424,
-          "count": 14
+          "amount": 280079,
+          "count": 16
         }
       },
       "gp": {
-        "amount": 45771,
-        "pct": 0.4415
+        "amount": 72487,
+        "pct": 0.4364
       },
       "avg_ticket": {
-        "quarter": 17816,
-        "year": 17816
+        "quarter": 17505,
+        "year": 17505
       }
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1692,
+      "close_rate": 0.1667,
       "close_counts": {
         "approved": 11,
-        "demos": 65
+        "demos": 66
       },
-      "sits": 65,
+      "sits": 66,
       "sales": {
         "week": {
           "amount": 0,
@@ -178,8 +178,8 @@
         }
       },
       "gp": {
-        "amount": 37092,
-        "pct": 0.4797
+        "amount": 78495,
+        "pct": 0.5117
       },
       "avg_ticket": {
         "quarter": 15870,
@@ -188,37 +188,37 @@
     }
   ],
   "team": {
-    "close_rate": 0.3091,
+    "close_rate": 0.318,
     "close_counts": {
-      "approved": 140,
-      "demos": 453
+      "approved": 145,
+      "demos": 456
     },
-    "sits": 460,
+    "sits": 463,
     "sales": {
       "week": {
-        "amount": 0,
-        "count": 0
+        "amount": 88900,
+        "count": 5
       },
       "month": {
-        "amount": 491640,
-        "count": 33
+        "amount": 580539,
+        "count": 38
       },
       "quarter": {
-        "amount": 2265149,
-        "count": 135
+        "amount": 2354048,
+        "count": 140
       },
       "year": {
-        "amount": 7719881,
-        "count": 432
+        "amount": 7808781,
+        "count": 437
       }
     },
     "gp": {
-      "amount": 2353653,
-      "pct": 0.3562
+      "amount": 2506343,
+      "pct": 0.3594
     },
     "avg_ticket": {
-      "quarter": 16779,
-      "year": 17870
+      "quarter": 16815,
+      "year": 17869
     }
   }
 }
