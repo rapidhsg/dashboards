@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T08:04:22-05:00",
+  "updated": "2026-12-22T11:04:19-05:00",
   "reportDate": "2026-12-22",
   "freshness": {
-    "acculynxRun": "2026-12-22T13:04:22.4533333Z",
+    "acculynxRun": "2026-12-22T16:04:19.4366667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,21 +11,21 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-22T15:51:50.435852+00:00"
+    "builtAt": "2026-12-22T16:07:33.710927+00:00"
   },
   "climb": {
     "year": 2026,
     "sales": 9722078,
     "goal": 6850000,
-    "revenue": 9607392,
+    "revenue": 9647505,
     "daysLeft": 9,
     "yearShare": 0.9753,
     "quarter": "Q4 2026",
     "qSales": 3080758,
     "qSalesGoal": 3769500,
-    "qRevenue": 3523469,
+    "qRevenue": 3563582,
     "qRevenueGoal": 3430245,
-    "qSits": 550,
+    "qSits": 553,
     "qSitsGoal": 718,
     "qShare": 0.9022,
     "qDaysLeft": 9
@@ -56,10 +56,10 @@
       },
       "record": {
         "wins": 29,
-        "losses": 34
+        "losses": 35
       },
-      "closeRate": 0.4603,
-      "sits": 68,
+      "closeRate": 0.4531,
+      "sits": 69,
       "avgTicket": 17367,
       "biggest": 37319,
       "streakWeeks": 6,
@@ -95,10 +95,10 @@
       },
       "record": {
         "wins": 57,
-        "losses": 89
+        "losses": 90
       },
-      "closeRate": 0.3904,
-      "sits": 147,
+      "closeRate": 0.3878,
+      "sits": 148,
       "avgTicket": 17226,
       "biggest": 31585,
       "streakWeeks": 27,
@@ -136,10 +136,10 @@
       },
       "record": {
         "wins": 29,
-        "losses": 99
+        "losses": 100
       },
-      "closeRate": 0.2266,
-      "sits": 129,
+      "closeRate": 0.2248,
+      "sits": 130,
       "avgTicket": 15114,
       "biggest": 28861,
       "streakWeeks": 2,
@@ -1737,13 +1737,13 @@
     "weeklyGoal": 5
   },
   "fun": {
-    "homesProtected": 2606,
+    "homesProtected": 2608,
     "salesAllTime": 35625545,
     "billStackFeet": 34.8,
-    "sitsThisYear": 1633,
-    "leadsThisYear": 3306,
+    "sitsThisYear": 1636,
+    "leadsThisYear": 3310,
     "avgTicketYear": 19328,
-    "jobsInstalledThisYear": 487
+    "jobsInstalledThisYear": 489
   },
   "crew": [
     {
@@ -1763,7 +1763,7 @@
           "l": "Of the 2026 goal"
         },
         {
-          "v": 2606,
+          "v": 2608,
           "f": "N",
           "l": "Homes protected, all time"
         },
@@ -1794,12 +1794,12 @@
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 30.6,
+          "v": 30.1,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 82.2,
+          "v": 82.4,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1820,12 +1820,12 @@
       ],
       "stats": [
         {
-          "v": 3306,
+          "v": 3310,
           "f": "N",
           "l": "Leads in 2026"
         },
         {
-          "v": 2051,
+          "v": 2054,
           "f": "N",
           "l": "Appointments set in 2026"
         },
@@ -1851,7 +1851,7 @@
       ],
       "stats": [
         {
-          "v": 9607392,
+          "v": 9647505,
           "f": "M",
           "l": "Revenue installed in 2026"
         },
@@ -1861,7 +1861,7 @@
           "l": "Gross profit, last 30 days"
         },
         {
-          "v": 484441.96,
+          "v": 444328.83,
           "f": "M",
           "l": "Backlog lined up"
         }
@@ -1887,12 +1887,12 @@
           "l": "Sold in 2026"
         },
         {
-          "v": 9607392,
+          "v": 9647505,
           "f": "M",
           "l": "Revenue installed in 2026"
         },
         {
-          "v": 487,
+          "v": 489,
           "f": "N",
           "l": "Roofs installed in 2026"
         }
@@ -1913,7 +1913,7 @@
       ],
       "stats": [
         {
-          "v": 487,
+          "v": 489,
           "f": "N",
           "l": "Roofs installed in 2026"
         },
@@ -1944,7 +1944,7 @@
       ],
       "stats": [
         {
-          "v": 178,
+          "v": 180,
           "f": "N",
           "l": "Roofs installed, Q4 2026"
         },

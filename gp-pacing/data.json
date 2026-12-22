@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:04:22-05:00",
+  "updated": "2026-12-22T11:04:19-05:00",
   "quarter": "Q4 2026",
   "day": 83,
   "days": 92,
@@ -8,15 +8,15 @@
   "revenue_goal": 2905000,
   "gp_goal_pct": 0.37,
   "gp_goal": 1074850,
-  "gp_to_date": 1306879,
+  "gp_to_date": 1321757,
   "actual_gp": 1008204,
-  "estimate_gp": 298674,
-  "installed": 3523469,
-  "installed_jobs": 225,
+  "estimate_gp": 313553,
+  "installed": 3563582,
+  "installed_jobs": 227,
   "closed_jobs": 179,
   "closed_value": 2718215,
-  "open_jobs": 46,
-  "open_value": 805254,
+  "open_jobs": 48,
+  "open_value": 845368,
   "pace_target": 969702,
   "months": [
     {
@@ -41,21 +41,21 @@
     },
     {
       "month": "December",
-      "installed": 914830,
+      "installed": 954943,
       "closed_jobs": 13,
       "actual_gp": 78989,
-      "open_jobs": 41,
-      "open_value": 724997,
-      "estimate_gp": 268906,
+      "open_jobs": 43,
+      "open_value": 765110,
+      "estimate_gp": 283785,
       "source": "AccuLynx"
     }
   ],
   "scheduled": {
-    "value": 179909,
-    "jobs": 12
+    "value": 162796,
+    "jobs": 11
   },
-  "projected_gp": 1373608,
-  "projected_bonus": 27472,
+  "projected_gp": 1382139,
+  "projected_bonus": 27643,
   "tiers": [
     {
       "name": "94%",
@@ -101,11 +101,11 @@
       "pass": true
     },
     "close_rate": {
-      "value": 0.3118,
+      "value": 0.3097,
       "min": 0.3,
       "pass": true,
       "sold": 140,
-      "demos": 449,
+      "demos": 452,
       "sales_short": 0
     }
   },
