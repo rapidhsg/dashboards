@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T14:04:08-05:00",
+  "updated": "2026-12-22T17:04:05-05:00",
   "reportDate": "2026-12-22",
   "freshness": {
-    "acculynxRun": "2026-12-22T19:04:08.87Z",
+    "acculynxRun": "2026-12-22T22:04:05.0733333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,21 +11,21 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-22T21:51:56.755916+00:00"
+    "builtAt": "2026-12-22T22:08:01.338533+00:00"
   },
   "climb": {
     "year": 2026,
-    "sales": 9810978,
+    "sales": 9845463,
     "goal": 6850000,
     "revenue": 9655045,
     "daysLeft": 9,
     "yearShare": 0.9753,
     "quarter": "Q4 2026",
-    "qSales": 3169658,
+    "qSales": 3204143,
     "qSalesGoal": 3769500,
     "qRevenue": 3571122,
     "qRevenueGoal": 3430245,
-    "qSits": 555,
+    "qSits": 556,
     "qSitsGoal": 718,
     "qShare": 0.9022,
     "qDaysLeft": 9
@@ -79,32 +79,32 @@
       "photo": "photos/mike-dietrich.webp",
       "nickname": null,
       "week": {
-        "amount": 14587,
-        "count": 1
+        "amount": 30805,
+        "count": 2
       },
       "month": {
-        "amount": 190398,
-        "count": 12
+        "amount": 206615,
+        "count": 13
       },
       "quarter": {
-        "amount": 944792,
-        "count": 55
+        "amount": 961009,
+        "count": 56
       },
       "year": {
-        "amount": 3385658,
-        "count": 222
+        "amount": 3401875,
+        "count": 223
       },
       "record": {
-        "wins": 58,
-        "losses": 88
+        "wins": 59,
+        "losses": 86
       },
-      "closeRate": 0.3973,
-      "sits": 147,
-      "avgTicket": 17178,
+      "closeRate": 0.4069,
+      "sits": 146,
+      "avgTicket": 17161,
       "biggest": 31585,
       "streakWeeks": 28,
       "bestPastQuarter": 955653,
-      "quarterPace": 1047209,
+      "quarterPace": 1065184,
       "onPaceForBest": true,
       "titles": [
         "THE MACHINE",
@@ -137,10 +137,10 @@
       },
       "record": {
         "wins": 30,
-        "losses": 99
+        "losses": 100
       },
-      "closeRate": 0.2326,
-      "sits": 130,
+      "closeRate": 0.2308,
+      "sits": 131,
       "avgTicket": 15228,
       "biggest": 28861,
       "streakWeeks": 3,
@@ -156,32 +156,32 @@
       "photo": null,
       "nickname": null,
       "week": {
-        "amount": 0,
-        "count": 0
+        "amount": 18268,
+        "count": 1
       },
       "month": {
-        "amount": 29529,
-        "count": 3
+        "amount": 47797,
+        "count": 4
       },
       "quarter": {
-        "amount": 158698,
-        "count": 10
+        "amount": 176966,
+        "count": 11
       },
       "year": {
-        "amount": 158698,
-        "count": 10
+        "amount": 176966,
+        "count": 11
       },
       "record": {
-        "wins": 11,
+        "wins": 12,
         "losses": 55
       },
-      "closeRate": 0.1667,
-      "sits": 66,
-      "avgTicket": 15870,
+      "closeRate": 0.1791,
+      "sits": 67,
+      "avgTicket": 16088,
       "biggest": 29745,
-      "streakWeeks": 6,
+      "streakWeeks": 7,
       "bestPastQuarter": 0,
-      "quarterPace": 175901,
+      "quarterPace": 196149,
       "onPaceForBest": false
     },
     {
@@ -223,6 +223,22 @@
   ],
   "openSeats": 2,
   "justSold": [
+    {
+      "rep": "Leo S.",
+      "town": "Long Beach",
+      "amount": 18268,
+      "date": "2026-12-22",
+      "trade": "Roofing",
+      "upgrade": false
+    },
+    {
+      "rep": "Mike D.",
+      "town": "Babylon",
+      "amount": 16217,
+      "date": "2026-12-22",
+      "trade": "Roofing",
+      "upgrade": false
+    },
     {
       "rep": "Mike D.",
       "town": "Levittown",
@@ -302,22 +318,6 @@
       "date": "2026-12-18",
       "trade": "Roofing",
       "upgrade": false
-    },
-    {
-      "rep": "Francesco",
-      "town": "Syosset",
-      "amount": 3500,
-      "date": "2026-12-18",
-      "trade": "Roofing",
-      "upgrade": false
-    },
-    {
-      "rep": "Francesco",
-      "town": "Roosevelt",
-      "amount": 16797,
-      "date": "2026-12-16",
-      "trade": "Roofing",
-      "upgrade": false
     }
   ],
   "records": {
@@ -326,7 +326,7 @@
       "week": "2026-07-20",
       "isThisWeek": false
     },
-    "thisWeek": 88900,
+    "thisWeek": 123385,
     "bestMonth": {
       "amount": 1400232,
       "month": "October"
@@ -342,7 +342,7 @@
       "date": "2026-07-22"
     },
     "sameDayClosesThisMonth": 2,
-    "jobsSoldThisYear": 508
+    "jobsSoldThisYear": 510
   },
   "towns": {
     "points": [
@@ -648,6 +648,13 @@
         "q": 1
       },
       {
+        "zip": "11702",
+        "lat": 40.6957,
+        "lng": -73.3257,
+        "all": 20,
+        "q": 3
+      },
+      {
         "zip": "11961",
         "lat": 40.9018,
         "lng": -72.8881,
@@ -665,13 +672,6 @@
         "zip": "11789",
         "lat": 40.9567,
         "lng": -72.9742,
-        "all": 19,
-        "q": 2
-      },
-      {
-        "zip": "11702",
-        "lat": 40.6957,
-        "lng": -73.3257,
         "all": 19,
         "q": 2
       },
@@ -781,6 +781,13 @@
         "q": 1
       },
       {
+        "zip": "11561",
+        "lat": 40.5877,
+        "lng": -73.6595,
+        "all": 15,
+        "q": 6
+      },
+      {
         "zip": "11040",
         "lat": 40.7294,
         "lng": -73.6828,
@@ -800,13 +807,6 @@
         "lng": -73.7057,
         "all": 14,
         "q": 2
-      },
-      {
-        "zip": "11561",
-        "lat": 40.5877,
-        "lng": -73.6595,
-        "all": 14,
-        "q": 5
       },
       {
         "zip": "11788",
@@ -1736,11 +1736,11 @@
   },
   "fun": {
     "homesProtected": 2608,
-    "salesAllTime": 35714444,
-    "billStackFeet": 35.2,
-    "sitsThisYear": 1638,
-    "leadsThisYear": 3310,
-    "avgTicketYear": 19313,
+    "salesAllTime": 35748930,
+    "billStackFeet": 35.3,
+    "sitsThisYear": 1639,
+    "leadsThisYear": 3312,
+    "avgTicketYear": 19305,
     "jobsInstalledThisYear": 489
   },
   "crew": [
@@ -1756,7 +1756,7 @@
       ],
       "stats": [
         {
-          "v": 143.2,
+          "v": 143.7,
           "f": "%",
           "l": "Of the 2026 goal"
         },
@@ -1787,17 +1787,17 @@
       ],
       "stats": [
         {
-          "v": 2354048,
+          "v": 2388533,
           "f": "M",
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 32.7,
+          "v": 33.7,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 83.0,
+          "v": 83.5,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1818,7 +1818,7 @@
       ],
       "stats": [
         {
-          "v": 3310,
+          "v": 3312,
           "f": "N",
           "l": "Leads in 2026"
         },
@@ -1859,7 +1859,7 @@
           "l": "Gross profit, last 30 days"
         },
         {
-          "v": 525688.33,
+          "v": 560173.67,
           "f": "M",
           "l": "Backlog lined up"
         }
@@ -1880,7 +1880,7 @@
       ],
       "stats": [
         {
-          "v": 9810978,
+          "v": 9845463,
           "f": "M",
           "l": "Sold in 2026"
         },
@@ -2004,17 +2004,17 @@
       ],
       "stats": [
         {
-          "v": 3385658,
+          "v": 3401875,
           "f": "M",
           "l": "Sold in 2026"
         },
         {
-          "v": 222,
+          "v": 223,
           "f": "N",
           "l": "Homeowners signed in 2026"
         },
         {
-          "v": 944792,
+          "v": 961009,
           "f": "M",
           "l": "Sold, Q4 2026"
         }
@@ -2066,17 +2066,17 @@
       ],
       "stats": [
         {
-          "v": 158698,
+          "v": 176966,
           "f": "M",
           "l": "Sold in 2026"
         },
         {
-          "v": 10,
+          "v": 11,
           "f": "N",
           "l": "Homeowners signed in 2026"
         },
         {
-          "v": 15870,
+          "v": 16088,
           "f": "M",
           "l": "Average ticket, Q4 2026"
         }
