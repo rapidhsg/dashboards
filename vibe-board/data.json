@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-23T06:20:28.817144+00:00"
+    "builtAt": "2026-12-23T06:22:40.752925+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1612,6 +1612,12 @@
   "reviews": {
     "quotes": [
       {
+        "text": "Phenomenal end to end service. Professional team that was responsive, reliable and delivered a perfect roof repair with great advice and guidance throughout. Highly recommend!",
+        "name": "Ron H.",
+        "location": "Bohemia",
+        "date": "2026-12-22"
+      },
+      {
         "text": "Rapid Roofing Completed a wonderful job on our roof. They were efficient and careful removing the old roof and replacing with a new roof. We would highly recommend the company.",
         "name": "Lisa K.",
         "location": "Port Jefferson Station",
@@ -1688,19 +1694,13 @@
         "name": "Roy T.",
         "location": "Oceanside",
         "date": "2026-10-24"
-      },
-      {
-        "text": "Rapid roof were on time, reliable and the clean up was great. They answered all my questions and concerns. I would recommend them to my friends and family.",
-        "name": "Rosemary F.",
-        "location": "Port Jefferson Station",
-        "date": "2026-10-24"
       }
     ],
-    "fiveStarWeek": 0,
-    "fiveStarMonth": 11,
-    "fiveStarYear": 194,
-    "fiveStarAllTime": 877,
-    "allTime": 902,
+    "fiveStarWeek": 1,
+    "fiveStarMonth": 12,
+    "fiveStarYear": 195,
+    "fiveStarAllTime": 878,
+    "allTime": 903,
     "avg": 4.94,
     "daysSinceBad": 137,
     "byLocationYear": {
@@ -1708,7 +1708,7 @@
       "Oceanside": 34,
       "Wantagh": 31,
       "Syosset": 22,
-      "Bohemia": 20
+      "Bohemia": 21
     },
     "shoutouts": [
       {
@@ -1766,7 +1766,7 @@
           "l": "Homes protected, all time"
         },
         {
-          "v": 877,
+          "v": 878,
           "f": "N",
           "l": "5-star Google reviews"
         }
@@ -1828,7 +1828,7 @@
           "l": "Appointments set in 2026"
         },
         {
-          "v": 194,
+          "v": 195,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
@@ -1952,7 +1952,7 @@
           "l": "On the schedule this week"
         },
         {
-          "v": 194,
+          "v": 195,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
