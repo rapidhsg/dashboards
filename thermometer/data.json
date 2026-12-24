@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-23"
   },
   "freshness": {
-    "acculynxRun": "2026-12-23T23:04:07.5266667Z",
+    "acculynxRun": "2026-12-24T00:04:15Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-23T23:51:52.864165+00:00"
+    "builtAt": "2026-12-24T00:07:22.308841+00:00"
   },
   "metrics": [
     {
@@ -34,7 +34,7 @@
       "tier": "headline",
       "isCoverage": true,
       "greenThreshold": 98,
-      "actual": 329382,
+      "actual": 299382,
       "goal": 263865
     },
     {
