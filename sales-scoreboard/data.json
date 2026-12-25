@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-25"
   },
   "freshness": {
-    "acculynxRun": "2026-12-25T19:04:03.2566667Z",
+    "acculynxRun": "2026-12-25T22:04:01.4833333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-25T21:52:12.904561+00:00"
+    "builtAt": "2026-12-25T22:07:31.907565+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 483,
+    "demos": 484,
     "sold": 161,
     "soldDollars": 2699156,
     "closeRate": 33.3,
-    "revPerSit": 5588
+    "revPerSit": 5577
   },
   "reps": [
     {
@@ -64,11 +64,11 @@
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 69,
+      "demos": 70,
       "sold": 12,
       "soldDollars": 195192,
-      "closeRate": 17.4,
-      "revPerSit": 2829
+      "closeRate": 17.1,
+      "revPerSit": 2788
     },
     {
       "name": "Dan Leverich",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-25T19:04:03.2566667Z"
+    "acculynxRun": "2026-12-25T22:04:01.4833333Z"
   }
 }
