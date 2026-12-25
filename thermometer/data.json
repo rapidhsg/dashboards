@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-24"
   },
   "freshness": {
-    "acculynxRun": "2026-12-25T01:04:02.5Z",
+    "acculynxRun": "2026-12-25T02:04:02.25Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-25T01:51:44.513682+00:00"
+    "builtAt": "2026-12-25T02:07:30.239776+00:00"
   },
   "metrics": [
     {
@@ -63,7 +63,7 @@
       "tier": "funnel",
       "verb": "GET",
       "greenThreshold": 98,
-      "actual": 1037,
+      "actual": 1038,
       "goal": 1596
     },
     {
