@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-26"
   },
   "freshness": {
-    "acculynxRun": "2026-12-26T16:04:09.2966667Z",
+    "acculynxRun": "2026-12-26T19:04:00.5066667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-26T18:55:24.145955+00:00"
+    "builtAt": "2026-12-26T19:07:24.980350+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 487,
+    "demos": 490,
     "sold": 161,
     "soldDollars": 2699156,
-    "closeRate": 33.1,
-    "revPerSit": 5542
+    "closeRate": 32.9,
+    "revPerSit": 5508
   },
   "reps": [
     {
@@ -44,21 +44,21 @@
       "name": "Michael Dietrich",
       "short": "MIKE DIETRICH",
       "role": "OUTSIDE SALES",
-      "demos": 157,
+      "demos": 158,
       "sold": 64,
       "soldDollars": 1079750,
-      "closeRate": 40.8,
-      "revPerSit": 6877
+      "closeRate": 40.5,
+      "revPerSit": 6834
     },
     {
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 138,
+      "demos": 139,
       "sold": 36,
       "soldDollars": 555569,
-      "closeRate": 26.1,
-      "revPerSit": 4026
+      "closeRate": 25.9,
+      "revPerSit": 3997
     },
     {
       "name": "Leo Santana",
@@ -74,11 +74,11 @@
       "name": "Dan Leverich",
       "short": "DANIEL LEVERICH",
       "role": "OUTSIDE SALES",
-      "demos": 51,
+      "demos": 52,
       "sold": 17,
       "soldDollars": 303090,
-      "closeRate": 33.3,
-      "revPerSit": 5943
+      "closeRate": 32.7,
+      "revPerSit": 5829
     }
   ],
   "setters": [
@@ -93,15 +93,15 @@
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
-      "apptsSet": 272,
+      "apptsSet": 277,
       "sold": 54,
       "soldDollars": 867695,
-      "conversion": 19.9
+      "conversion": 19.5
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-26T16:04:09.2966667Z"
+    "acculynxRun": "2026-12-26T19:04:00.5066667Z"
   }
 }
