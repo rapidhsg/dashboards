@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-26T18:51:48.195058+00:00"
+    "builtAt": "2026-12-26T18:55:26.375638+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1614,6 +1614,12 @@
   "reviews": {
     "quotes": [
       {
+        "text": "Fair price! Excellent work! Tremendous customer service!",
+        "name": "Natalie W.",
+        "location": "Bohemia",
+        "date": "2026-12-26"
+      },
+      {
         "text": "It was a pleasure dealing with Michael. He explained, clearly, the plans and time frame for the job. The crew was here on time. The work was done efficiently.",
         "name": "Elliot T.",
         "location": "Oceanside",
@@ -1690,19 +1696,13 @@
         "name": "Donna M.",
         "location": "Port Jefferson Station",
         "date": "2026-11-06"
-      },
-      {
-        "text": "Roof came out great! Clean up was great and the crew communicated well throughout the day.",
-        "name": "Diana T.",
-        "location": "Oceanside",
-        "date": "2026-11-05"
       }
     ],
-    "fiveStarWeek": 4,
-    "fiveStarMonth": 15,
-    "fiveStarYear": 198,
-    "fiveStarAllTime": 881,
-    "allTime": 906,
+    "fiveStarWeek": 5,
+    "fiveStarMonth": 16,
+    "fiveStarYear": 199,
+    "fiveStarAllTime": 882,
+    "allTime": 907,
     "avg": 4.94,
     "daysSinceBad": 141,
     "byLocationYear": {
@@ -1710,7 +1710,7 @@
       "Oceanside": 35,
       "Wantagh": 31,
       "Syosset": 22,
-      "Bohemia": 21
+      "Bohemia": 22
     },
     "shoutouts": [
       {
@@ -1768,7 +1768,7 @@
           "l": "Homes protected, all time"
         },
         {
-          "v": 881,
+          "v": 882,
           "f": "N",
           "l": "5-star Google reviews"
         }
@@ -1830,7 +1830,7 @@
           "l": "Appointments set in 2026"
         },
         {
-          "v": 198,
+          "v": 199,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
@@ -1954,7 +1954,7 @@
           "l": "On the schedule this week"
         },
         {
-          "v": 198,
+          "v": 199,
           "f": "N",
           "l": "5-star reviews in 2026"
         }
