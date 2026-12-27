@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-27T05:04:38-05:00",
+  "updated": "2026-12-27T08:04:14-05:00",
   "periods": {
     "week": "Dec 21 \u2013 Dec 27",
     "month": "December",
@@ -83,28 +83,28 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2348,
+      "close_rate": 0.2424,
       "close_counts": {
-        "approved": 31,
+        "approved": 32,
         "demos": 132
       },
       "sits": 133,
       "sales": {
         "week": {
-          "amount": 48613,
-          "count": 2
+          "amount": 69613,
+          "count": 3
         },
         "month": {
-          "amount": 147532,
-          "count": 9
+          "amount": 168532,
+          "count": 10
         },
         "quarter": {
-          "amount": 471792,
-          "count": 30
+          "amount": 492792,
+          "count": 31
         },
         "year": {
-          "amount": 1484599,
-          "count": 85
+          "amount": 1505599,
+          "count": 86
         }
       },
       "gp": {
@@ -112,8 +112,8 @@
         "pct": 0.3337
       },
       "avg_ticket": {
-        "quarter": 15726,
-        "year": 17466
+        "quarter": 15897,
+        "year": 17507
       }
     },
     {
@@ -188,28 +188,28 @@
     }
   ],
   "team": {
-    "close_rate": 0.3207,
+    "close_rate": 0.3228,
     "close_counts": {
-      "approved": 152,
+      "approved": 153,
       "demos": 474
     },
     "sits": 481,
     "sales": {
       "week": {
-        "amount": 218794,
-        "count": 12
+        "amount": 239794,
+        "count": 13
       },
       "month": {
-        "amount": 710434,
-        "count": 45
+        "amount": 731434,
+        "count": 46
       },
       "quarter": {
-        "amount": 2483943,
-        "count": 147
+        "amount": 2504943,
+        "count": 148
       },
       "year": {
-        "amount": 7938675,
-        "count": 444
+        "amount": 7959675,
+        "count": 445
       }
     },
     "gp": {
@@ -217,8 +217,8 @@
       "pct": 0.3593
     },
     "avg_ticket": {
-      "quarter": 16898,
-      "year": 17880
+      "quarter": 16925,
+      "year": 17887
     }
   }
 }
