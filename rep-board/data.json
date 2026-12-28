@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-28T08:04:29-05:00",
+  "updated": "2026-12-28T11:04:22-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -73,7 +73,7 @@
         }
       },
       "gp": {
-        "amount": 743644,
+        "amount": 743587,
         "pct": 0.3522
       },
       "avg_ticket": {
@@ -213,7 +213,7 @@
       }
     },
     "gp": {
-      "amount": 2508823,
+      "amount": 2508767,
       "pct": 0.3593
     },
     "avg_ticket": {
