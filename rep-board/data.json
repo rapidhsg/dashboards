@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-28T11:04:22-05:00",
+  "updated": "2026-12-28T14:04:04-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4118,
+      "close_rate": 0.4091,
       "close_counts": {
         "approved": 63,
-        "demos": 153
+        "demos": 154
       },
-      "sits": 154,
+      "sits": 155,
       "sales": {
         "week": {
           "amount": 0,
@@ -48,12 +48,12 @@
     },
     {
       "name": "Francesco Ambrosio",
-      "close_rate": 0.4545,
+      "close_rate": 0.4478,
       "close_counts": {
         "approved": 30,
-        "demos": 66
+        "demos": 67
       },
-      "sits": 71,
+      "sits": 72,
       "sales": {
         "week": {
           "amount": 0,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1622,
+      "close_rate": 0.16,
       "close_counts": {
         "approved": 12,
-        "demos": 74
+        "demos": 75
       },
-      "sits": 74,
+      "sits": 75,
       "sales": {
         "week": {
           "amount": 0,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3222,
+    "close_rate": 0.3202,
     "close_counts": {
       "approved": 154,
-      "demos": 478
+      "demos": 481
     },
-    "sits": 485,
+    "sits": 488,
     "sales": {
       "week": {
         "amount": 0,

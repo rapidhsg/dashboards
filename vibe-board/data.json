@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T11:04:22-05:00",
+  "updated": "2026-12-28T14:04:04-05:00",
   "reportDate": "2026-12-28",
   "freshness": {
-    "acculynxRun": "2026-12-28T16:04:22.43Z",
+    "acculynxRun": "2026-12-28T19:04:04.7033333Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-28T18:51:45.429898+00:00"
+    "builtAt": "2026-12-28T19:07:44.806253+00:00"
   },
   "climb": {
     "year": 2026,
@@ -25,7 +25,7 @@
     "qSalesGoal": 3769500,
     "qRevenue": 3810443,
     "qRevenueGoal": 3430245,
-    "qSits": 579,
+    "qSits": 582,
     "qSitsGoal": 718,
     "qShare": 0.9674,
     "qDaysLeft": 3
@@ -56,10 +56,10 @@
       },
       "record": {
         "wins": 30,
-        "losses": 36
+        "losses": 37
       },
-      "closeRate": 0.4545,
-      "sits": 71,
+      "closeRate": 0.4478,
+      "sits": 72,
       "avgTicket": 17629,
       "biggest": 37319,
       "streakWeeks": 7,
@@ -95,10 +95,10 @@
       },
       "record": {
         "wins": 63,
-        "losses": 90
+        "losses": 91
       },
-      "closeRate": 0.4118,
-      "sits": 154,
+      "closeRate": 0.4091,
+      "sits": 155,
       "avgTicket": 16779,
       "biggest": 31585,
       "streakWeeks": 28,
@@ -172,10 +172,10 @@
       },
       "record": {
         "wins": 12,
-        "losses": 62
+        "losses": 63
       },
-      "closeRate": 0.1622,
-      "sits": 74,
+      "closeRate": 0.16,
+      "sits": 75,
       "avgTicket": 16088,
       "biggest": 29745,
       "streakWeeks": 7,
@@ -1740,8 +1740,8 @@
     "homesProtected": 2617,
     "salesAllTime": 35874445,
     "billStackFeet": 35.7,
-    "sitsThisYear": 1662,
-    "leadsThisYear": 3433,
+    "sitsThisYear": 1665,
+    "leadsThisYear": 3441,
     "avgTicketYear": 19286,
     "jobsInstalledThisYear": 498
   },
@@ -1794,12 +1794,12 @@
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 32.1,
+          "v": 31.5,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 73.8,
+          "v": 72.6,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1820,12 +1820,12 @@
       ],
       "stats": [
         {
-          "v": 3433,
+          "v": 3441,
           "f": "N",
           "l": "Leads in 2026"
         },
         {
-          "v": 2106,
+          "v": 2114,
           "f": "N",
           "l": "Appointments set in 2026"
         },
