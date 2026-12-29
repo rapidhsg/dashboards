@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-29"
   },
   "freshness": {
-    "acculynxRun": "2026-12-29T13:04:16.27Z",
+    "acculynxRun": "2026-12-29T16:04:34.3666667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-29T15:52:00.490928+00:00"
+    "builtAt": "2026-12-29T16:07:59.374547+00:00"
   },
   "metrics": [
     {
@@ -63,7 +63,7 @@
       "tier": "funnel",
       "verb": "GET",
       "greenThreshold": 98,
-      "actual": 1162,
+      "actual": 1164,
       "goal": 1596
     },
     {
@@ -73,7 +73,7 @@
       "tier": "funnel",
       "verb": "BOOK",
       "greenThreshold": 98,
-      "actual": 583,
+      "actual": 585,
       "goal": 718
     },
     {

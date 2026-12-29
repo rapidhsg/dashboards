@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T08:04:16-05:00",
+  "updated": "2026-12-29T11:04:34-05:00",
   "reportDate": "2026-12-29",
   "freshness": {
-    "acculynxRun": "2026-12-29T13:04:16.27Z",
+    "acculynxRun": "2026-12-29T16:04:34.3666667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-29T15:52:03.482763+00:00"
+    "builtAt": "2026-12-29T16:08:02.467520+00:00"
   },
   "climb": {
     "year": 2026,
@@ -25,7 +25,7 @@
     "qSalesGoal": 3769500,
     "qRevenue": 3813043,
     "qRevenueGoal": 3430245,
-    "qSits": 583,
+    "qSits": 585,
     "qSitsGoal": 718,
     "qShare": 0.9783,
     "qDaysLeft": 2
@@ -136,10 +136,10 @@
       },
       "record": {
         "wins": 32,
-        "losses": 100
+        "losses": 102
       },
-      "closeRate": 0.2424,
-      "sits": 133,
+      "closeRate": 0.2388,
+      "sits": 135,
       "avgTicket": 15897,
       "biggest": 30176,
       "streakWeeks": 3,
@@ -1740,8 +1740,8 @@
     "homesProtected": 2617,
     "salesAllTime": 35929941,
     "billStackFeet": 35.9,
-    "sitsThisYear": 1666,
-    "leadsThisYear": 3472,
+    "sitsThisYear": 1668,
+    "leadsThisYear": 3474,
     "avgTicketYear": 19245,
     "jobsInstalledThisYear": 498
   },
@@ -1794,12 +1794,12 @@
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 32.9,
+          "v": 32.5,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 70.1,
+          "v": 70.3,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1820,12 +1820,12 @@
       ],
       "stats": [
         {
-          "v": 3472,
+          "v": 3474,
           "f": "N",
           "l": "Leads in 2026"
         },
         {
-          "v": 2127,
+          "v": 2129,
           "f": "N",
           "l": "Appointments set in 2026"
         },
