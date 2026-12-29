@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:04:15-05:00",
+  "updated": "2026-12-28T20:04:04-05:00",
   "quarter": "Q4 2026",
   "day": 89,
   "days": 92,
@@ -51,11 +51,11 @@
     }
   ],
   "scheduled": {
-    "value": 174476,
-    "jobs": 10
+    "value": 187437,
+    "jobs": 11
   },
-  "projected_gp": 1507545,
-  "projected_bonus": 30151,
+  "projected_gp": 1512445,
+  "projected_bonus": 30249,
   "tiers": [
     {
       "name": "94%",
@@ -101,10 +101,10 @@
       "pass": true
     },
     "close_rate": {
-      "value": 0.3257,
+      "value": 0.3278,
       "min": 0.3,
       "pass": true,
-      "sold": 157,
+      "sold": 158,
       "demos": 482,
       "sales_short": 0
     }

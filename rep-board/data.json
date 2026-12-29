@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-28T19:04:15-05:00",
+  "updated": "2026-12-28T20:04:04-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -153,28 +153,28 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.16,
+      "close_rate": 0.1733,
       "close_counts": {
-        "approved": 12,
+        "approved": 13,
         "demos": 75
       },
       "sits": 75,
       "sales": {
         "week": {
           "amount": 0,
-          "count": 0
+          "count": 1
         },
         "month": {
           "amount": 47797,
-          "count": 4
+          "count": 5
         },
         "quarter": {
           "amount": 176966,
-          "count": 11
+          "count": 12
         },
         "year": {
           "amount": 176966,
-          "count": 11
+          "count": 12
         }
       },
       "gp": {
@@ -182,34 +182,34 @@
         "pct": 0.5117
       },
       "avg_ticket": {
-        "quarter": 16088,
-        "year": 16088
+        "quarter": 14747,
+        "year": 14747
       }
     }
   ],
   "team": {
-    "close_rate": 0.3257,
+    "close_rate": 0.3278,
     "close_counts": {
-      "approved": 157,
+      "approved": 158,
       "demos": 482
     },
     "sits": 489,
     "sales": {
       "week": {
         "amount": 52896,
-        "count": 3
+        "count": 4
       },
       "month": {
         "amount": 790436,
-        "count": 50
+        "count": 51
       },
       "quarter": {
         "amount": 2563945,
-        "count": 152
+        "count": 153
       },
       "year": {
         "amount": 8018678,
-        "count": 449
+        "count": 450
       }
     },
     "gp": {
@@ -217,8 +217,8 @@
       "pct": 0.3593
     },
     "avg_ticket": {
-      "quarter": 16868,
-      "year": 17859
+      "quarter": 16758,
+      "year": 17819
     }
   }
 }

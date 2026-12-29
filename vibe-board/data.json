@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T19:04:15-05:00",
+  "updated": "2026-12-28T20:04:04-05:00",
   "reportDate": "2026-12-28",
   "freshness": {
-    "acculynxRun": "2026-12-29T00:04:15.6533333Z",
+    "acculynxRun": "2026-12-29T01:04:04.2066667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-29T01:05:25.486147+00:00"
+    "builtAt": "2026-12-29T01:20:59.775187+00:00"
   },
   "climb": {
     "year": 2026,
@@ -156,29 +156,29 @@
       "nickname": null,
       "week": {
         "amount": 0,
-        "count": 0
+        "count": 1
       },
       "month": {
         "amount": 47797,
-        "count": 4
+        "count": 5
       },
       "quarter": {
         "amount": 176966,
-        "count": 11
+        "count": 12
       },
       "year": {
         "amount": 176966,
-        "count": 11
+        "count": 12
       },
       "record": {
-        "wins": 12,
-        "losses": 63
+        "wins": 13,
+        "losses": 62
       },
-      "closeRate": 0.16,
+      "closeRate": 0.1733,
       "sits": 75,
-      "avgTicket": 16088,
+      "avgTicket": 14747,
       "biggest": 29745,
-      "streakWeeks": 7,
+      "streakWeeks": 8,
       "bestPastQuarter": 0,
       "quarterPace": 182930,
       "onPaceForBest": false
@@ -225,6 +225,14 @@
   ],
   "openSeats": 2,
   "justSold": [
+    {
+      "rep": "Leo S.",
+      "town": "Ronkonkoma",
+      "amount": 0,
+      "date": "2026-12-28",
+      "trade": "Roofing",
+      "upgrade": false
+    },
     {
       "rep": "Francesco",
       "town": "Babylon",
@@ -312,14 +320,6 @@
       "date": "2026-12-22",
       "trade": "Roofing",
       "upgrade": false
-    },
-    {
-      "rep": "Leo S.",
-      "town": "Long Beach",
-      "amount": 18268,
-      "date": "2026-12-22",
-      "trade": "Roofing",
-      "upgrade": false
     }
   ],
   "records": {
@@ -344,7 +344,7 @@
       "date": "2026-12-22"
     },
     "sameDayClosesThisMonth": 1,
-    "jobsSoldThisYear": 520
+    "jobsSoldThisYear": 521
   },
   "towns": {
     "points": [
@@ -366,8 +366,8 @@
         "zip": "11779",
         "lat": 40.8083,
         "lng": -73.1305,
-        "all": 67,
-        "q": 6
+        "all": 68,
+        "q": 7
       },
       {
         "zip": "11746",
@@ -1741,8 +1741,8 @@
     "salesAllTime": 35929941,
     "billStackFeet": 35.9,
     "sitsThisYear": 1666,
-    "leadsThisYear": 3462,
-    "avgTicketYear": 19282,
+    "leadsThisYear": 3463,
+    "avgTicketYear": 19245,
     "jobsInstalledThisYear": 498
   },
   "crew": [
@@ -1794,7 +1794,7 @@
           "l": "Sales team, Q4 2026"
         },
         {
-          "v": 32.9,
+          "v": 33.5,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
@@ -1820,7 +1820,7 @@
       ],
       "stats": [
         {
-          "v": 3462,
+          "v": 3463,
           "f": "N",
           "l": "Leads in 2026"
         },
@@ -1918,7 +1918,7 @@
           "l": "Roofs installed in 2026"
         },
         {
-          "v": 168876.05,
+          "v": 181836.67,
           "f": "M",
           "l": "On the schedule this week"
         },
@@ -1949,7 +1949,7 @@
           "l": "Roofs installed, Q4 2026"
         },
         {
-          "v": 168876.05,
+          "v": 181836.67,
           "f": "M",
           "l": "On the schedule this week"
         },
@@ -2073,12 +2073,12 @@
           "l": "Sold in 2026"
         },
         {
-          "v": 11,
+          "v": 12,
           "f": "N",
           "l": "Homeowners signed in 2026"
         },
         {
-          "v": 16088,
+          "v": 14747,
           "f": "M",
           "l": "Average ticket, Q4 2026"
         }
