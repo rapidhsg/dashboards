@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-29"
   },
   "freshness": {
-    "acculynxRun": "2026-12-29T22:04:04.76Z",
+    "acculynxRun": "2026-12-29T23:04:09.5166667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-29T22:51:53.486717+00:00"
+    "builtAt": "2026-12-29T23:07:23.231622+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 502,
+    "demos": 503,
     "sold": 169,
-    "soldDollars": 2772180,
-    "closeRate": 33.7,
-    "revPerSit": 5522
+    "soldDollars": 2823181,
+    "closeRate": 33.6,
+    "revPerSit": 5613
   },
   "reps": [
     {
@@ -66,42 +66,42 @@
       "role": "OUTSIDE SALES",
       "demos": 77,
       "sold": 15,
-      "soldDollars": 237398,
+      "soldDollars": 262631,
       "closeRate": 19.5,
-      "revPerSit": 3083
+      "revPerSit": 3411
     },
     {
       "name": "Dan Leverich",
       "short": "DANIEL LEVERICH",
       "role": "OUTSIDE SALES",
-      "demos": 55,
+      "demos": 56,
       "sold": 19,
-      "soldDollars": 318901,
-      "closeRate": 34.5,
-      "revPerSit": 5798
+      "soldDollars": 344669,
+      "closeRate": 33.9,
+      "revPerSit": 6155
     }
   ],
   "setters": [
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 402,
+      "apptsSet": 404,
       "sold": 93,
-      "soldDollars": 1584633,
-      "conversion": 23.1
+      "soldDollars": 1585133,
+      "conversion": 23.0
     },
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
       "apptsSet": 278,
       "sold": 55,
-      "soldDollars": 817093,
+      "soldDollars": 867596,
       "conversion": 19.8
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-29T22:04:04.76Z"
+    "acculynxRun": "2026-12-29T23:04:09.5166667Z"
   }
 }
