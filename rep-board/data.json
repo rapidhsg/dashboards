@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-30T11:04:21-05:00",
+  "updated": "2026-12-30T14:04:08-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -48,12 +48,12 @@
     },
     {
       "name": "Francesco Ambrosio",
-      "close_rate": 0.4714,
+      "close_rate": 0.4648,
       "close_counts": {
         "approved": 33,
-        "demos": 70
+        "demos": 71
       },
-      "sits": 75,
+      "sits": 76,
       "sales": {
         "week": {
           "amount": 35454,
@@ -88,7 +88,7 @@
         "approved": 33,
         "demos": 137
       },
-      "sits": 138,
+      "sits": 139,
       "sales": {
         "week": {
           "amount": 7659,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1923,
+      "close_rate": 0.1899,
       "close_counts": {
         "approved": 15,
-        "demos": 78
+        "demos": 79
       },
-      "sits": 78,
+      "sits": 79,
       "sales": {
         "week": {
           "amount": 67439,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3307,
+    "close_rate": 0.3293,
     "close_counts": {
       "approved": 165,
-      "demos": 499
+      "demos": 501
     },
-    "sits": 506,
+    "sits": 509,
     "sales": {
       "week": {
         "amount": 179097,
