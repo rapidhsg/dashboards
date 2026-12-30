@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-30"
   },
   "freshness": {
-    "acculynxRun": "2026-12-30T22:04:05.6766667Z",
+    "acculynxRun": "2026-12-30T23:04:13.69Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-30T22:51:38.577369+00:00"
+    "builtAt": "2026-12-30T23:07:26.454072+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 507,
+    "demos": 508,
     "sold": 169,
-    "soldDollars": 2765918,
+    "soldDollars": 2816551,
     "closeRate": 33.3,
-    "revPerSit": 5455
+    "revPerSit": 5544
   },
   "reps": [
     {
@@ -46,9 +46,9 @@
       "role": "OUTSIDE SALES",
       "demos": 159,
       "sold": 66,
-      "soldDollars": 1091475,
+      "soldDollars": 1127475,
       "closeRate": 41.5,
-      "revPerSit": 6865
+      "revPerSit": 7091
     },
     {
       "name": "Joseph Young",
@@ -56,19 +56,19 @@
       "role": "OUTSIDE SALES",
       "demos": 139,
       "sold": 34,
-      "soldDollars": 502826,
+      "soldDollars": 506626,
       "closeRate": 24.5,
-      "revPerSit": 3617
+      "revPerSit": 3645
     },
     {
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 80,
+      "demos": 81,
       "sold": 16,
-      "soldDollars": 262631,
-      "closeRate": 20.0,
-      "revPerSit": 3283
+      "soldDollars": 268164,
+      "closeRate": 19.8,
+      "revPerSit": 3311
     },
     {
       "name": "Dan Leverich",
@@ -76,32 +76,32 @@
       "role": "OUTSIDE SALES",
       "demos": 57,
       "sold": 20,
-      "soldDollars": 344669,
+      "soldDollars": 349969,
       "closeRate": 35.1,
-      "revPerSit": 6047
+      "revPerSit": 6140
     }
   ],
   "setters": [
     {
       "name": "MARCO",
       "role": "APPT SETTER",
-      "apptsSet": 408,
+      "apptsSet": 410,
       "sold": 91,
-      "soldDollars": 1528290,
-      "conversion": 22.3
+      "soldDollars": 1569590,
+      "conversion": 22.2
     },
     {
       "name": "JOSHUA",
       "role": "APPT SETTER",
       "apptsSet": 280,
       "sold": 55,
-      "soldDollars": 864573,
+      "soldDollars": 870106,
       "conversion": 19.6
     }
   ],
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-30T22:04:05.6766667Z"
+    "acculynxRun": "2026-12-30T23:04:13.69Z"
   }
 }
