@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-30T05:04:38-05:00",
+  "updated": "2026-12-30T08:04:17-05:00",
   "reportDate": "2026-12-30",
   "freshness": {
-    "acculynxRun": "2026-12-30T10:04:38.5233333Z",
+    "acculynxRun": "2026-12-30T13:04:17.03Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-30T12:55:29.138653+00:00"
+    "builtAt": "2026-12-30T13:07:30.825628+00:00"
   },
   "climb": {
     "year": 2026,
@@ -1741,7 +1741,7 @@
     "salesAllTime": 36056142,
     "billStackFeet": 36.4,
     "sitsThisYear": 1680,
-    "leadsThisYear": 3515,
+    "leadsThisYear": 3516,
     "avgTicketYear": 19229,
     "jobsInstalledThisYear": 499
   },
@@ -1820,7 +1820,7 @@
       ],
       "stats": [
         {
-          "v": 3515,
+          "v": 3516,
           "f": "N",
           "l": "Leads in 2026"
         },
@@ -1918,7 +1918,7 @@
           "l": "Roofs installed in 2026"
         },
         {
-          "v": 244201.75,
+          "v": 225764.61,
           "f": "M",
           "l": "On the schedule this week"
         },
@@ -1949,7 +1949,7 @@
           "l": "Roofs installed, Q4 2026"
         },
         {
-          "v": 244201.75,
+          "v": 225764.61,
           "f": "M",
           "l": "On the schedule this week"
         },
