@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-30"
   },
   "freshness": {
-    "acculynxRun": "2026-12-30T23:04:13.69Z",
+    "acculynxRun": "2026-12-31T00:04:16.7866667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-30T23:51:43.703697+00:00"
+    "builtAt": "2026-12-31T00:08:04.629817+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -25,9 +25,9 @@
   "team": {
     "demos": 508,
     "sold": 169,
-    "soldDollars": 2816551,
+    "soldDollars": 2817451,
     "closeRate": 33.3,
-    "revPerSit": 5544
+    "revPerSit": 5546
   },
   "reps": [
     {
@@ -36,9 +36,9 @@
       "role": "OUTSIDE SALES LEAD",
       "demos": 72,
       "sold": 33,
-      "soldDollars": 564317,
+      "soldDollars": 565217,
       "closeRate": 45.8,
-      "revPerSit": 7838
+      "revPerSit": 7850
     },
     {
       "name": "Michael Dietrich",
@@ -87,7 +87,7 @@
       "role": "APPT SETTER",
       "apptsSet": 410,
       "sold": 91,
-      "soldDollars": 1569590,
+      "soldDollars": 1570490,
       "conversion": 22.2
     },
     {
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-30T23:04:13.69Z"
+    "acculynxRun": "2026-12-31T00:04:16.7866667Z"
   }
 }

@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-30T18:04:13-05:00",
+  "updated": "2026-12-30T19:04:16-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -60,15 +60,15 @@
           "count": 3
         },
         "month": {
-          "amount": 180683,
+          "amount": 181583,
           "count": 12
         },
         "quarter": {
-          "amount": 564317,
+          "amount": 565217,
           "count": 33
         },
         "year": {
-          "amount": 2565377,
+          "amount": 2566277,
           "count": 108
         }
       },
@@ -77,8 +77,8 @@
         "pct": 0.3522
       },
       "avg_ticket": {
-        "quarter": 17101,
-        "year": 23753
+        "quarter": 17128,
+        "year": 23762
       }
     },
     {
@@ -200,15 +200,15 @@
         "count": 15
       },
       "month": {
-        "amount": 967270,
+        "amount": 968170,
         "count": 62
       },
       "quarter": {
-        "amount": 2740779,
+        "amount": 2741679,
         "count": 164
       },
       "year": {
-        "amount": 8195512,
+        "amount": 8196412,
         "count": 461
       }
     },
@@ -217,8 +217,8 @@
       "pct": 0.3599
     },
     "avg_ticket": {
-      "quarter": 16712,
-      "year": 17778
+      "quarter": 16718,
+      "year": 17780
     }
   }
 }
