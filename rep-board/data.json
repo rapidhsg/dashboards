@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-31T17:04:03-05:00",
+  "updated": "2026-12-31T18:04:14-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -21,19 +21,19 @@
       "sits": 163,
       "sales": {
         "week": {
-          "amount": 81104,
+          "amount": 143104,
           "count": 5
         },
         "month": {
-          "amount": 333448,
+          "amount": 395448,
           "count": 22
         },
         "quarter": {
-          "amount": 1087842,
+          "amount": 1149842,
           "count": 65
         },
         "year": {
-          "amount": 3528708,
+          "amount": 3590708,
           "count": 232
         }
       },
@@ -42,8 +42,8 @@
         "pct": 0.3627
       },
       "avg_ticket": {
-        "quarter": 16736,
-        "year": 15210
+        "quarter": 17690,
+        "year": 15477
       }
     },
     {
@@ -91,19 +91,19 @@
       "sits": 145,
       "sales": {
         "week": {
-          "amount": 31819,
+          "amount": 67573,
           "count": 4
         },
         "month": {
-          "amount": 200351,
+          "amount": 236106,
           "count": 14
         },
         "quarter": {
-          "amount": 524611,
+          "amount": 560366,
           "count": 35
         },
         "year": {
-          "amount": 1537418,
+          "amount": 1573173,
           "count": 90
         }
       },
@@ -112,8 +112,8 @@
         "pct": 0.3339
       },
       "avg_ticket": {
-        "quarter": 14989,
-        "year": 17082
+        "quarter": 16010,
+        "year": 17480
       }
     },
     {
@@ -153,28 +153,28 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.2048,
+      "close_rate": 0.2143,
       "close_counts": {
-        "approved": 17,
-        "demos": 83
+        "approved": 18,
+        "demos": 84
       },
-      "sits": 83,
+      "sits": 84,
       "sales": {
         "week": {
-          "amount": 72972,
-          "count": 5
+          "amount": 90473,
+          "count": 6
         },
         "month": {
-          "amount": 120769,
-          "count": 9
+          "amount": 138269,
+          "count": 10
         },
         "quarter": {
-          "amount": 249937,
-          "count": 16
+          "amount": 267438,
+          "count": 17
         },
         "year": {
-          "amount": 249937,
-          "count": 16
+          "amount": 267438,
+          "count": 17
         }
       },
       "gp": {
@@ -182,34 +182,34 @@
         "pct": 0.5117
       },
       "avg_ticket": {
-        "quarter": 15621,
-        "year": 15621
+        "quarter": 15732,
+        "year": 15732
       }
     }
   ],
   "team": {
-    "close_rate": 0.3365,
+    "close_rate": 0.3378,
     "close_counts": {
-      "approved": 175,
-      "demos": 520
+      "approved": 176,
+      "demos": 521
     },
-    "sits": 527,
+    "sits": 528,
     "sales": {
       "week": {
-        "amount": 278629,
-        "count": 21
+        "amount": 393884,
+        "count": 22
       },
       "month": {
-        "amount": 1017069,
-        "count": 68
+        "amount": 1132324,
+        "count": 69
       },
       "quarter": {
-        "amount": 2790578,
-        "count": 170
+        "amount": 2905833,
+        "count": 171
       },
       "year": {
-        "amount": 8245310,
-        "count": 467
+        "amount": 8360565,
+        "count": 468
       }
     },
     "gp": {
@@ -217,8 +217,8 @@
       "pct": 0.3599
     },
     "avg_ticket": {
-      "quarter": 16415,
-      "year": 17656
+      "quarter": 16993,
+      "year": 17864
     }
   }
 }
