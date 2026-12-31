@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-31T05:04:49-05:00",
+  "updated": "2026-12-31T08:04:24-05:00",
   "reportDate": "2026-12-31",
   "freshness": {
-    "acculynxRun": "2026-12-31T10:04:49.63Z",
+    "acculynxRun": "2026-12-31T13:04:24.7166667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,19 +11,19 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-31T12:51:55.698878+00:00"
+    "builtAt": "2026-12-31T13:07:21.542128+00:00"
   },
   "climb": {
     "year": 2026,
     "sales": 10217308,
     "goal": 6850000,
-    "revenue": 10006711,
+    "revenue": 10045398,
     "daysLeft": 0,
     "yearShare": 1.0,
     "quarter": "Q4 2026",
     "qSales": 3575989,
     "qSalesGoal": 3769500,
-    "qRevenue": 3922789,
+    "qRevenue": 3961476,
     "qRevenueGoal": 3430245,
     "qSits": 610,
     "qSitsGoal": 718,
@@ -1737,13 +1737,13 @@
     "weeklyGoal": 5
   },
   "fun": {
-    "homesProtected": 2622,
+    "homesProtected": 2624,
     "salesAllTime": 36120775,
     "billStackFeet": 36.6,
     "sitsThisYear": 1693,
-    "leadsThisYear": 3542,
+    "leadsThisYear": 3543,
     "avgTicketYear": 19205,
-    "jobsInstalledThisYear": 503
+    "jobsInstalledThisYear": 505
   },
   "crew": [
     {
@@ -1763,7 +1763,7 @@
           "l": "Of the 2026 goal"
         },
         {
-          "v": 2622,
+          "v": 2624,
           "f": "N",
           "l": "Homes protected, all time"
         },
@@ -1820,7 +1820,7 @@
       ],
       "stats": [
         {
-          "v": 3542,
+          "v": 3543,
           "f": "N",
           "l": "Leads in 2026"
         },
@@ -1851,7 +1851,7 @@
       ],
       "stats": [
         {
-          "v": 10006711,
+          "v": 10045398,
           "f": "M",
           "l": "Revenue installed in 2026"
         },
@@ -1861,7 +1861,7 @@
           "l": "Gross profit, last 30 days"
         },
         {
-          "v": 514176.91,
+          "v": 475489.57,
           "f": "M",
           "l": "Backlog lined up"
         }
@@ -1887,12 +1887,12 @@
           "l": "Sold in 2026"
         },
         {
-          "v": 10006711,
+          "v": 10045398,
           "f": "M",
           "l": "Revenue installed in 2026"
         },
         {
-          "v": 503,
+          "v": 505,
           "f": "N",
           "l": "Roofs installed in 2026"
         }
@@ -1913,7 +1913,7 @@
       ],
       "stats": [
         {
-          "v": 503,
+          "v": 505,
           "f": "N",
           "l": "Roofs installed in 2026"
         },
@@ -1944,7 +1944,7 @@
       ],
       "stats": [
         {
-          "v": 194,
+          "v": 196,
           "f": "N",
           "l": "Roofs installed, Q4 2026"
         },
