@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-31T08:04:24-05:00",
+  "updated": "2026-12-31T11:04:15-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -48,10 +48,10 @@
     },
     {
       "name": "Francesco Ambrosio",
-      "close_rate": 0.4583,
+      "close_rate": 0.4521,
       "close_counts": {
         "approved": 33,
-        "demos": 72
+        "demos": 73
       },
       "sits": 77,
       "sales": {
@@ -83,12 +83,12 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2446,
+      "close_rate": 0.2429,
       "close_counts": {
         "approved": 34,
-        "demos": 139
+        "demos": 140
       },
-      "sits": 141,
+      "sits": 142,
       "sales": {
         "week": {
           "amount": 11459,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1975,
+      "close_rate": 0.1951,
       "close_counts": {
         "approved": 16,
-        "demos": 81
+        "demos": 82
       },
-      "sits": 81,
+      "sits": 82,
       "sales": {
         "week": {
           "amount": 72972,
@@ -188,12 +188,12 @@
     }
   ],
   "team": {
-    "close_rate": 0.3327,
+    "close_rate": 0.3307,
     "close_counts": {
       "approved": 169,
-      "demos": 508
+      "demos": 511
     },
-    "sits": 516,
+    "sits": 518,
     "sales": {
       "week": {
         "amount": 229730,
