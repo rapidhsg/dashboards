@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-31T11:04:15-05:00",
+  "updated": "2026-12-31T14:04:03-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -13,12 +13,12 @@
   "reps": [
     {
       "name": "Mike Dietrich",
-      "close_rate": 0.4151,
+      "close_rate": 0.4099,
       "close_counts": {
         "approved": 66,
-        "demos": 159
+        "demos": 161
       },
-      "sits": 160,
+      "sits": 162,
       "sales": {
         "week": {
           "amount": 65566,
@@ -48,28 +48,28 @@
     },
     {
       "name": "Francesco Ambrosio",
-      "close_rate": 0.4521,
+      "close_rate": 0.4595,
       "close_counts": {
-        "approved": 33,
-        "demos": 73
+        "approved": 34,
+        "demos": 74
       },
-      "sits": 77,
+      "sits": 78,
       "sales": {
         "week": {
-          "amount": 35454,
-          "count": 3
+          "amount": 48454,
+          "count": 4
         },
         "month": {
-          "amount": 181583,
-          "count": 12
+          "amount": 194583,
+          "count": 13
         },
         "quarter": {
-          "amount": 565217,
-          "count": 33
+          "amount": 578217,
+          "count": 34
         },
         "year": {
-          "amount": 2566277,
-          "count": 108
+          "amount": 2579277,
+          "count": 109
         }
       },
       "gp": {
@@ -77,18 +77,18 @@
         "pct": 0.3522
       },
       "avg_ticket": {
-        "quarter": 17128,
-        "year": 23762
+        "quarter": 17006,
+        "year": 23663
       }
     },
     {
       "name": "Joe Young",
-      "close_rate": 0.2429,
+      "close_rate": 0.2411,
       "close_counts": {
         "approved": 34,
-        "demos": 140
+        "demos": 141
       },
-      "sits": 142,
+      "sits": 143,
       "sales": {
         "week": {
           "amount": 11459,
@@ -153,12 +153,12 @@
     },
     {
       "name": "Leomar Santana",
-      "close_rate": 0.1951,
+      "close_rate": 0.1928,
       "close_counts": {
         "approved": 16,
-        "demos": 82
+        "demos": 83
       },
-      "sits": 82,
+      "sits": 83,
       "sales": {
         "week": {
           "amount": 72972,
@@ -188,28 +188,28 @@
     }
   ],
   "team": {
-    "close_rate": 0.3307,
+    "close_rate": 0.3295,
     "close_counts": {
-      "approved": 169,
-      "demos": 511
+      "approved": 170,
+      "demos": 516
     },
-    "sits": 518,
+    "sits": 523,
     "sales": {
       "week": {
-        "amount": 229730,
-        "count": 15
+        "amount": 242730,
+        "count": 16
       },
       "month": {
-        "amount": 968170,
-        "count": 62
+        "amount": 981170,
+        "count": 63
       },
       "quarter": {
-        "amount": 2741679,
-        "count": 164
+        "amount": 2754679,
+        "count": 165
       },
       "year": {
-        "amount": 8196412,
-        "count": 461
+        "amount": 8209412,
+        "count": 462
       }
     },
     "gp": {
@@ -217,8 +217,8 @@
       "pct": 0.3599
     },
     "avg_ticket": {
-      "quarter": 16718,
-      "year": 17780
+      "quarter": 16695,
+      "year": 17769
     }
   }
 }
