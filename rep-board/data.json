@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2027-01-01T14:04:03-05:00",
+  "updated": "2027-01-01T17:04:04-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "January",
@@ -156,9 +156,9 @@
       "close_rate": 0.0,
       "close_counts": {
         "approved": 0,
-        "demos": 3
+        "demos": 4
       },
-      "sits": 3,
+      "sits": 4,
       "sales": {
         "week": {
           "amount": 114484,
@@ -191,9 +191,9 @@
     "close_rate": 0.0,
     "close_counts": {
       "approved": 0,
-      "demos": 5
+      "demos": 6
     },
-    "sits": 5,
+    "sits": 6,
     "sales": {
       "week": {
         "amount": 428895,
