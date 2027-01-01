@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-31"
   },
   "freshness": {
-    "acculynxRun": "2026-12-31T23:04:14.1866667Z",
+    "acculynxRun": "2027-01-01T00:04:17.6766667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-31T23:51:49.042395+00:00"
+    "builtAt": "2027-01-01T00:07:45.688223+00:00"
   },
   "metrics": [
     {
@@ -24,7 +24,7 @@
       "type": "currency",
       "tier": "headline",
       "verb": "SELL",
-      "actual": 3740142,
+      "actual": 3764154,
       "goal": 3769500
     },
     {
@@ -34,7 +34,7 @@
       "tier": "headline",
       "isCoverage": true,
       "greenThreshold": 98,
-      "actual": 96487,
+      "actual": 44716,
       "goal": 263865
     },
     {
@@ -43,7 +43,7 @@
       "type": "currency",
       "tier": "headline",
       "verb": "INSTALL",
-      "actual": 3961476,
+      "actual": 4013247,
       "goal": 3430245
     },
     {
@@ -53,7 +53,7 @@
       "tier": "headline",
       "verb": "ADD",
       "greenThreshold": 98,
-      "actual": 364596,
+      "actual": 370196,
       "goal": 274420
     },
     {
@@ -63,7 +63,7 @@
       "tier": "funnel",
       "verb": "GET",
       "greenThreshold": 98,
-      "actual": 1239,
+      "actual": 1240,
       "goal": 1596
     },
     {
@@ -83,7 +83,7 @@
       "tier": "funnel",
       "verb": "INSTALL",
       "greenThreshold": 98,
-      "actual": 196,
+      "actual": 199,
       "goal": 196
     }
   ]

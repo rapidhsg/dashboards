@@ -6,7 +6,7 @@
     "refreshDate": "2026-12-31"
   },
   "freshness": {
-    "acculynxRun": "2026-12-31T23:04:14.1866667Z",
+    "acculynxRun": "2027-01-01T00:04:17.6766667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2026-12-31T23:51:49.557331+00:00"
+    "builtAt": "2027-01-01T00:07:46.427267+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -25,9 +25,9 @@
   "team": {
     "demos": 514,
     "sold": 175,
-    "soldDollars": 2956704,
+    "soldDollars": 2980716,
     "closeRate": 34.0,
-    "revPerSit": 5752
+    "revPerSit": 5799
   },
   "reps": [
     {
@@ -66,9 +66,9 @@
       "role": "OUTSIDE SALES",
       "demos": 84,
       "sold": 18,
-      "soldDollars": 285665,
+      "soldDollars": 309677,
       "closeRate": 21.4,
-      "revPerSit": 3401
+      "revPerSit": 3687
     },
     {
       "name": "Dan Leverich",
@@ -87,7 +87,7 @@
       "role": "APPT SETTER",
       "apptsSet": 418,
       "sold": 95,
-      "soldDollars": 1675349,
+      "soldDollars": 1699360,
       "conversion": 22.7
     },
     {
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2026-12-31T23:04:14.1866667Z"
+    "acculynxRun": "2027-01-01T00:04:17.6766667Z"
   }
 }
