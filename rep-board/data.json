@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-31T21:04:04-05:00",
+  "updated": "2027-01-01T05:04:54-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "January",
@@ -56,7 +56,7 @@
       "sits": 0,
       "sales": {
         "week": {
-          "amount": 48454,
+          "amount": 59454,
           "count": 5
         },
         "month": {
@@ -196,7 +196,7 @@
     "sits": 1,
     "sales": {
       "week": {
-        "amount": 417895,
+        "amount": 428895,
         "count": 23
       },
       "month": {

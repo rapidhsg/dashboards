@@ -1,12 +1,12 @@
 {
   "quarter": {
-    "label": "Q4 2026",
-    "startDate": "2026-10-01",
-    "endDate": "2026-12-31",
-    "refreshDate": "2026-12-31"
+    "label": "Q1 2027",
+    "startDate": "2027-01-01",
+    "endDate": "2027-03-31",
+    "refreshDate": "2027-01-01"
   },
   "freshness": {
-    "acculynxRun": "2027-01-01T02:04:04.15Z",
+    "acculynxRun": "2027-01-01T10:04:54.3166667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2027-01-01T09:51:57.127786+00:00"
+    "builtAt": "2027-01-01T10:06:57.851357+00:00"
   },
   "metrics": [
     {
@@ -24,8 +24,8 @@
       "type": "currency",
       "tier": "headline",
       "verb": "SELL",
-      "actual": 3764154,
-      "goal": 3769500
+      "actual": 0,
+      "goal": 3450000
     },
     {
       "key": "in_progress",
@@ -34,8 +34,8 @@
       "tier": "headline",
       "isCoverage": true,
       "greenThreshold": 98,
-      "actual": 44716,
-      "goal": 263865
+      "actual": 339485,
+      "goal": 254769
     },
     {
       "key": "revenue",
@@ -43,8 +43,8 @@
       "type": "currency",
       "tier": "headline",
       "verb": "INSTALL",
-      "actual": 4013247,
-      "goal": 3430245
+      "actual": 0,
+      "goal": 3312000
     },
     {
       "key": "upsells",
@@ -53,8 +53,8 @@
       "tier": "headline",
       "verb": "ADD",
       "greenThreshold": 98,
-      "actual": 370196,
-      "goal": 274420
+      "actual": 0,
+      "goal": 345000
     },
     {
       "key": "leads",
@@ -63,8 +63,8 @@
       "tier": "funnel",
       "verb": "GET",
       "greenThreshold": 98,
-      "actual": 1241,
-      "goal": 1596
+      "actual": 0,
+      "goal": 1139
     },
     {
       "key": "sits",
@@ -73,8 +73,8 @@
       "tier": "funnel",
       "verb": "BOOK",
       "greenThreshold": 98,
-      "actual": 622,
-      "goal": 718
+      "actual": 1,
+      "goal": 581
     },
     {
       "key": "jobs",
@@ -83,8 +83,8 @@
       "tier": "funnel",
       "verb": "INSTALL",
       "greenThreshold": 98,
-      "actual": 199,
-      "goal": 196
+      "actual": 0,
+      "goal": 174
     }
   ]
 }
