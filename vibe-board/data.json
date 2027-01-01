@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T11:04:21-05:00",
+  "updated": "2027-01-01T14:04:03-05:00",
   "reportDate": "2027-01-01",
   "freshness": {
-    "acculynxRun": "2027-01-01T16:04:21.0066667Z",
+    "acculynxRun": "2027-01-01T19:04:03.5266667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2027-01-01T18:54:31.392979+00:00"
+    "builtAt": "2027-01-01T19:07:33.106970+00:00"
   },
   "climb": {
     "year": 2027,
@@ -25,7 +25,7 @@
     "qSalesGoal": 3450000,
     "qRevenue": 0,
     "qRevenueGoal": 3312000,
-    "qSits": 1,
+    "qSits": 5,
     "qSitsGoal": 581,
     "qShare": 0.0111,
     "qDaysLeft": 89
@@ -131,10 +131,10 @@
       },
       "record": {
         "wins": 0,
-        "losses": 0
+        "losses": 2
       },
-      "closeRate": 0,
-      "sits": 0,
+      "closeRate": 0.0,
+      "sits": 2,
       "avgTicket": 0,
       "biggest": 0,
       "streakWeeks": 4,
@@ -167,10 +167,10 @@
       },
       "record": {
         "wins": 0,
-        "losses": 1
+        "losses": 3
       },
       "closeRate": 0.0,
-      "sits": 1,
+      "sits": 3,
       "avgTicket": 0,
       "biggest": 0,
       "streakWeeks": 8,
@@ -1642,14 +1642,16 @@
         "date": "2026-11-06"
       }
     ],
-    "fiveStarWeek": 2,
-    "fiveStarMonth": 0,
-    "fiveStarYear": 0,
-    "fiveStarAllTime": 883,
-    "allTime": 908,
+    "fiveStarWeek": 3,
+    "fiveStarMonth": 1,
+    "fiveStarYear": 1,
+    "fiveStarAllTime": 884,
+    "allTime": 909,
     "avg": 4.94,
     "daysSinceBad": 147,
-    "byLocationYear": {},
+    "byLocationYear": {
+      "Syosset": 1
+    },
     "shoutouts": [
       {
         "name": "Mike Dietrich",
@@ -1678,8 +1680,8 @@
     "homesProtected": 2627,
     "salesAllTime": 36319941,
     "billStackFeet": 0.0,
-    "sitsThisYear": 1,
-    "leadsThisYear": 3,
+    "sitsThisYear": 5,
+    "leadsThisYear": 7,
     "avgTicketYear": 0,
     "jobsInstalledThisYear": 0
   },
@@ -1706,7 +1708,7 @@
           "l": "Homes protected, all time"
         },
         {
-          "v": 883,
+          "v": 884,
           "f": "N",
           "l": "5-star Google reviews"
         }
@@ -1732,12 +1734,12 @@
           "l": "Sales team, Q1 2027"
         },
         {
-          "v": 35.1,
+          "v": 34.4,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 71.6,
+          "v": 73.1,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1758,7 +1760,7 @@
       ],
       "stats": [
         {
-          "v": 3,
+          "v": 7,
           "f": "N",
           "l": "Leads in 2027"
         },
@@ -1768,7 +1770,7 @@
           "l": "Appointments set in 2027"
         },
         {
-          "v": 0,
+          "v": 1,
           "f": "N",
           "l": "5-star reviews in 2027"
         }
@@ -1892,7 +1894,7 @@
           "l": "On the schedule this week"
         },
         {
-          "v": 0,
+          "v": 1,
           "f": "N",
           "l": "5-star reviews in 2027"
         }

@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2027-01-01T11:04:21-05:00",
+  "updated": "2027-01-01T14:04:03-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "January",
@@ -83,12 +83,12 @@
     },
     {
       "name": "Joe Young",
-      "close_rate": 0,
+      "close_rate": 0.0,
       "close_counts": {
         "approved": 0,
-        "demos": 0
+        "demos": 2
       },
-      "sits": 0,
+      "sits": 2,
       "sales": {
         "week": {
           "amount": 67573,
@@ -156,9 +156,9 @@
       "close_rate": 0.0,
       "close_counts": {
         "approved": 0,
-        "demos": 1
+        "demos": 3
       },
-      "sits": 1,
+      "sits": 3,
       "sales": {
         "week": {
           "amount": 114484,
@@ -191,9 +191,9 @@
     "close_rate": 0.0,
     "close_counts": {
       "approved": 0,
-      "demos": 1
+      "demos": 5
     },
-    "sits": 1,
+    "sits": 5,
     "sales": {
       "week": {
         "amount": 428895,

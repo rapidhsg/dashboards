@@ -6,7 +6,7 @@
     "refreshDate": "2027-01-01"
   },
   "freshness": {
-    "acculynxRun": "2027-01-01T16:04:21.0066667Z",
+    "acculynxRun": "2027-01-01T19:04:03.5266667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -15,7 +15,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2027-01-01T18:54:28.721058+00:00"
+    "builtAt": "2027-01-01T19:07:30.384585+00:00"
   },
   "goals": {
     "revPerSit": 5700,
@@ -23,11 +23,11 @@
   },
   "openSeats": 2,
   "team": {
-    "demos": 507,
+    "demos": 511,
     "sold": 173,
     "soldDollars": 2943377,
-    "closeRate": 34.1,
-    "revPerSit": 5805
+    "closeRate": 33.9,
+    "revPerSit": 5760
   },
   "reps": [
     {
@@ -54,21 +54,21 @@
       "name": "Joseph Young",
       "short": "JOE YOUNG",
       "role": "OUTSIDE SALES",
-      "demos": 137,
+      "demos": 139,
       "sold": 35,
       "soldDollars": 560366,
-      "closeRate": 25.5,
-      "revPerSit": 4090
+      "closeRate": 25.2,
+      "revPerSit": 4031
     },
     {
       "name": "Leo Santana",
       "short": "LEO SANTANA",
       "role": "OUTSIDE SALES",
-      "demos": 85,
+      "demos": 87,
       "sold": 18,
       "soldDollars": 309677,
-      "closeRate": 21.2,
-      "revPerSit": 3643
+      "closeRate": 20.7,
+      "revPerSit": 3560
     },
     {
       "name": "Dan Leverich",
@@ -102,6 +102,6 @@
   "source": {
     "data": "rapidhsg/rr-metrics-data@data",
     "rules": "rapidhsg/rr-metrics-data@main",
-    "acculynxRun": "2027-01-01T16:04:21.0066667Z"
+    "acculynxRun": "2027-01-01T19:04:03.5266667Z"
   }
 }
