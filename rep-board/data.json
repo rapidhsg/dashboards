@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "updated": "2026-12-31T20:04:07-05:00",
+  "updated": "2026-12-31T21:04:04-05:00",
   "periods": {
     "week": "Dec 28 \u2013 Jan 3",
     "month": "December",
@@ -48,28 +48,28 @@
     },
     {
       "name": "Francesco Ambrosio",
-      "close_rate": 0.4533,
+      "close_rate": 0.4667,
       "close_counts": {
-        "approved": 34,
+        "approved": 35,
         "demos": 75
       },
       "sits": 79,
       "sales": {
         "week": {
           "amount": 48454,
-          "count": 4
+          "count": 5
         },
         "month": {
           "amount": 194583,
-          "count": 13
+          "count": 14
         },
         "quarter": {
           "amount": 578217,
-          "count": 34
+          "count": 35
         },
         "year": {
           "amount": 2579277,
-          "count": 109
+          "count": 110
         }
       },
       "gp": {
@@ -77,8 +77,8 @@
         "pct": 0.3522
       },
       "avg_ticket": {
-        "quarter": 17006,
-        "year": 23663
+        "quarter": 16520,
+        "year": 23448
       }
     },
     {
@@ -188,28 +188,28 @@
     }
   ],
   "team": {
-    "close_rate": 0.3378,
+    "close_rate": 0.3397,
     "close_counts": {
-      "approved": 176,
+      "approved": 177,
       "demos": 521
     },
     "sits": 528,
     "sales": {
       "week": {
         "amount": 417895,
-        "count": 22
+        "count": 23
       },
       "month": {
         "amount": 1156335,
-        "count": 69
+        "count": 70
       },
       "quarter": {
         "amount": 2929844,
-        "count": 171
+        "count": 172
       },
       "year": {
         "amount": 8384577,
-        "count": 468
+        "count": 469
       }
     },
     "gp": {
@@ -217,8 +217,8 @@
       "pct": 0.3599
     },
     "avg_ticket": {
-      "quarter": 17134,
-      "year": 17916
+      "quarter": 17034,
+      "year": 17878
     }
   }
 }
