@@ -1,11 +1,7 @@
 {
   "_read_me": "Richie's GM comp plan numbers for the GP Pacing board. Only Joe edits this file. Set each quarter's goals at quarterly planning. When a month's P&L closes (by the 20th), enter its revenue and gross profit under pl_months and the board uses the real P&L numbers for that month instead of the AccuLynx estimate.",
   "quarters": {
-    "2026-Q4": { "revenue_goal": 2905000, "gp_goal_pct": 0.37 },
-    "2027-Q1": { "revenue_goal": 3312000, "gp_goal_pct": 0.38 },
-    "2027-Q2": { "revenue_goal": 3888000, "gp_goal_pct": 0.40 },
-    "2027-Q3": { "revenue_goal": 3888000, "gp_goal_pct": 0.41 },
-    "2027-Q4": { "revenue_goal": 3312000, "gp_goal_pct": 0.41 }
+    "2026-Q4": { "revenue_goal": 2905000, "gp_goal_pct": 0.37 }
   },
   "base_salary_annual": 120000,
   "tiers": [
