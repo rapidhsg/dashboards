@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T08:04:10-05:00",
+  "updated": "2027-01-02T11:04:23-05:00",
   "reportDate": "2027-01-02",
   "freshness": {
-    "acculynxRun": "2027-01-02T13:04:10.74Z",
+    "acculynxRun": "2027-01-02T16:04:23.0866667Z",
     "scheduleET": [
       "05:00",
       "08:00",
@@ -11,7 +11,7 @@
       "17:00"
     ],
     "lagMinutes": 20,
-    "builtAt": "2027-01-02T15:51:40.415418+00:00"
+    "builtAt": "2027-01-02T16:07:19.208817+00:00"
   },
   "climb": {
     "year": 2027,
@@ -25,7 +25,7 @@
     "qSalesGoal": 3450000,
     "qRevenue": 0,
     "qRevenueGoal": 3312000,
-    "qSits": 6,
+    "qSits": 8,
     "qSitsGoal": 581,
     "qShare": 0.0222,
     "qDaysLeft": 88
@@ -92,10 +92,10 @@
       },
       "record": {
         "wins": 0,
-        "losses": 0
+        "losses": 1
       },
-      "closeRate": 0,
-      "sits": 0,
+      "closeRate": 0.0,
+      "sits": 1,
       "avgTicket": 0,
       "biggest": 0,
       "streakWeeks": 29,
@@ -131,10 +131,10 @@
       },
       "record": {
         "wins": 0,
-        "losses": 2
+        "losses": 3
       },
       "closeRate": 0.0,
-      "sits": 2,
+      "sits": 3,
       "avgTicket": 0,
       "biggest": 0,
       "streakWeeks": 4,
@@ -1680,7 +1680,7 @@
     "homesProtected": 2627,
     "salesAllTime": 36321241,
     "billStackFeet": 0.0,
-    "sitsThisYear": 6,
+    "sitsThisYear": 8,
     "leadsThisYear": 21,
     "avgTicketYear": 0,
     "jobsInstalledThisYear": 0
@@ -1734,12 +1734,12 @@
           "l": "Sales team, Q1 2027"
         },
         {
-          "v": 34.4,
+          "v": 34.0,
           "f": "%",
           "l": "Close rate, last 30 days"
         },
         {
-          "v": 73.9,
+          "v": 74.3,
           "f": "%",
           "l": "Sit rate, last 30 days"
         }
@@ -1765,7 +1765,7 @@
           "l": "Leads in 2027"
         },
         {
-          "v": 1,
+          "v": 2,
           "f": "N",
           "l": "Appointments set in 2027"
         },
